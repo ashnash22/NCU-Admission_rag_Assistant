@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  ncu-admission-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ncu-admission-assistant:latest
+    container_name: ncu-admission-assistant
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+      - HOST=0.0.0.0
+      - PORT=8000
+      - LLM_PROVIDER=${LLM_PROVIDER:-mock}
+      - NCU_LLM_PROVIDER=${NCU_LLM_PROVIDER:-mock}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - QDRANT_STORAGE_PATH=/app/data/vector_store/qdrant
+    volumes:
+      # Local Qdrant requires rw access for .lock; chunks & BM25 index are read-only
+      - ./data/vector_store:/app/data/vector_store:rw
+      - ./data/admission_policies:/app/data/admission_policies:ro
+      - ./data/retrieval:/app/data/retrieval:ro
+      - ./reports:/app/reports:rw
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - ncu-net
+
+networks:
+  ncu-net:
+    driver: bridge
+

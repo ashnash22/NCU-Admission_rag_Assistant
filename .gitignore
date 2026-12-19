@@ -1,0 +1,45 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend Build Artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Logs, Backups, Scratch & Temp Files
+logs/
+backups/
+scratch/
+data/backups/
+data/qdrant_db/
+data/retrieval/logs/
+reports/task7/security_audit.jsonl
+reports/task7_5/user_feedback.jsonl
+*.bak
+*.log
+*.lnk
+*.tmp
+
+# Raw Confidential / Large University Source PDFs & Local DB Locks
+data/ncu_raw/admission_policies/sources/*.pdf
+data/ncu_raw/shared/*.sqlite
+data/vector_store/qdrant/.lock
+
+# OS & Editor Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

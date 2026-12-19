@@ -1,0 +1,32 @@
+# Never bake secrets or local environments into container images
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node modules (static build already lives in src/static/)
+frontend/node_modules/
+
+# Backups, scratch, logs, and raw PDFs
+backups/
+scratch/
+logs/
+data/backups/
+data/qdrant_db/
+data/ncu_raw/admission_policies/sources/*.pdf
+*.bak
+*.log
+*.lnk
+
+# Git & docs
+.git/
+.github/
+docs/
+screenshots/
