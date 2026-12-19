@@ -1,0 +1,40 @@
+{
+  "algorithm": "BM25Okapi",
+  "library": "rank-bm25",
+  "parameters": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "tokenizer": "regex: [a-zA-Z0-9\u20b9%]+, lowercase",
+  "stopword_filtering": "domain-aware (preserves entrance tests, currency, degree titles, and numbers)",
+  "exact_term_preservation": [
+    "BBA-LL.B",
+    "LL.B",
+    "LL.M",
+    "MBA",
+    "BTech",
+    "B.Tech",
+    "CLAT",
+    "AILET",
+    "LSAT",
+    "LNAT",
+    "CUET-UG",
+    "CUET-PG",
+    "CAT",
+    "XAT",
+    "MAT",
+    "GMAT",
+    "NMAT",
+    "GATE",
+    "NIMCET",
+    "Scholarship",
+    "Merit",
+    "Tuition",
+    "Caution Money",
+    "Red Cross",
+    "CGPA",
+    "Haryana",
+    "OBC",
+    "SC"
+  ]
+}

@@ -1,0 +1,3410 @@
+{
+  "model": "BAAI/bge-m3",
+  "dimensions": 1024,
+  "total_vectors": 378,
+  "generated_at": "2026-11-19T02:57:25.162668",
+  "manifest": [
+    {
+      "vector_index": 0,
+      "chunk_id": "CHK_SOL_POLICY_2026_P01_001",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 1,
+      "chunk_id": "CHK_SOL_POLICY_2026_P02_002",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 2
+    },
+    {
+      "vector_index": 2,
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_003",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 3
+    },
+    {
+      "vector_index": 3,
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_004",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 4,
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_005",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 3
+    },
+    {
+      "vector_index": 5,
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_006",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 6,
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_007",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 4
+    },
+    {
+      "vector_index": 7,
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_008",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 4
+    },
+    {
+      "vector_index": 8,
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_009",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 4
+    },
+    {
+      "vector_index": 9,
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_010",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 4
+    },
+    {
+      "vector_index": 10,
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_011",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 4
+    },
+    {
+      "vector_index": 11,
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_012",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 12,
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_013",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 13,
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_014",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 14,
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_015",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 15,
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_016",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 6
+    },
+    {
+      "vector_index": 16,
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_017",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 6
+    },
+    {
+      "vector_index": 17,
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_018",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 18,
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_019",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 19,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_020",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 20,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_021",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 21,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_022",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 22,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_023",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 23,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_024",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 24,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_025",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 25,
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_026",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 26,
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_027",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 27,
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_028",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 28,
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_029",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 29,
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_030",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 30,
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_031",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 9
+    },
+    {
+      "vector_index": 31,
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_032",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 9
+    },
+    {
+      "vector_index": 32,
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_033",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 33,
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_034",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 9
+    },
+    {
+      "vector_index": 34,
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_035",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 35,
+      "chunk_id": "CHK_SOL_POLICY_2026_P10_036",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 10
+    },
+    {
+      "vector_index": 36,
+      "chunk_id": "CHK_SOL_POLICY_2026_P10_037",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 10
+    },
+    {
+      "vector_index": 37,
+      "chunk_id": "CHK_SOL_POLICY_2026_P10_038",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 38,
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_039",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 11
+    },
+    {
+      "vector_index": 39,
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_040",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 40,
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_041",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 41,
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_042",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 11
+    },
+    {
+      "vector_index": 42,
+      "chunk_id": "CHK_SOL_POLICY_2026_P12_043",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 12
+    },
+    {
+      "vector_index": 43,
+      "chunk_id": "CHK_SOL_POLICY_2026_P12_044",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 12
+    },
+    {
+      "vector_index": 44,
+      "chunk_id": "CHK_SOL_POLICY_2026_P12_045",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 45,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_046",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 13
+    },
+    {
+      "vector_index": 46,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_047",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 13
+    },
+    {
+      "vector_index": 47,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_048",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 13
+    },
+    {
+      "vector_index": 48,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_049",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 13
+    },
+    {
+      "vector_index": 49,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_050",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 13
+    },
+    {
+      "vector_index": 50,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_051",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 13
+    },
+    {
+      "vector_index": 51,
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_052",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 13
+    },
+    {
+      "vector_index": 52,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_053",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 14
+    },
+    {
+      "vector_index": 53,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_054",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 14
+    },
+    {
+      "vector_index": 54,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_055",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 55,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_056",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 56,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_057",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 57,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_058",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 58,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_059",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 14
+    },
+    {
+      "vector_index": 59,
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_060",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 60,
+      "chunk_id": "CHK_SOL_POLICY_2026_P15_061",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 15
+    },
+    {
+      "vector_index": 61,
+      "chunk_id": "CHK_SOL_POLICY_2026_P16_062",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 16
+    },
+    {
+      "vector_index": 62,
+      "chunk_id": "CHK_SOL_POLICY_2026_P17_063",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 17
+    },
+    {
+      "vector_index": 63,
+      "chunk_id": "CHK_SOL_POLICY_2026_P18_064",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 18
+    },
+    {
+      "vector_index": 64,
+      "chunk_id": "CHK_SOL_POLICY_2026_P19_065",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 19
+    },
+    {
+      "vector_index": 65,
+      "chunk_id": "CHK_SOL_POLICY_2026_P20_066",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 20
+    },
+    {
+      "vector_index": 66,
+      "chunk_id": "CHK_SOL_POLICY_2026_P21_067",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 21
+    },
+    {
+      "vector_index": 67,
+      "chunk_id": "CHK_SOL_POLICY_2026_P22_068",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 22
+    },
+    {
+      "vector_index": 68,
+      "chunk_id": "CHK_SOL_POLICY_2026_P23_069",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 23
+    },
+    {
+      "vector_index": 69,
+      "chunk_id": "CHK_SOL_POLICY_2026_P24_070",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 24
+    },
+    {
+      "vector_index": 70,
+      "chunk_id": "CHK_SOL_POLICY_2026_P25_071",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 25
+    },
+    {
+      "vector_index": 71,
+      "chunk_id": "CHK_SOL_POLICY_2026_P26_072",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 26
+    },
+    {
+      "vector_index": 72,
+      "chunk_id": "CHK_SOB_POLICY_2026_P01_001",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 73,
+      "chunk_id": "CHK_SOB_POLICY_2026_P02_002",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 2
+    },
+    {
+      "vector_index": 74,
+      "chunk_id": "CHK_SOB_POLICY_2026_P03_003",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 75,
+      "chunk_id": "CHK_SOB_POLICY_2026_P03_004",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 76,
+      "chunk_id": "CHK_SOB_POLICY_2026_P03_005",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 77,
+      "chunk_id": "CHK_SOB_POLICY_2026_P04_006",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 4
+    },
+    {
+      "vector_index": 78,
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_007",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 79,
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_008",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 80,
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_009",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 81,
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_010",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 82,
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_011",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 83,
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_012",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 84,
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_013",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 6
+    },
+    {
+      "vector_index": 85,
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_014",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 86,
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_015",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 87,
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_016",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 6
+    },
+    {
+      "vector_index": 88,
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_017",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 89,
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_018",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 90,
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_019",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 91,
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_020",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 92,
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_021",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 93,
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_022",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 7
+    },
+    {
+      "vector_index": 94,
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_023",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 95,
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_024",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 8
+    },
+    {
+      "vector_index": 96,
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_025",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 8
+    },
+    {
+      "vector_index": 97,
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_026",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 98,
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_027",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 99,
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_028",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 100,
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_029",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 101,
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_030",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 9
+    },
+    {
+      "vector_index": 102,
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_031",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 9
+    },
+    {
+      "vector_index": 103,
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_032",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 9
+    },
+    {
+      "vector_index": 104,
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_033",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 9
+    },
+    {
+      "vector_index": 105,
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_034",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 106,
+      "chunk_id": "CHK_SOB_POLICY_2026_P10_035",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 10
+    },
+    {
+      "vector_index": 107,
+      "chunk_id": "CHK_SOB_POLICY_2026_P10_036",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 108,
+      "chunk_id": "CHK_SOB_POLICY_2026_P10_037",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 109,
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_038",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 110,
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_039",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 11
+    },
+    {
+      "vector_index": 111,
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_040",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 11
+    },
+    {
+      "vector_index": 112,
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_041",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 113,
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_042",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 11
+    },
+    {
+      "vector_index": 114,
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_043",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 11
+    },
+    {
+      "vector_index": 115,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_044",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 12
+    },
+    {
+      "vector_index": 116,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_045",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 117,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_046",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 118,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_047",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 12
+    },
+    {
+      "vector_index": 119,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_048",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 120,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_049",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 121,
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_050",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 12
+    },
+    {
+      "vector_index": 122,
+      "chunk_id": "CHK_SOB_POLICY_2026_P13_051",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 13
+    },
+    {
+      "vector_index": 123,
+      "chunk_id": "CHK_SOB_POLICY_2026_P14_052",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 124,
+      "chunk_id": "CHK_SOB_POLICY_2026_P14_053",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 125,
+      "chunk_id": "CHK_SOB_POLICY_2026_P14_054",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 126,
+      "chunk_id": "CHK_SOB_POLICY_2026_P15_055",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 15
+    },
+    {
+      "vector_index": 127,
+      "chunk_id": "CHK_SOB_POLICY_2026_P16_056",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 16
+    },
+    {
+      "vector_index": 128,
+      "chunk_id": "CHK_SOB_POLICY_2026_P17_057",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 17
+    },
+    {
+      "vector_index": 129,
+      "chunk_id": "CHK_SOB_POLICY_2026_P18_058",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 18
+    },
+    {
+      "vector_index": 130,
+      "chunk_id": "CHK_SOB_POLICY_2026_P19_059",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 19
+    },
+    {
+      "vector_index": 131,
+      "chunk_id": "CHK_SOB_POLICY_2026_P20_060",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 20
+    },
+    {
+      "vector_index": 132,
+      "chunk_id": "CHK_SOB_POLICY_2026_P21_061",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 21
+    },
+    {
+      "vector_index": 133,
+      "chunk_id": "CHK_SOB_POLICY_2026_P22_062",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 22
+    },
+    {
+      "vector_index": 134,
+      "chunk_id": "CHK_SOB_POLICY_2026_P23_063",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 23
+    },
+    {
+      "vector_index": 135,
+      "chunk_id": "CHK_SOB_POLICY_2026_P24_064",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 24
+    },
+    {
+      "vector_index": 136,
+      "chunk_id": "CHK_SOB_POLICY_2026_P25_065",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 25
+    },
+    {
+      "vector_index": 137,
+      "chunk_id": "CHK_SOB_POLICY_2026_P26_066",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 26
+    },
+    {
+      "vector_index": 138,
+      "chunk_id": "CHK_SOB_POLICY_2026_P27_067",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 27
+    },
+    {
+      "vector_index": 139,
+      "chunk_id": "CHK_SOB_POLICY_2026_P28_068",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 28
+    },
+    {
+      "vector_index": 140,
+      "chunk_id": "CHK_SOB_POLICY_2026_P29_069",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 29
+    },
+    {
+      "vector_index": 141,
+      "chunk_id": "CHK_SOB_POLICY_2026_P30_070",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 30
+    },
+    {
+      "vector_index": 142,
+      "chunk_id": "CHK_SOET_POLICY_2026_P01_001",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 143,
+      "chunk_id": "CHK_SOET_POLICY_2026_P02_002",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 2
+    },
+    {
+      "vector_index": 144,
+      "chunk_id": "CHK_SOET_POLICY_2026_P03_003",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 145,
+      "chunk_id": "CHK_SOET_POLICY_2026_P03_004",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 146,
+      "chunk_id": "CHK_SOET_POLICY_2026_P03_005",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 147,
+      "chunk_id": "CHK_SOET_POLICY_2026_P04_006",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 4
+    },
+    {
+      "vector_index": 148,
+      "chunk_id": "CHK_SOET_POLICY_2026_P04_007",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 4
+    },
+    {
+      "vector_index": 149,
+      "chunk_id": "CHK_SOET_POLICY_2026_P05_008",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 150,
+      "chunk_id": "CHK_SOET_POLICY_2026_P05_009",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 151,
+      "chunk_id": "CHK_SOET_POLICY_2026_P05_010",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 5
+    },
+    {
+      "vector_index": 152,
+      "chunk_id": "CHK_SOET_POLICY_2026_P06_011",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 153,
+      "chunk_id": "CHK_SOET_POLICY_2026_P07_012",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 154,
+      "chunk_id": "CHK_SOET_POLICY_2026_P07_013",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 7
+    },
+    {
+      "vector_index": 155,
+      "chunk_id": "CHK_SOET_POLICY_2026_P07_014",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 7
+    },
+    {
+      "vector_index": 156,
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_015",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 157,
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_016",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 8
+    },
+    {
+      "vector_index": 158,
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_017",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 159,
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_018",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 160,
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_019",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 161,
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_020",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 162,
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_021",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 163,
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_022",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 9
+    },
+    {
+      "vector_index": 164,
+      "chunk_id": "CHK_SOET_POLICY_2026_P10_023",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 165,
+      "chunk_id": "CHK_SOET_POLICY_2026_P10_024",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 166,
+      "chunk_id": "CHK_SOET_POLICY_2026_P11_025",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 167,
+      "chunk_id": "CHK_SOET_POLICY_2026_P11_026",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 11
+    },
+    {
+      "vector_index": 168,
+      "chunk_id": "CHK_SOET_POLICY_2026_P11_027",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 169,
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_028",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 12
+    },
+    {
+      "vector_index": 170,
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_029",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 12
+    },
+    {
+      "vector_index": 171,
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_030",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 12
+    },
+    {
+      "vector_index": 172,
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_031",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 173,
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_032",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 174,
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_033",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 175,
+      "chunk_id": "CHK_SOET_POLICY_2026_P13_034",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 13
+    },
+    {
+      "vector_index": 176,
+      "chunk_id": "CHK_SOET_POLICY_2026_P13_035",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 13
+    },
+    {
+      "vector_index": 177,
+      "chunk_id": "CHK_SOET_POLICY_2026_P13_036",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 13
+    },
+    {
+      "vector_index": 178,
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_037",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 14
+    },
+    {
+      "vector_index": 179,
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_038",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 14
+    },
+    {
+      "vector_index": 180,
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_039",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 14
+    },
+    {
+      "vector_index": 181,
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_040",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 14
+    },
+    {
+      "vector_index": 182,
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_041",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 14
+    },
+    {
+      "vector_index": 183,
+      "chunk_id": "CHK_SOET_POLICY_2026_P15_042",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 15
+    },
+    {
+      "vector_index": 184,
+      "chunk_id": "CHK_SOET_POLICY_2026_P15_043",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 15
+    },
+    {
+      "vector_index": 185,
+      "chunk_id": "CHK_SOET_POLICY_2026_P16_044",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 16
+    },
+    {
+      "vector_index": 186,
+      "chunk_id": "CHK_SOET_POLICY_2026_P16_045",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 16
+    },
+    {
+      "vector_index": 187,
+      "chunk_id": "CHK_SOET_POLICY_2026_P16_046",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 16
+    },
+    {
+      "vector_index": 188,
+      "chunk_id": "CHK_SOET_POLICY_2026_P17_047",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 17
+    },
+    {
+      "vector_index": 189,
+      "chunk_id": "CHK_SOET_POLICY_2026_P18_048",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 18
+    },
+    {
+      "vector_index": 190,
+      "chunk_id": "CHK_SOET_POLICY_2026_P18_049",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 18
+    },
+    {
+      "vector_index": 191,
+      "chunk_id": "CHK_SOET_POLICY_2026_P18_050",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 18
+    },
+    {
+      "vector_index": 192,
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_051",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 19
+    },
+    {
+      "vector_index": 193,
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_052",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 19
+    },
+    {
+      "vector_index": 194,
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_053",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 19
+    },
+    {
+      "vector_index": 195,
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_054",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 19
+    },
+    {
+      "vector_index": 196,
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_055",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 19
+    },
+    {
+      "vector_index": 197,
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_056",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 19
+    },
+    {
+      "vector_index": 198,
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_057",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 20
+    },
+    {
+      "vector_index": 199,
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_058",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 20
+    },
+    {
+      "vector_index": 200,
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_059",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 20
+    },
+    {
+      "vector_index": 201,
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_060",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 20
+    },
+    {
+      "vector_index": 202,
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_061",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 20
+    },
+    {
+      "vector_index": 203,
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_062",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 20
+    },
+    {
+      "vector_index": 204,
+      "chunk_id": "CHK_SOET_POLICY_2026_P21_063",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 21
+    },
+    {
+      "vector_index": 205,
+      "chunk_id": "CHK_SOET_POLICY_2026_P22_064",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 22
+    },
+    {
+      "vector_index": 206,
+      "chunk_id": "CHK_SOET_POLICY_2026_P23_065",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 23
+    },
+    {
+      "vector_index": 207,
+      "chunk_id": "CHK_SOET_POLICY_2026_P24_066",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 24
+    },
+    {
+      "vector_index": 208,
+      "chunk_id": "CHK_SOET_POLICY_2026_P25_067",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 25
+    },
+    {
+      "vector_index": 209,
+      "chunk_id": "CHK_SOET_POLICY_2026_P26_068",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 26
+    },
+    {
+      "vector_index": 210,
+      "chunk_id": "CHK_SOET_POLICY_2026_P27_069",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 27
+    },
+    {
+      "vector_index": 211,
+      "chunk_id": "CHK_SOET_POLICY_2026_P28_070",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 28
+    },
+    {
+      "vector_index": 212,
+      "chunk_id": "CHK_SOET_POLICY_2026_P29_071",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 29
+    },
+    {
+      "vector_index": 213,
+      "chunk_id": "CHK_SOET_POLICY_2026_P30_072",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 30
+    },
+    {
+      "vector_index": 214,
+      "chunk_id": "CHK_SOET_POLICY_2026_P31_073",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 31
+    },
+    {
+      "vector_index": 215,
+      "chunk_id": "CHK_SOET_POLICY_2026_P32_074",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 32
+    },
+    {
+      "vector_index": 216,
+      "chunk_id": "CHK_SOM_POLICY_2026_P01_001",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 217,
+      "chunk_id": "CHK_SOM_POLICY_2026_P02_002",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 2
+    },
+    {
+      "vector_index": 218,
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_003",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 219,
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_004",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 220,
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_005",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 3
+    },
+    {
+      "vector_index": 221,
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_006",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 3
+    },
+    {
+      "vector_index": 222,
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_007",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 3
+    },
+    {
+      "vector_index": 223,
+      "chunk_id": "CHK_SOM_POLICY_2026_P05_008",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 224,
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_009",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 225,
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_010",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 226,
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_011",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 6
+    },
+    {
+      "vector_index": 227,
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_012",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 6
+    },
+    {
+      "vector_index": 228,
+      "chunk_id": "CHK_SOM_POLICY_2026_P07_013",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 229,
+      "chunk_id": "CHK_SOM_POLICY_2026_P07_014",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ELIGIBILITY",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 7
+    },
+    {
+      "vector_index": 230,
+      "chunk_id": "CHK_SOM_POLICY_2026_P07_015",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 7
+    },
+    {
+      "vector_index": 231,
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_016",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 232,
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_017",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 233,
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_018",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 234,
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_019",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 8
+    },
+    {
+      "vector_index": 235,
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_020",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 236,
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_021",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 8
+    },
+    {
+      "vector_index": 237,
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_022",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 9
+    },
+    {
+      "vector_index": 238,
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_023",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 9
+    },
+    {
+      "vector_index": 239,
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_024",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 9
+    },
+    {
+      "vector_index": 240,
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_025",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 9
+    },
+    {
+      "vector_index": 241,
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_026",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 9
+    },
+    {
+      "vector_index": 242,
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_027",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 10
+    },
+    {
+      "vector_index": 243,
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_028",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 10
+    },
+    {
+      "vector_index": 244,
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_029",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 245,
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_030",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 10
+    },
+    {
+      "vector_index": 246,
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_031",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 10
+    },
+    {
+      "vector_index": 247,
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_032",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 11
+    },
+    {
+      "vector_index": 248,
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_033",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 11
+    },
+    {
+      "vector_index": 249,
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_034",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 11
+    },
+    {
+      "vector_index": 250,
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_035",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 11
+    },
+    {
+      "vector_index": 251,
+      "chunk_id": "CHK_SOM_POLICY_2026_P12_036",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 12
+    },
+    {
+      "vector_index": 252,
+      "chunk_id": "CHK_SOM_POLICY_2026_P12_037",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 12
+    },
+    {
+      "vector_index": 253,
+      "chunk_id": "CHK_SOM_POLICY_2026_P12_038",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 12
+    },
+    {
+      "vector_index": 254,
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_039",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 13
+    },
+    {
+      "vector_index": 255,
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_040",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 13
+    },
+    {
+      "vector_index": 256,
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_041",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 13
+    },
+    {
+      "vector_index": 257,
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_042",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 13
+    },
+    {
+      "vector_index": 258,
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_043",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 13
+    },
+    {
+      "vector_index": 259,
+      "chunk_id": "CHK_SOM_POLICY_2026_P14_044",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "SCHOLARSHIP",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 14
+    },
+    {
+      "vector_index": 260,
+      "chunk_id": "CHK_SOM_POLICY_2026_P15_045",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "FEES_AND_PAYMENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 15
+    },
+    {
+      "vector_index": 261,
+      "chunk_id": "CHK_SOM_POLICY_2026_P15_046",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 15
+    },
+    {
+      "vector_index": 262,
+      "chunk_id": "CHK_SOM_POLICY_2026_P15_047",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 15
+    },
+    {
+      "vector_index": 263,
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_048",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 16
+    },
+    {
+      "vector_index": 264,
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_049",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 16
+    },
+    {
+      "vector_index": 265,
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_050",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 16
+    },
+    {
+      "vector_index": 266,
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_051",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 16
+    },
+    {
+      "vector_index": 267,
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_052",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 16
+    },
+    {
+      "vector_index": 268,
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_053",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 17
+    },
+    {
+      "vector_index": 269,
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_054",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 17
+    },
+    {
+      "vector_index": 270,
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_055",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 17
+    },
+    {
+      "vector_index": 271,
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_056",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 17
+    },
+    {
+      "vector_index": 272,
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_057",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 17
+    },
+    {
+      "vector_index": 273,
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_058",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "ADMISSION_PROCEDURE",
+      "topic": "Application & Admission Procedure",
+      "source_page": 17
+    },
+    {
+      "vector_index": 274,
+      "chunk_id": "CHK_SOM_POLICY_2026_P18_059",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 18
+    },
+    {
+      "vector_index": 275,
+      "chunk_id": "CHK_SOM_POLICY_2026_P19_060",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 19
+    },
+    {
+      "vector_index": 276,
+      "chunk_id": "CHK_SOM_POLICY_2026_P20_061",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 20
+    },
+    {
+      "vector_index": 277,
+      "chunk_id": "CHK_SOM_POLICY_2026_P21_062",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 21
+    },
+    {
+      "vector_index": 278,
+      "chunk_id": "CHK_SOM_POLICY_2026_P22_063",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 22
+    },
+    {
+      "vector_index": 279,
+      "chunk_id": "CHK_SOM_POLICY_2026_P23_064",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 23
+    },
+    {
+      "vector_index": 280,
+      "chunk_id": "CHK_SOM_POLICY_2026_P24_065",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 24
+    },
+    {
+      "vector_index": 281,
+      "chunk_id": "CHK_SOM_POLICY_2026_P25_066",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 25
+    },
+    {
+      "vector_index": 282,
+      "chunk_id": "CHK_SOM_POLICY_2026_P26_067",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 26
+    },
+    {
+      "vector_index": 283,
+      "chunk_id": "CHK_SOM_POLICY_2026_P27_068",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 27
+    },
+    {
+      "vector_index": 284,
+      "chunk_id": "CHK_SOM_POLICY_2026_P28_069",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 28
+    },
+    {
+      "vector_index": 285,
+      "chunk_id": "CHK_SOM_POLICY_2026_P29_070",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 29
+    },
+    {
+      "vector_index": 286,
+      "chunk_id": "CHK_SOM_POLICY_2026_P30_071",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "GENERAL_POLICY",
+      "topic": "General University Policies & Rules",
+      "source_page": 30
+    },
+    {
+      "vector_index": 287,
+      "chunk_id": "TAB_SOL_POLICY_2026_T2_1_P03",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 3
+    },
+    {
+      "vector_index": 288,
+      "chunk_id": "TAB_SOL_POLICY_2026_T2_2_P04",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 4
+    },
+    {
+      "vector_index": 289,
+      "chunk_id": "TAB_SOL_POLICY_2026_T2_3_P04",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "source_page": 4
+    },
+    {
+      "vector_index": 290,
+      "chunk_id": "TAB_SOL_POLICY_2026_T8_2_P06",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 6
+    },
+    {
+      "vector_index": 291,
+      "chunk_id": "TAB_SOL_POLICY_2026_T10_1_P07",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 7
+    },
+    {
+      "vector_index": 292,
+      "chunk_id": "TAB_SOL_POLICY_2026_T14_1_P08",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 8
+    },
+    {
+      "vector_index": 293,
+      "chunk_id": "TAB_SOL_POLICY_2026_T14_2_P08",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 8
+    },
+    {
+      "vector_index": 294,
+      "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 9
+    },
+    {
+      "vector_index": 295,
+      "chunk_id": "TAB_SOL_POLICY_2026_T15_2_P09",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 9
+    },
+    {
+      "vector_index": 296,
+      "chunk_id": "TAB_SOL_POLICY_2026_T15_3_P10",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 10
+    },
+    {
+      "vector_index": 297,
+      "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Merit Scholarship Matrix",
+      "source_page": 11
+    },
+    {
+      "vector_index": 298,
+      "chunk_id": "TAB_SOL_POLICY_2026_T21_1_P13",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 13
+    },
+    {
+      "vector_index": 299,
+      "chunk_id": "TAB_SOL_POLICY_2026_T23_1_P13",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 13
+    },
+    {
+      "vector_index": 300,
+      "chunk_id": "TAB_SOL_POLICY_2026_T28_1_P14",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "TABLE",
+      "topic": "Helpline & Directory Table",
+      "source_page": 14
+    },
+    {
+      "vector_index": 301,
+      "chunk_id": "TAB_SOB_POLICY_2026_T1_3_P03",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 3
+    },
+    {
+      "vector_index": 302,
+      "chunk_id": "TAB_SOB_POLICY_2026_T1_5_P05",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 5
+    },
+    {
+      "vector_index": 303,
+      "chunk_id": "TAB_SOB_POLICY_2026_T8_2_P06",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 6
+    },
+    {
+      "vector_index": 304,
+      "chunk_id": "TAB_SOB_POLICY_2026_T10_1_P07",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 7
+    },
+    {
+      "vector_index": 305,
+      "chunk_id": "TAB_SOB_POLICY_2026_T14_1_P08",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 8
+    },
+    {
+      "vector_index": 306,
+      "chunk_id": "TAB_SOB_POLICY_2026_T14_16_P09",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 9
+    },
+    {
+      "vector_index": 307,
+      "chunk_id": "TAB_SOB_POLICY_2026_T15_A_P09",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 9
+    },
+    {
+      "vector_index": 308,
+      "chunk_id": "TAB_SOB_POLICY_2026_T18_1_P11",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 11
+    },
+    {
+      "vector_index": 309,
+      "chunk_id": "TAB_SOB_POLICY_2026_T20_1_P11",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 11
+    },
+    {
+      "vector_index": 310,
+      "chunk_id": "TAB_SOB_POLICY_2026_T25_1_P12",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Helpline & Directory Table",
+      "source_page": 12
+    },
+    {
+      "vector_index": 311,
+      "chunk_id": "TAB_SOB_POLICY_2026_T14_2_P14",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 14
+    },
+    {
+      "vector_index": 312,
+      "chunk_id": "TAB_SOET_POLICY_2026_T2_1_P03",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 3
+    },
+    {
+      "vector_index": 313,
+      "chunk_id": "TAB_SOET_POLICY_2026_T2_2_P04",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 4
+    },
+    {
+      "vector_index": 314,
+      "chunk_id": "TAB_SOET_POLICY_2026_T2_3_P05",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 5
+    },
+    {
+      "vector_index": 315,
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_1_P08",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 8
+    },
+    {
+      "vector_index": 316,
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P08",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "source_page": 8
+    },
+    {
+      "vector_index": 317,
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P10",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Document Checklist Table",
+      "source_page": 10
+    },
+    {
+      "vector_index": 318,
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P11",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Document Checklist Table",
+      "source_page": 11
+    },
+    {
+      "vector_index": 319,
+      "chunk_id": "TAB_SOET_POLICY_2026_T10_1_P12",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 12
+    },
+    {
+      "vector_index": 320,
+      "chunk_id": "TAB_SOET_POLICY_2026_T15_1_P13",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 13
+    },
+    {
+      "vector_index": 321,
+      "chunk_id": "TAB_SOET_POLICY_2026_T15_2_P13",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 13
+    },
+    {
+      "vector_index": 322,
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_1_P14",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 14
+    },
+    {
+      "vector_index": 323,
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_2_P14",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 14
+    },
+    {
+      "vector_index": 324,
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_3_P15",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Merit Scholarship Matrix",
+      "source_page": 15
+    },
+    {
+      "vector_index": 325,
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_4_P16",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 16
+    },
+    {
+      "vector_index": 326,
+      "chunk_id": "TAB_SOET_POLICY_2026_T19_1_P19",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 19
+    },
+    {
+      "vector_index": 327,
+      "chunk_id": "TAB_SOET_POLICY_2026_T21_1_P19",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 19
+    },
+    {
+      "vector_index": 328,
+      "chunk_id": "TAB_SOET_POLICY_2026_T26_1_P20",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "TABLE",
+      "topic": "Helpline & Directory Table",
+      "source_page": 20
+    },
+    {
+      "vector_index": 329,
+      "chunk_id": "TAB_SOM_POLICY_2026_T2_1_P03",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 3
+    },
+    {
+      "vector_index": 330,
+      "chunk_id": "TAB_SOM_POLICY_2026_T2_3_P06",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Intake & Eligibility Matrix",
+      "source_page": 6
+    },
+    {
+      "vector_index": 331,
+      "chunk_id": "TAB_SOM_POLICY_2026_T2_4_P07",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "source_page": 7
+    },
+    {
+      "vector_index": 332,
+      "chunk_id": "TAB_SOM_POLICY_2026_T8_2_P08",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 8
+    },
+    {
+      "vector_index": 333,
+      "chunk_id": "TAB_SOM_POLICY_2026_T10_1_P09",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Admission Calendar Table",
+      "source_page": 9
+    },
+    {
+      "vector_index": 334,
+      "chunk_id": "TAB_SOM_POLICY_2026_T14_1_P10",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 10
+    },
+    {
+      "vector_index": 335,
+      "chunk_id": "TAB_SOM_POLICY_2026_T14_16_P11",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 11
+    },
+    {
+      "vector_index": 336,
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_A_P11",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 11
+    },
+    {
+      "vector_index": 337,
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_B_P12",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 12
+    },
+    {
+      "vector_index": 338,
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_C_P13",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Merit Scholarship Matrix",
+      "source_page": 13
+    },
+    {
+      "vector_index": 339,
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_D_P13",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 13
+    },
+    {
+      "vector_index": 340,
+      "chunk_id": "TAB_SOM_POLICY_2026_T20_1_P16",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Fee Structure & Payment Table",
+      "source_page": 16
+    },
+    {
+      "vector_index": 341,
+      "chunk_id": "TAB_SOM_POLICY_2026_T25_1_P17",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "TABLE",
+      "topic": "Helpline & Directory Table",
+      "source_page": 17
+    },
+    {
+      "vector_index": 342,
+      "chunk_id": "PAR_SOL_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 343,
+      "chunk_id": "PAR_SOL_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 3
+    },
+    {
+      "vector_index": 344,
+      "chunk_id": "PAR_SOL_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Application & Admission Procedure",
+      "source_page": 6
+    },
+    {
+      "vector_index": 345,
+      "chunk_id": "PAR_SOL_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 346,
+      "chunk_id": "PAR_SOL_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 9
+    },
+    {
+      "vector_index": 347,
+      "chunk_id": "PAR_SOL_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 13
+    },
+    {
+      "vector_index": 348,
+      "chunk_id": "PAR_SOL_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 15
+    },
+    {
+      "vector_index": 349,
+      "chunk_id": "PAR_SOB_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 350,
+      "chunk_id": "PAR_SOB_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 4
+    },
+    {
+      "vector_index": 351,
+      "chunk_id": "PAR_SOB_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Application & Admission Procedure",
+      "source_page": 6
+    },
+    {
+      "vector_index": 352,
+      "chunk_id": "PAR_SOB_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 8
+    },
+    {
+      "vector_index": 353,
+      "chunk_id": "PAR_SOB_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 9
+    },
+    {
+      "vector_index": 354,
+      "chunk_id": "PAR_SOB_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 9
+    },
+    {
+      "vector_index": 355,
+      "chunk_id": "PAR_SOB_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 18
+    },
+    {
+      "vector_index": 356,
+      "chunk_id": "PAR_SOET_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 357,
+      "chunk_id": "PAR_SOET_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 4
+    },
+    {
+      "vector_index": 358,
+      "chunk_id": "PAR_SOET_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 5
+    },
+    {
+      "vector_index": 359,
+      "chunk_id": "PAR_SOET_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Application & Admission Procedure",
+      "source_page": 9
+    },
+    {
+      "vector_index": 360,
+      "chunk_id": "PAR_SOET_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 13
+    },
+    {
+      "vector_index": 361,
+      "chunk_id": "PAR_SOET_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 19
+    },
+    {
+      "vector_index": 362,
+      "chunk_id": "PAR_SOET_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 21
+    },
+    {
+      "vector_index": 363,
+      "chunk_id": "PAR_SOM_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "General University Policies & Rules",
+      "source_page": 1
+    },
+    {
+      "vector_index": 364,
+      "chunk_id": "PAR_SOM_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Programme Eligibility & Selection",
+      "source_page": 3
+    },
+    {
+      "vector_index": 365,
+      "chunk_id": "PAR_SOM_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Application & Admission Procedure",
+      "source_page": 8
+    },
+    {
+      "vector_index": 366,
+      "chunk_id": "PAR_SOM_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Fee Structure & Payment Details",
+      "source_page": 10
+    },
+    {
+      "vector_index": 367,
+      "chunk_id": "PAR_SOM_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Merit & Category Scholarships",
+      "source_page": 11
+    },
+    {
+      "vector_index": 368,
+      "chunk_id": "PAR_SOM_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Refund & Withdrawal Policy",
+      "source_page": 16
+    },
+    {
+      "vector_index": 369,
+      "chunk_id": "PAR_SOM_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Legal Undertakings & Affidavits",
+      "source_page": 18
+    },
+    {
+      "vector_index": 370,
+      "chunk_id": "PAR_SOL_POLICY_2026_TABLE_2_3_P04",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "source_page": 4
+    },
+    {
+      "vector_index": 371,
+      "chunk_id": "PAR_SOL_POLICY_2026_TABLE_28_1_P14",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Helpline & Directory Table",
+      "source_page": 14
+    },
+    {
+      "vector_index": 372,
+      "chunk_id": "PAR_SOB_POLICY_2026_TABLE_25_1_P12",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Helpline & Directory Table",
+      "source_page": 12
+    },
+    {
+      "vector_index": 373,
+      "chunk_id": "PAR_SOET_POLICY_2026_TABLE_8_2_P08",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "source_page": 8
+    },
+    {
+      "vector_index": 374,
+      "chunk_id": "PAR_SOET_POLICY_2026_TABLE_8_2_P10",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Document Checklist Table",
+      "source_page": 10
+    },
+    {
+      "vector_index": 375,
+      "chunk_id": "PAR_SOET_POLICY_2026_TABLE_26_1_P20",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Helpline & Directory Table",
+      "source_page": 20
+    },
+    {
+      "vector_index": 376,
+      "chunk_id": "PAR_SOM_POLICY_2026_TABLE_2_4_P07",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "source_page": 7
+    },
+    {
+      "vector_index": 377,
+      "chunk_id": "PAR_SOM_POLICY_2026_TABLE_25_1_P17",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "content_type": "MACRO_PARENT",
+      "topic": "Helpline & Directory Table",
+      "source_page": 17
+    }
+  ]
+}

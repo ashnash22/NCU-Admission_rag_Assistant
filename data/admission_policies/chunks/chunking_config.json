@@ -1,0 +1,88 @@
+{
+  "version": "3.0.0",
+  "updated_at": "2026-11-18T23:53:37.680742",
+  "tokenizer": "cl100k_base_approximation",
+  "target_token_windows": {
+    "ELIGIBILITY": {
+      "min_tokens": 200,
+      "target_tokens": 450,
+      "max_tokens": 700,
+      "overlap_tokens": 0,
+      "rule": "Preserve academic qualification, required subjects, minimum marks/percentage, entrance exam conditions, category conditions, and exceptions as an atomic block."
+    },
+    "ADMISSION_PROCEDURE": {
+      "min_tokens": 150,
+      "target_tokens": 380,
+      "max_tokens": 550,
+      "overlap_tokens": 40,
+      "rule": "Preserve numbered application procedures, merit list sequences, document verification, and admission deadlines in strict chronological order."
+    },
+    "FEES_AND_PAYMENT": {
+      "min_tokens": 200,
+      "target_tokens": 420,
+      "max_tokens": 650,
+      "overlap_tokens": 0,
+      "rule": "Preserve tuition fee, development fee, caution deposit, other charges, payment schedules, escalation clauses, and banking details with full labels."
+    },
+    "SCHOLARSHIP": {
+      "min_tokens": 200,
+      "target_tokens": 450,
+      "max_tokens": 700,
+      "overlap_tokens": 0,
+      "rule": "Keep scholarship slabs, percentage waivers, entrance exam percentiles, graduation/12th cutoffs, and 8.5 CGPA renewal criteria together."
+    },
+    "REFUND_AND_WITHDRAWAL": {
+      "min_tokens": 180,
+      "target_tokens": 400,
+      "max_tokens": 600,
+      "overlap_tokens": 0,
+      "rule": "Preserve UGC 2024 refund percentages, withdrawal cutoffs, 15-day cheque mailing, non-commencement full refund, and Supreme Court mid-course withdrawal rules."
+    },
+    "GENERAL_POLICY": {
+      "min_tokens": 150,
+      "target_tokens": 350,
+      "max_tokens": 500,
+      "overlap_tokens": 30,
+      "rule": "Preserve definitions, statutory recognition, laptop mandates, gap year affidavits, and grievance redressal mechanisms with university scope."
+    },
+    "STATUTORY_UNDERTAKING": {
+      "min_tokens": 180,
+      "target_tokens": 400,
+      "max_tokens": 650,
+      "overlap_tokens": 0,
+      "rule": "Preserve student, parent, anti-ragging, and NRI legal declaration forms intact."
+    },
+    "TABLE": {
+      "min_tokens": 150,
+      "target_tokens": 500,
+      "max_tokens": 800,
+      "overlap_tokens": 0,
+      "rule": "Preserve markdown matrix AND denormalized natural language sentences with explicit entity binding (School, Programme, Academic Year, Metric)."
+    }
+  },
+  "required_metadata_fields": [
+    "chunk_id",
+    "document_id",
+    "source_file",
+    "source_page",
+    "section_title",
+    "section_path",
+    "content_type",
+    "topic",
+    "school_or_scope",
+    "academic_year",
+    "chunking_strategy",
+    "parent_chunk_id",
+    "source_record_id",
+    "chunk_text",
+    "token_count",
+    "char_count"
+  ],
+  "schools": [
+    "School of Law (SOL)",
+    "School of Business (SOB)",
+    "School of Engineering & Technology (SOET)",
+    "School of Management & Liberal Studies (SOM&LS)"
+  ],
+  "academic_year": "2026-27"
+}

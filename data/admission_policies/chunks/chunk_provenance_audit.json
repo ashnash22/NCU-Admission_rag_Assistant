@@ -1,0 +1,25 @@
+{
+  "audited_at": "2026-11-19T00:12:43.129543",
+  "total_chunks": 378,
+  "required_fields": [
+    "chunk_id",
+    "document_id",
+    "source_file",
+    "source_page",
+    "section_title",
+    "section_path",
+    "content_type",
+    "topic",
+    "school_or_scope",
+    "academic_year",
+    "chunking_strategy",
+    "source_record_id",
+    "chunk_text",
+    "token_count",
+    "char_count"
+  ],
+  "provenance_errors_count": 0,
+  "provenance_completeness_rate": "100.00%",
+  "missing_fields_breakdown": {},
+  "status": "PASSED"
+}

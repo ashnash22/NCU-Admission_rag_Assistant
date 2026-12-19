@@ -1,0 +1,2277 @@
+{
+  "prepared_at": "2026-11-19T10:39:23.716610",
+  "total_documents": 378,
+  "vocabulary_size": 2032,
+  "total_tokens": 67856,
+  "avg_tokens_per_doc": 179.5,
+  "manifest": [
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P01_001",
+      "corpus_index": 0,
+      "token_count": 79,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P02_002",
+      "corpus_index": 1,
+      "token_count": 146,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_003",
+      "corpus_index": 2,
+      "token_count": 95,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_004",
+      "corpus_index": 3,
+      "token_count": 64,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_005",
+      "corpus_index": 4,
+      "token_count": 87,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P03_006",
+      "corpus_index": 5,
+      "token_count": 304,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_007",
+      "corpus_index": 6,
+      "token_count": 116,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_008",
+      "corpus_index": 7,
+      "token_count": 296,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_009",
+      "corpus_index": 8,
+      "token_count": 73,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_010",
+      "corpus_index": 9,
+      "token_count": 209,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P04_011",
+      "corpus_index": 10,
+      "token_count": 39,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_012",
+      "corpus_index": 11,
+      "token_count": 161,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_013",
+      "corpus_index": 12,
+      "token_count": 205,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_014",
+      "corpus_index": 13,
+      "token_count": 53,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P05_015",
+      "corpus_index": 14,
+      "token_count": 53,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_016",
+      "corpus_index": 15,
+      "token_count": 59,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_017",
+      "corpus_index": 16,
+      "token_count": 55,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_018",
+      "corpus_index": 17,
+      "token_count": 185,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P06_019",
+      "corpus_index": 18,
+      "token_count": 374,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_020",
+      "corpus_index": 19,
+      "token_count": 55,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_021",
+      "corpus_index": 20,
+      "token_count": 27,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_022",
+      "corpus_index": 21,
+      "token_count": 61,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_023",
+      "corpus_index": 22,
+      "token_count": 192,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_024",
+      "corpus_index": 23,
+      "token_count": 58,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_025",
+      "corpus_index": 24,
+      "token_count": 65,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P07_026",
+      "corpus_index": 25,
+      "token_count": 46,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_027",
+      "corpus_index": 26,
+      "token_count": 59,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_028",
+      "corpus_index": 27,
+      "token_count": 257,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_029",
+      "corpus_index": 28,
+      "token_count": 264,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P08_030",
+      "corpus_index": 29,
+      "token_count": 107,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_031",
+      "corpus_index": 30,
+      "token_count": 107,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_032",
+      "corpus_index": 31,
+      "token_count": 19,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_033",
+      "corpus_index": 32,
+      "token_count": 421,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_034",
+      "corpus_index": 33,
+      "token_count": 64,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P09_035",
+      "corpus_index": 34,
+      "token_count": 244,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P10_036",
+      "corpus_index": 35,
+      "token_count": 174,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P10_037",
+      "corpus_index": 36,
+      "token_count": 205,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P10_038",
+      "corpus_index": 37,
+      "token_count": 461,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_039",
+      "corpus_index": 38,
+      "token_count": 129,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_040",
+      "corpus_index": 39,
+      "token_count": 16,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_041",
+      "corpus_index": 40,
+      "token_count": 265,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P11_042",
+      "corpus_index": 41,
+      "token_count": 139,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P12_043",
+      "corpus_index": 42,
+      "token_count": 237,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P12_044",
+      "corpus_index": 43,
+      "token_count": 173,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P12_045",
+      "corpus_index": 44,
+      "token_count": 57,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_046",
+      "corpus_index": 45,
+      "token_count": 142,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_047",
+      "corpus_index": 46,
+      "token_count": 54,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_048",
+      "corpus_index": 47,
+      "token_count": 23,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_049",
+      "corpus_index": 48,
+      "token_count": 56,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_050",
+      "corpus_index": 49,
+      "token_count": 22,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_051",
+      "corpus_index": 50,
+      "token_count": 193,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P13_052",
+      "corpus_index": 51,
+      "token_count": 158,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_053",
+      "corpus_index": 52,
+      "token_count": 143,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_054",
+      "corpus_index": 53,
+      "token_count": 79,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_055",
+      "corpus_index": 54,
+      "token_count": 59,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_056",
+      "corpus_index": 55,
+      "token_count": 42,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_057",
+      "corpus_index": 56,
+      "token_count": 22,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_058",
+      "corpus_index": 57,
+      "token_count": 20,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_059",
+      "corpus_index": 58,
+      "token_count": 51,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P14_060",
+      "corpus_index": 59,
+      "token_count": 82,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P15_061",
+      "corpus_index": 60,
+      "token_count": 41,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P16_062",
+      "corpus_index": 61,
+      "token_count": 426,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P17_063",
+      "corpus_index": 62,
+      "token_count": 282,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P18_064",
+      "corpus_index": 63,
+      "token_count": 169,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P19_065",
+      "corpus_index": 64,
+      "token_count": 109,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P20_066",
+      "corpus_index": 65,
+      "token_count": 214,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P21_067",
+      "corpus_index": 66,
+      "token_count": 233,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P22_068",
+      "corpus_index": 67,
+      "token_count": 201,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P23_069",
+      "corpus_index": 68,
+      "token_count": 228,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P24_070",
+      "corpus_index": 69,
+      "token_count": 175,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P25_071",
+      "corpus_index": 70,
+      "token_count": 221,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOL_POLICY_2026_P26_072",
+      "corpus_index": 71,
+      "token_count": 90,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P01_001",
+      "corpus_index": 72,
+      "token_count": 30,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P02_002",
+      "corpus_index": 73,
+      "token_count": 117,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P03_003",
+      "corpus_index": 74,
+      "token_count": 53,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P03_004",
+      "corpus_index": 75,
+      "token_count": 86,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P03_005",
+      "corpus_index": 76,
+      "token_count": 179,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P04_006",
+      "corpus_index": 77,
+      "token_count": 216,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_007",
+      "corpus_index": 78,
+      "token_count": 22,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_008",
+      "corpus_index": 79,
+      "token_count": 75,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_009",
+      "corpus_index": 80,
+      "token_count": 227,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_010",
+      "corpus_index": 81,
+      "token_count": 204,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_011",
+      "corpus_index": 82,
+      "token_count": 53,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P05_012",
+      "corpus_index": 83,
+      "token_count": 73,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_013",
+      "corpus_index": 84,
+      "token_count": 103,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_014",
+      "corpus_index": 85,
+      "token_count": 57,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_015",
+      "corpus_index": 86,
+      "token_count": 45,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_016",
+      "corpus_index": 87,
+      "token_count": 55,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_017",
+      "corpus_index": 88,
+      "token_count": 147,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P06_018",
+      "corpus_index": 89,
+      "token_count": 147,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_019",
+      "corpus_index": 90,
+      "token_count": 108,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_020",
+      "corpus_index": 91,
+      "token_count": 27,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_021",
+      "corpus_index": 92,
+      "token_count": 21,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_022",
+      "corpus_index": 93,
+      "token_count": 139,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P07_023",
+      "corpus_index": 94,
+      "token_count": 135,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_024",
+      "corpus_index": 95,
+      "token_count": 58,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_025",
+      "corpus_index": 96,
+      "token_count": 58,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_026",
+      "corpus_index": 97,
+      "token_count": 44,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_027",
+      "corpus_index": 98,
+      "token_count": 19,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_028",
+      "corpus_index": 99,
+      "token_count": 277,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P08_029",
+      "corpus_index": 100,
+      "token_count": 215,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_030",
+      "corpus_index": 101,
+      "token_count": 79,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_031",
+      "corpus_index": 102,
+      "token_count": 153,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_032",
+      "corpus_index": 103,
+      "token_count": 24,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_033",
+      "corpus_index": 104,
+      "token_count": 230,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P09_034",
+      "corpus_index": 105,
+      "token_count": 205,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P10_035",
+      "corpus_index": 106,
+      "token_count": 211,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P10_036",
+      "corpus_index": 107,
+      "token_count": 150,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P10_037",
+      "corpus_index": 108,
+      "token_count": 12,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_038",
+      "corpus_index": 109,
+      "token_count": 54,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_039",
+      "corpus_index": 110,
+      "token_count": 24,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_040",
+      "corpus_index": 111,
+      "token_count": 20,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_041",
+      "corpus_index": 112,
+      "token_count": 52,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_042",
+      "corpus_index": 113,
+      "token_count": 276,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P11_043",
+      "corpus_index": 114,
+      "token_count": 154,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_044",
+      "corpus_index": 115,
+      "token_count": 42,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_045",
+      "corpus_index": 116,
+      "token_count": 59,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_046",
+      "corpus_index": 117,
+      "token_count": 42,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_047",
+      "corpus_index": 118,
+      "token_count": 79,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_048",
+      "corpus_index": 119,
+      "token_count": 21,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_049",
+      "corpus_index": 120,
+      "token_count": 20,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P12_050",
+      "corpus_index": 121,
+      "token_count": 79,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P13_051",
+      "corpus_index": 122,
+      "token_count": 169,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P14_052",
+      "corpus_index": 123,
+      "token_count": 103,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P14_053",
+      "corpus_index": 124,
+      "token_count": 114,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P14_054",
+      "corpus_index": 125,
+      "token_count": 133,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P15_055",
+      "corpus_index": 126,
+      "token_count": 124,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P16_056",
+      "corpus_index": 127,
+      "token_count": 83,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P17_057",
+      "corpus_index": 128,
+      "token_count": 291,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P18_058",
+      "corpus_index": 129,
+      "token_count": 19,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P19_059",
+      "corpus_index": 130,
+      "token_count": 387,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P20_060",
+      "corpus_index": 131,
+      "token_count": 187,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P21_061",
+      "corpus_index": 132,
+      "token_count": 135,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P22_062",
+      "corpus_index": 133,
+      "token_count": 72,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P23_063",
+      "corpus_index": 134,
+      "token_count": 180,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P24_064",
+      "corpus_index": 135,
+      "token_count": 195,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P25_065",
+      "corpus_index": 136,
+      "token_count": 164,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P26_066",
+      "corpus_index": 137,
+      "token_count": 194,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P27_067",
+      "corpus_index": 138,
+      "token_count": 141,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P28_068",
+      "corpus_index": 139,
+      "token_count": 188,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P29_069",
+      "corpus_index": 140,
+      "token_count": 14,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOB_POLICY_2026_P30_070",
+      "corpus_index": 141,
+      "token_count": 47,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P01_001",
+      "corpus_index": 142,
+      "token_count": 30,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P02_002",
+      "corpus_index": 143,
+      "token_count": 114,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P03_003",
+      "corpus_index": 144,
+      "token_count": 48,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P03_004",
+      "corpus_index": 145,
+      "token_count": 84,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P03_005",
+      "corpus_index": 146,
+      "token_count": 236,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P04_006",
+      "corpus_index": 147,
+      "token_count": 49,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P04_007",
+      "corpus_index": 148,
+      "token_count": 196,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P05_008",
+      "corpus_index": 149,
+      "token_count": 20,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P05_009",
+      "corpus_index": 150,
+      "token_count": 410,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P05_010",
+      "corpus_index": 151,
+      "token_count": 220,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P06_011",
+      "corpus_index": 152,
+      "token_count": 324,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P07_012",
+      "corpus_index": 153,
+      "token_count": 60,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P07_013",
+      "corpus_index": 154,
+      "token_count": 219,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P07_014",
+      "corpus_index": 155,
+      "token_count": 137,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_015",
+      "corpus_index": 156,
+      "token_count": 19,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_016",
+      "corpus_index": 157,
+      "token_count": 160,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_017",
+      "corpus_index": 158,
+      "token_count": 50,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P08_018",
+      "corpus_index": 159,
+      "token_count": 328,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_019",
+      "corpus_index": 160,
+      "token_count": 205,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_020",
+      "corpus_index": 161,
+      "token_count": 59,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_021",
+      "corpus_index": 162,
+      "token_count": 46,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P09_022",
+      "corpus_index": 163,
+      "token_count": 50,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P10_023",
+      "corpus_index": 164,
+      "token_count": 23,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P10_024",
+      "corpus_index": 165,
+      "token_count": 321,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P11_025",
+      "corpus_index": 166,
+      "token_count": 325,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P11_026",
+      "corpus_index": 167,
+      "token_count": 28,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P11_027",
+      "corpus_index": 168,
+      "token_count": 235,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_028",
+      "corpus_index": 169,
+      "token_count": 152,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_029",
+      "corpus_index": 170,
+      "token_count": 59,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_030",
+      "corpus_index": 171,
+      "token_count": 61,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_031",
+      "corpus_index": 172,
+      "token_count": 74,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_032",
+      "corpus_index": 173,
+      "token_count": 39,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P12_033",
+      "corpus_index": 174,
+      "token_count": 173,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P13_034",
+      "corpus_index": 175,
+      "token_count": 24,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P13_035",
+      "corpus_index": 176,
+      "token_count": 407,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P13_036",
+      "corpus_index": 177,
+      "token_count": 767,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_037",
+      "corpus_index": 178,
+      "token_count": 65,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_038",
+      "corpus_index": 179,
+      "token_count": 21,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_039",
+      "corpus_index": 180,
+      "token_count": 269,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_040",
+      "corpus_index": 181,
+      "token_count": 137,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P14_041",
+      "corpus_index": 182,
+      "token_count": 507,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P15_042",
+      "corpus_index": 183,
+      "token_count": 203,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P15_043",
+      "corpus_index": 184,
+      "token_count": 213,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P16_044",
+      "corpus_index": 185,
+      "token_count": 153,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P16_045",
+      "corpus_index": 186,
+      "token_count": 277,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P16_046",
+      "corpus_index": 187,
+      "token_count": 404,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P17_047",
+      "corpus_index": 188,
+      "token_count": 319,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P18_048",
+      "corpus_index": 189,
+      "token_count": 178,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P18_049",
+      "corpus_index": 190,
+      "token_count": 150,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P18_050",
+      "corpus_index": 191,
+      "token_count": 55,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_051",
+      "corpus_index": 192,
+      "token_count": 24,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_052",
+      "corpus_index": 193,
+      "token_count": 72,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_053",
+      "corpus_index": 194,
+      "token_count": 21,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_054",
+      "corpus_index": 195,
+      "token_count": 46,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_055",
+      "corpus_index": 196,
+      "token_count": 292,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P19_056",
+      "corpus_index": 197,
+      "token_count": 141,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_057",
+      "corpus_index": 198,
+      "token_count": 60,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_058",
+      "corpus_index": 199,
+      "token_count": 43,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_059",
+      "corpus_index": 200,
+      "token_count": 80,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_060",
+      "corpus_index": 201,
+      "token_count": 22,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_061",
+      "corpus_index": 202,
+      "token_count": 23,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P20_062",
+      "corpus_index": 203,
+      "token_count": 80,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P21_063",
+      "corpus_index": 204,
+      "token_count": 20,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P22_064",
+      "corpus_index": 205,
+      "token_count": 393,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P23_065",
+      "corpus_index": 206,
+      "token_count": 243,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P24_066",
+      "corpus_index": 207,
+      "token_count": 136,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P25_067",
+      "corpus_index": 208,
+      "token_count": 73,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P26_068",
+      "corpus_index": 209,
+      "token_count": 181,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P27_069",
+      "corpus_index": 210,
+      "token_count": 196,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P28_070",
+      "corpus_index": 211,
+      "token_count": 165,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P29_071",
+      "corpus_index": 212,
+      "token_count": 195,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P30_072",
+      "corpus_index": 213,
+      "token_count": 142,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P31_073",
+      "corpus_index": 214,
+      "token_count": 189,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOET_POLICY_2026_P32_074",
+      "corpus_index": 215,
+      "token_count": 48,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P01_001",
+      "corpus_index": 216,
+      "token_count": 35,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P02_002",
+      "corpus_index": 217,
+      "token_count": 156,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_003",
+      "corpus_index": 218,
+      "token_count": 60,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_004",
+      "corpus_index": 219,
+      "token_count": 71,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_005",
+      "corpus_index": 220,
+      "token_count": 25,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_006",
+      "corpus_index": 221,
+      "token_count": 659,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P03_007",
+      "corpus_index": 222,
+      "token_count": 575,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P05_008",
+      "corpus_index": 223,
+      "token_count": 181,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_009",
+      "corpus_index": 224,
+      "token_count": 150,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_010",
+      "corpus_index": 225,
+      "token_count": 22,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_011",
+      "corpus_index": 226,
+      "token_count": 138,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P06_012",
+      "corpus_index": 227,
+      "token_count": 631,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P07_013",
+      "corpus_index": 228,
+      "token_count": 39,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P07_014",
+      "corpus_index": 229,
+      "token_count": 133,
+      "content_type": "ELIGIBILITY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P07_015",
+      "corpus_index": 230,
+      "token_count": 111,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_016",
+      "corpus_index": 231,
+      "token_count": 126,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_017",
+      "corpus_index": 232,
+      "token_count": 60,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_018",
+      "corpus_index": 233,
+      "token_count": 48,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_019",
+      "corpus_index": 234,
+      "token_count": 63,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_020",
+      "corpus_index": 235,
+      "token_count": 195,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P08_021",
+      "corpus_index": 236,
+      "token_count": 213,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_022",
+      "corpus_index": 237,
+      "token_count": 189,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_023",
+      "corpus_index": 238,
+      "token_count": 29,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_024",
+      "corpus_index": 239,
+      "token_count": 93,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_025",
+      "corpus_index": 240,
+      "token_count": 207,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P09_026",
+      "corpus_index": 241,
+      "token_count": 255,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_027",
+      "corpus_index": 242,
+      "token_count": 59,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_028",
+      "corpus_index": 243,
+      "token_count": 60,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_029",
+      "corpus_index": 244,
+      "token_count": 44,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_030",
+      "corpus_index": 245,
+      "token_count": 59,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P10_031",
+      "corpus_index": 246,
+      "token_count": 668,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_032",
+      "corpus_index": 247,
+      "token_count": 352,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_033",
+      "corpus_index": 248,
+      "token_count": 121,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_034",
+      "corpus_index": 249,
+      "token_count": 69,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P11_035",
+      "corpus_index": 250,
+      "token_count": 431,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P12_036",
+      "corpus_index": 251,
+      "token_count": 323,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P12_037",
+      "corpus_index": 252,
+      "token_count": 276,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P12_038",
+      "corpus_index": 253,
+      "token_count": 491,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_039",
+      "corpus_index": 254,
+      "token_count": 336,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_040",
+      "corpus_index": 255,
+      "token_count": 49,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_041",
+      "corpus_index": 256,
+      "token_count": 272,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_042",
+      "corpus_index": 257,
+      "token_count": 105,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P13_043",
+      "corpus_index": 258,
+      "token_count": 314,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P14_044",
+      "corpus_index": 259,
+      "token_count": 397,
+      "content_type": "SCHOLARSHIP"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P15_045",
+      "corpus_index": 260,
+      "token_count": 180,
+      "content_type": "FEES_AND_PAYMENT"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P15_046",
+      "corpus_index": 261,
+      "token_count": 148,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P15_047",
+      "corpus_index": 262,
+      "token_count": 55,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_048",
+      "corpus_index": 263,
+      "token_count": 26,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_049",
+      "corpus_index": 264,
+      "token_count": 20,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_050",
+      "corpus_index": 265,
+      "token_count": 279,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_051",
+      "corpus_index": 266,
+      "token_count": 75,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P16_052",
+      "corpus_index": 267,
+      "token_count": 164,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_053",
+      "corpus_index": 268,
+      "token_count": 21,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_054",
+      "corpus_index": 269,
+      "token_count": 45,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_055",
+      "corpus_index": 270,
+      "token_count": 81,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_056",
+      "corpus_index": 271,
+      "token_count": 25,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_057",
+      "corpus_index": 272,
+      "token_count": 26,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P17_058",
+      "corpus_index": 273,
+      "token_count": 82,
+      "content_type": "ADMISSION_PROCEDURE"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P18_059",
+      "corpus_index": 274,
+      "token_count": 21,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P19_060",
+      "corpus_index": 275,
+      "token_count": 396,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P20_061",
+      "corpus_index": 276,
+      "token_count": 245,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P21_062",
+      "corpus_index": 277,
+      "token_count": 136,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P22_063",
+      "corpus_index": 278,
+      "token_count": 75,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P23_064",
+      "corpus_index": 279,
+      "token_count": 183,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P24_065",
+      "corpus_index": 280,
+      "token_count": 198,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P25_066",
+      "corpus_index": 281,
+      "token_count": 167,
+      "content_type": "REFUND_AND_WITHDRAWAL"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P26_067",
+      "corpus_index": 282,
+      "token_count": 197,
+      "content_type": "STATUTORY_UNDERTAKING"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P27_068",
+      "corpus_index": 283,
+      "token_count": 145,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P28_069",
+      "corpus_index": 284,
+      "token_count": 191,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P29_070",
+      "corpus_index": 285,
+      "token_count": 17,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "CHK_SOM_POLICY_2026_P30_071",
+      "corpus_index": 286,
+      "token_count": 43,
+      "content_type": "GENERAL_POLICY"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T2_1_P03",
+      "corpus_index": 287,
+      "token_count": 516,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T2_2_P04",
+      "corpus_index": 288,
+      "token_count": 362,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T2_3_P04",
+      "corpus_index": 289,
+      "token_count": 326,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T8_2_P06",
+      "corpus_index": 290,
+      "token_count": 545,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T10_1_P07",
+      "corpus_index": 291,
+      "token_count": 476,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T14_1_P08",
+      "corpus_index": 292,
+      "token_count": 360,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T14_2_P08",
+      "corpus_index": 293,
+      "token_count": 168,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09",
+      "corpus_index": 294,
+      "token_count": 469,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T15_2_P09",
+      "corpus_index": 295,
+      "token_count": 292,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T15_3_P10",
+      "corpus_index": 296,
+      "token_count": 654,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11",
+      "corpus_index": 297,
+      "token_count": 430,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T21_1_P13",
+      "corpus_index": 298,
+      "token_count": 261,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T23_1_P13",
+      "corpus_index": 299,
+      "token_count": 202,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOL_POLICY_2026_T28_1_P14",
+      "corpus_index": 300,
+      "token_count": 119,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T1_3_P03",
+      "corpus_index": 301,
+      "token_count": 307,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T1_5_P05",
+      "corpus_index": 302,
+      "token_count": 597,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T8_2_P06",
+      "corpus_index": 303,
+      "token_count": 288,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T10_1_P07",
+      "corpus_index": 304,
+      "token_count": 268,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T14_1_P08",
+      "corpus_index": 305,
+      "token_count": 486,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T14_16_P09",
+      "corpus_index": 306,
+      "token_count": 238,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T15_A_P09",
+      "corpus_index": 307,
+      "token_count": 435,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T18_1_P11",
+      "corpus_index": 308,
+      "token_count": 72,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T20_1_P11",
+      "corpus_index": 309,
+      "token_count": 426,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T25_1_P12",
+      "corpus_index": 310,
+      "token_count": 140,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOB_POLICY_2026_T14_2_P14",
+      "corpus_index": 311,
+      "token_count": 243,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T2_1_P03",
+      "corpus_index": 312,
+      "token_count": 464,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T2_2_P04",
+      "corpus_index": 313,
+      "token_count": 519,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T2_3_P05",
+      "corpus_index": 314,
+      "token_count": 625,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_1_P08",
+      "corpus_index": 315,
+      "token_count": 488,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P08",
+      "corpus_index": 316,
+      "token_count": 369,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P10",
+      "corpus_index": 317,
+      "token_count": 641,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P11",
+      "corpus_index": 318,
+      "token_count": 563,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T10_1_P12",
+      "corpus_index": 319,
+      "token_count": 505,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T15_1_P13",
+      "corpus_index": 320,
+      "token_count": 1175,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T15_2_P13",
+      "corpus_index": 321,
+      "token_count": 844,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_1_P14",
+      "corpus_index": 322,
+      "token_count": 779,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_2_P14",
+      "corpus_index": 323,
+      "token_count": 647,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_3_P15",
+      "corpus_index": 324,
+      "token_count": 618,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T16_4_P16",
+      "corpus_index": 325,
+      "token_count": 684,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T19_1_P19",
+      "corpus_index": 326,
+      "token_count": 130,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T21_1_P19",
+      "corpus_index": 327,
+      "token_count": 417,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOET_POLICY_2026_T26_1_P20",
+      "corpus_index": 328,
+      "token_count": 159,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T2_1_P03",
+      "corpus_index": 329,
+      "token_count": 1231,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T2_3_P06",
+      "corpus_index": 330,
+      "token_count": 762,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T2_4_P07",
+      "corpus_index": 331,
+      "token_count": 154,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T8_2_P08",
+      "corpus_index": 332,
+      "token_count": 400,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T10_1_P09",
+      "corpus_index": 333,
+      "token_count": 455,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T14_1_P10",
+      "corpus_index": 334,
+      "token_count": 897,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T14_16_P11",
+      "corpus_index": 335,
+      "token_count": 214,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_A_P11",
+      "corpus_index": 336,
+      "token_count": 493,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_B_P12",
+      "corpus_index": 337,
+      "token_count": 763,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_C_P13",
+      "corpus_index": 338,
+      "token_count": 314,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T15_D_P13",
+      "corpus_index": 339,
+      "token_count": 416,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T20_1_P16",
+      "corpus_index": 340,
+      "token_count": 222,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "TAB_SOM_POLICY_2026_T25_1_P17",
+      "corpus_index": 341,
+      "token_count": 127,
+      "content_type": "TABLE"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_General_University_Policies_AN",
+      "corpus_index": 342,
+      "token_count": 46,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "corpus_index": 343,
+      "token_count": 53,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_Application_AND_Admission_Proc",
+      "corpus_index": 344,
+      "token_count": 44,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "corpus_index": 345,
+      "token_count": 48,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_Merit_AND_Category_Scholarship",
+      "corpus_index": 346,
+      "token_count": 51,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "corpus_index": 347,
+      "token_count": 48,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "corpus_index": 348,
+      "token_count": 43,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_General_University_Policies_AN",
+      "corpus_index": 349,
+      "token_count": 35,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "corpus_index": 350,
+      "token_count": 30,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_Application_AND_Admission_Proc",
+      "corpus_index": 351,
+      "token_count": 33,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "corpus_index": 352,
+      "token_count": 40,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "corpus_index": 353,
+      "token_count": 39,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_Merit_AND_Category_Scholarship",
+      "corpus_index": 354,
+      "token_count": 31,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "corpus_index": 355,
+      "token_count": 31,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_General_University_Policies_AN",
+      "corpus_index": 356,
+      "token_count": 35,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_Merit_AND_Category_Scholarship",
+      "corpus_index": 357,
+      "token_count": 34,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "corpus_index": 358,
+      "token_count": 32,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_Application_AND_Admission_Proc",
+      "corpus_index": 359,
+      "token_count": 32,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "corpus_index": 360,
+      "token_count": 35,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "corpus_index": 361,
+      "token_count": 42,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "corpus_index": 362,
+      "token_count": 32,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_General_University_Policies_AN",
+      "corpus_index": 363,
+      "token_count": 38,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "corpus_index": 364,
+      "token_count": 33,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_Application_AND_Admission_Proc",
+      "corpus_index": 365,
+      "token_count": 35,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "corpus_index": 366,
+      "token_count": 45,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_Merit_AND_Category_Scholarship",
+      "corpus_index": 367,
+      "token_count": 35,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "corpus_index": 368,
+      "token_count": 42,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "corpus_index": 369,
+      "token_count": 35,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_TABLE_2_3_P04",
+      "corpus_index": 370,
+      "token_count": 36,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOL_POLICY_2026_TABLE_28_1_P14",
+      "corpus_index": 371,
+      "token_count": 39,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOB_POLICY_2026_TABLE_25_1_P12",
+      "corpus_index": 372,
+      "token_count": 39,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_TABLE_8_2_P08",
+      "corpus_index": 373,
+      "token_count": 36,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_TABLE_8_2_P10",
+      "corpus_index": 374,
+      "token_count": 34,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOET_POLICY_2026_TABLE_26_1_P20",
+      "corpus_index": 375,
+      "token_count": 36,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_TABLE_2_4_P07",
+      "corpus_index": 376,
+      "token_count": 39,
+      "content_type": "MACRO_PARENT"
+    },
+    {
+      "chunk_id": "PAR_SOM_POLICY_2026_TABLE_25_1_P17",
+      "corpus_index": 377,
+      "token_count": 40,
+      "content_type": "MACRO_PARENT"
+    }
+  ]
+}

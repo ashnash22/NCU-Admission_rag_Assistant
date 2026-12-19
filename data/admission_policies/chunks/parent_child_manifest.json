@@ -1,0 +1,1017 @@
+{
+  "generated_at": "2026-11-19T00:12:20.746759",
+  "total_child_chunks": 342,
+  "total_parent_chunks": 36,
+  "linkage_rate": "100%",
+  "parents": [
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "General University Policies & Rules",
+      "content_type": "GENERAL_POLICY",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P01_001",
+        "CHK_SOL_POLICY_2026_P02_002",
+        "CHK_SOL_POLICY_2026_P03_004",
+        "CHK_SOL_POLICY_2026_P03_006",
+        "CHK_SOL_POLICY_2026_P04_008",
+        "CHK_SOL_POLICY_2026_P04_009",
+        "CHK_SOL_POLICY_2026_P05_013",
+        "CHK_SOL_POLICY_2026_P05_014",
+        "CHK_SOL_POLICY_2026_P05_015",
+        "CHK_SOL_POLICY_2026_P06_018",
+        "CHK_SOL_POLICY_2026_P06_019",
+        "CHK_SOL_POLICY_2026_P07_023",
+        "CHK_SOL_POLICY_2026_P07_026",
+        "CHK_SOL_POLICY_2026_P08_029",
+        "CHK_SOL_POLICY_2026_P09_033",
+        "CHK_SOL_POLICY_2026_P09_035",
+        "CHK_SOL_POLICY_2026_P10_038",
+        "CHK_SOL_POLICY_2026_P11_040",
+        "CHK_SOL_POLICY_2026_P11_041",
+        "CHK_SOL_POLICY_2026_P12_045",
+        "CHK_SOL_POLICY_2026_P13_047",
+        "CHK_SOL_POLICY_2026_P13_049",
+        "CHK_SOL_POLICY_2026_P14_055",
+        "CHK_SOL_POLICY_2026_P14_056",
+        "CHK_SOL_POLICY_2026_P14_057",
+        "CHK_SOL_POLICY_2026_P14_058",
+        "CHK_SOL_POLICY_2026_P14_060",
+        "CHK_SOL_POLICY_2026_P26_072"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        1,
+        26
+      ],
+      "combined_text_preview": [
+        "[NCU School of Law] Admission Policy 2026-27 Title & Statutory Recognition",
+        "[NCU School of Law] Official Disclaimer & Overview of Law Programmes",
+        "APPLICABILITY"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Programme Eligibility & Selection",
+      "content_type": "ELIGIBILITY",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P03_003",
+        "CHK_SOL_POLICY_2026_P03_005",
+        "CHK_SOL_POLICY_2026_P04_007",
+        "CHK_SOL_POLICY_2026_P04_010",
+        "CHK_SOL_POLICY_2026_P04_011",
+        "CHK_SOL_POLICY_2026_P05_012",
+        "CHK_SOL_POLICY_2026_P09_034",
+        "TAB_SOL_POLICY_2026_T2_1_P03",
+        "TAB_SOL_POLICY_2026_T2_2_P04"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        3,
+        9
+      ],
+      "combined_text_preview": [
+        "[NCU School of Law] Applicability, Seat Intake & Minimum Eligibility Criteria",
+        "Policy Applicability, Approved Seat Intake, and Minimum Academic Eligibility Criteria",
+        "Merit Selection, Seat Distribution Matrix across Categories, Supernumerary Quotas, and Statutory Definitions"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Application & Admission Procedure",
+      "content_type": "ADMISSION_PROCEDURE",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P06_016",
+        "CHK_SOL_POLICY_2026_P06_017",
+        "CHK_SOL_POLICY_2026_P07_020",
+        "CHK_SOL_POLICY_2026_P07_021",
+        "CHK_SOL_POLICY_2026_P07_022",
+        "CHK_SOL_POLICY_2026_P07_024",
+        "CHK_SOL_POLICY_2026_P07_025",
+        "CHK_SOL_POLICY_2026_P13_046",
+        "CHK_SOL_POLICY_2026_P13_048",
+        "CHK_SOL_POLICY_2026_P13_050",
+        "TAB_SOL_POLICY_2026_T8_2_P06",
+        "TAB_SOL_POLICY_2026_T10_1_P07",
+        "TAB_SOL_POLICY_2026_T21_1_P13"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        6,
+        13
+      ],
+      "combined_text_preview": [
+        "[NCU School of Law] How to Apply, Document Checklist & In-Person Verification",
+        "HOW TO APPLY",
+        "[NCU School of Law] Admission Calendar, Merit Lists & Securing Admission"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Fee Structure & Payment Details",
+      "content_type": "FEES_AND_PAYMENT",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P08_027",
+        "CHK_SOL_POLICY_2026_P08_028",
+        "CHK_SOL_POLICY_2026_P08_030",
+        "CHK_SOL_POLICY_2026_P09_031",
+        "CHK_SOL_POLICY_2026_P10_037",
+        "CHK_SOL_POLICY_2026_P12_044",
+        "TAB_SOL_POLICY_2026_T14_1_P08",
+        "TAB_SOL_POLICY_2026_T14_2_P08",
+        "TAB_SOL_POLICY_2026_T15_1_P09",
+        "TAB_SOL_POLICY_2026_T15_2_P09",
+        "TAB_SOL_POLICY_2026_T15_3_P10",
+        "TAB_SOL_POLICY_2026_T23_1_P13"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        8,
+        12
+      ],
+      "combined_text_preview": [
+        "[NCU School of Law] Annual Tuition Fee Structure & Banking Account Details",
+        "TUITION FEE",
+        "Table 14.2 Converted to Natural Language Sentences for RAG and NLP Chunking:"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Merit & Category Scholarships",
+      "content_type": "SCHOLARSHIP",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P09_032",
+        "CHK_SOL_POLICY_2026_P10_036",
+        "CHK_SOL_POLICY_2026_P11_039",
+        "CHK_SOL_POLICY_2026_P11_042",
+        "CHK_SOL_POLICY_2026_P12_043",
+        "TAB_SOL_POLICY_2026_T16_1_P11"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        9,
+        12
+      ],
+      "combined_text_preview": [
+        "FEE CONCESSION-CUM-SCHOLARSHIP",
+        "[NCU School of Law] Merit Scholarships Based on National Level Test (NLT) Scores",
+        "[NCU School of Law] LL.M Degree Scholarships, Alumni & Single Girl Child Schemes"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Refund & Withdrawal Policy",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P13_051",
+        "CHK_SOL_POLICY_2026_P13_052",
+        "CHK_SOL_POLICY_2026_P14_053",
+        "CHK_SOL_POLICY_2026_P14_054",
+        "CHK_SOL_POLICY_2026_P14_059",
+        "CHK_SOL_POLICY_2026_P17_063",
+        "CHK_SOL_POLICY_2026_P22_068"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        13,
+        22
+      ],
+      "combined_text_preview": [
+        "REFUND/CANCELLATION POLICY",
+        "Table 23.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+        "[NCU School of Law] Mid-Course Withdrawals, Laptop Mandate & Admission Hotline"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Legal Undertakings & Affidavits",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "children_ids": [
+        "CHK_SOL_POLICY_2026_P15_061",
+        "CHK_SOL_POLICY_2026_P16_062",
+        "CHK_SOL_POLICY_2026_P18_064",
+        "CHK_SOL_POLICY_2026_P19_065",
+        "CHK_SOL_POLICY_2026_P20_066",
+        "CHK_SOL_POLICY_2026_P21_067",
+        "CHK_SOL_POLICY_2026_P23_069",
+        "CHK_SOL_POLICY_2026_P24_070",
+        "CHK_SOL_POLICY_2026_P25_071"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        15,
+        25
+      ],
+      "combined_text_preview": [
+        "DECLARATION-CUM-UNDERTAKING",
+        "[NCU School of Law] FORM-1: Student & Parents Undertaking",
+        "[NCU School of Law] FORM-2: Haryana Resident Certificate"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "General University Policies & Rules",
+      "content_type": "GENERAL_POLICY",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P01_001",
+        "CHK_SOB_POLICY_2026_P02_002",
+        "CHK_SOB_POLICY_2026_P03_003",
+        "CHK_SOB_POLICY_2026_P03_004",
+        "CHK_SOB_POLICY_2026_P03_005",
+        "CHK_SOB_POLICY_2026_P05_007",
+        "CHK_SOB_POLICY_2026_P05_009",
+        "CHK_SOB_POLICY_2026_P05_012",
+        "CHK_SOB_POLICY_2026_P06_014",
+        "CHK_SOB_POLICY_2026_P06_015",
+        "CHK_SOB_POLICY_2026_P06_017",
+        "CHK_SOB_POLICY_2026_P06_018",
+        "CHK_SOB_POLICY_2026_P07_019",
+        "CHK_SOB_POLICY_2026_P07_023",
+        "CHK_SOB_POLICY_2026_P08_026",
+        "CHK_SOB_POLICY_2026_P08_029",
+        "CHK_SOB_POLICY_2026_P09_034",
+        "CHK_SOB_POLICY_2026_P10_036",
+        "CHK_SOB_POLICY_2026_P10_037",
+        "CHK_SOB_POLICY_2026_P11_038",
+        "CHK_SOB_POLICY_2026_P11_041",
+        "CHK_SOB_POLICY_2026_P12_045",
+        "CHK_SOB_POLICY_2026_P12_046",
+        "CHK_SOB_POLICY_2026_P12_048",
+        "CHK_SOB_POLICY_2026_P12_049",
+        "CHK_SOB_POLICY_2026_P13_051",
+        "CHK_SOB_POLICY_2026_P14_052",
+        "CHK_SOB_POLICY_2026_P14_053",
+        "CHK_SOB_POLICY_2026_P14_054",
+        "CHK_SOB_POLICY_2026_P15_055",
+        "CHK_SOB_POLICY_2026_P16_056",
+        "CHK_SOB_POLICY_2026_P17_057",
+        "CHK_SOB_POLICY_2026_P20_060",
+        "CHK_SOB_POLICY_2026_P29_069",
+        "CHK_SOB_POLICY_2026_P30_070"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        1,
+        30
+      ],
+      "combined_text_preview": [
+        "www.schoolofbusiness.ncuindia.edu",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Programme Eligibility & Selection",
+      "content_type": "ELIGIBILITY",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P04_006",
+        "CHK_SOB_POLICY_2026_P05_008",
+        "CHK_SOB_POLICY_2026_P05_010",
+        "CHK_SOB_POLICY_2026_P05_011",
+        "CHK_SOB_POLICY_2026_P06_013",
+        "CHK_SOB_POLICY_2026_P09_033",
+        "CHK_SOB_POLICY_2026_P12_050",
+        "TAB_SOB_POLICY_2026_T1_3_P03",
+        "TAB_SOB_POLICY_2026_T1_5_P05"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        4,
+        12
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "General Policy",
+        "DEFINITIONS"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Application & Admission Procedure",
+      "content_type": "ADMISSION_PROCEDURE",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P06_016",
+        "CHK_SOB_POLICY_2026_P07_020",
+        "CHK_SOB_POLICY_2026_P07_021",
+        "CHK_SOB_POLICY_2026_P07_022",
+        "CHK_SOB_POLICY_2026_P08_024",
+        "CHK_SOB_POLICY_2026_P08_025",
+        "CHK_SOB_POLICY_2026_P11_039",
+        "CHK_SOB_POLICY_2026_P11_040",
+        "CHK_SOB_POLICY_2026_P12_044",
+        "TAB_SOB_POLICY_2026_T8_2_P06",
+        "TAB_SOB_POLICY_2026_T10_1_P07",
+        "TAB_SOB_POLICY_2026_T18_1_P11"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        6,
+        12
+      ],
+      "combined_text_preview": [
+        "HOW TO APPLY",
+        "ACKNOWLEDGEMENT OF APPLICATION FORMS",
+        "IMPORTANT DATES FOR ALL PROGRAMMES"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Fee Structure & Payment Details",
+      "content_type": "FEES_AND_PAYMENT",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P08_027",
+        "CHK_SOB_POLICY_2026_P08_028",
+        "CHK_SOB_POLICY_2026_P09_031",
+        "CHK_SOB_POLICY_2026_P11_042",
+        "TAB_SOB_POLICY_2026_T14_1_P08",
+        "TAB_SOB_POLICY_2026_T14_16_P09",
+        "TAB_SOB_POLICY_2026_T15_A_P09",
+        "TAB_SOB_POLICY_2026_T20_1_P11",
+        "TAB_SOB_POLICY_2026_T14_2_P14"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        8,
+        11
+      ],
+      "combined_text_preview": [
+        "TUITION FEE",
+        "General Policy",
+        "Table 14.16 Converted to Natural Language Sentences for RAG and NLP Chunking:"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Refund & Withdrawal Policy",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P09_030",
+        "CHK_SOB_POLICY_2026_P11_043",
+        "CHK_SOB_POLICY_2026_P12_047",
+        "CHK_SOB_POLICY_2026_P25_065"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        9,
+        25
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "Table 20.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+        "MID-COURSE WITHDRAWALS"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Merit & Category Scholarships",
+      "content_type": "SCHOLARSHIP",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P09_032",
+        "CHK_SOB_POLICY_2026_P10_035"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        9,
+        10
+      ],
+      "combined_text_preview": [
+        "FEE CONCESSION-CUM-SCHOLARSHIP",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Legal Undertakings & Affidavits",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "children_ids": [
+        "CHK_SOB_POLICY_2026_P18_058",
+        "CHK_SOB_POLICY_2026_P19_059",
+        "CHK_SOB_POLICY_2026_P21_061",
+        "CHK_SOB_POLICY_2026_P22_062",
+        "CHK_SOB_POLICY_2026_P23_063",
+        "CHK_SOB_POLICY_2026_P24_064",
+        "CHK_SOB_POLICY_2026_P26_066",
+        "CHK_SOB_POLICY_2026_P27_067",
+        "CHK_SOB_POLICY_2026_P28_068"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        18,
+        28
+      ],
+      "combined_text_preview": [
+        "DECLARATION-CUM-UNDERTAKING",
+        "FORM-1",
+        "FORM-2"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "General University Policies & Rules",
+      "content_type": "GENERAL_POLICY",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P01_001",
+        "CHK_SOET_POLICY_2026_P02_002",
+        "CHK_SOET_POLICY_2026_P03_003",
+        "CHK_SOET_POLICY_2026_P03_004",
+        "CHK_SOET_POLICY_2026_P03_005",
+        "CHK_SOET_POLICY_2026_P04_007",
+        "CHK_SOET_POLICY_2026_P05_008",
+        "CHK_SOET_POLICY_2026_P05_010",
+        "CHK_SOET_POLICY_2026_P06_011",
+        "CHK_SOET_POLICY_2026_P07_012",
+        "CHK_SOET_POLICY_2026_P08_015",
+        "CHK_SOET_POLICY_2026_P08_017",
+        "CHK_SOET_POLICY_2026_P08_018",
+        "CHK_SOET_POLICY_2026_P09_019",
+        "CHK_SOET_POLICY_2026_P09_020",
+        "CHK_SOET_POLICY_2026_P09_021",
+        "CHK_SOET_POLICY_2026_P10_023",
+        "CHK_SOET_POLICY_2026_P10_024",
+        "CHK_SOET_POLICY_2026_P11_025",
+        "CHK_SOET_POLICY_2026_P11_027",
+        "CHK_SOET_POLICY_2026_P12_031",
+        "CHK_SOET_POLICY_2026_P12_032",
+        "CHK_SOET_POLICY_2026_P12_033",
+        "CHK_SOET_POLICY_2026_P13_036",
+        "CHK_SOET_POLICY_2026_P14_041",
+        "CHK_SOET_POLICY_2026_P16_046",
+        "CHK_SOET_POLICY_2026_P18_049",
+        "CHK_SOET_POLICY_2026_P18_050",
+        "CHK_SOET_POLICY_2026_P19_052",
+        "CHK_SOET_POLICY_2026_P20_057",
+        "CHK_SOET_POLICY_2026_P20_058",
+        "CHK_SOET_POLICY_2026_P20_060",
+        "CHK_SOET_POLICY_2026_P20_061",
+        "CHK_SOET_POLICY_2026_P32_074"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        1,
+        32
+      ],
+      "combined_text_preview": [
+        "www.ncuindia.edu",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Merit & Category Scholarships",
+      "content_type": "SCHOLARSHIP",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P04_006",
+        "CHK_SOET_POLICY_2026_P14_038",
+        "CHK_SOET_POLICY_2026_P15_042",
+        "CHK_SOET_POLICY_2026_P16_044",
+        "CHK_SOET_POLICY_2026_P17_047",
+        "TAB_SOET_POLICY_2026_T16_3_P15"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        4,
+        17
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "FEE CONCESSIONS-CUM-SCHOLARSHIP",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Programme Eligibility & Selection",
+      "content_type": "ELIGIBILITY",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P05_009",
+        "CHK_SOET_POLICY_2026_P07_013",
+        "CHK_SOET_POLICY_2026_P07_014",
+        "CHK_SOET_POLICY_2026_P08_016",
+        "CHK_SOET_POLICY_2026_P14_039",
+        "CHK_SOET_POLICY_2026_P15_043",
+        "CHK_SOET_POLICY_2026_P20_062",
+        "TAB_SOET_POLICY_2026_T2_1_P03",
+        "TAB_SOET_POLICY_2026_T2_2_P04",
+        "TAB_SOET_POLICY_2026_T2_3_P05",
+        "TAB_SOET_POLICY_2026_T8_1_P08"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        5,
+        20
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "DEFINITIONS",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Application & Admission Procedure",
+      "content_type": "ADMISSION_PROCEDURE",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P09_022",
+        "CHK_SOET_POLICY_2026_P11_026",
+        "CHK_SOET_POLICY_2026_P12_028",
+        "CHK_SOET_POLICY_2026_P12_029",
+        "CHK_SOET_POLICY_2026_P12_030",
+        "CHK_SOET_POLICY_2026_P19_051",
+        "CHK_SOET_POLICY_2026_P19_053",
+        "TAB_SOET_POLICY_2026_T10_1_P12",
+        "TAB_SOET_POLICY_2026_T19_1_P19"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        9,
+        19
+      ],
+      "combined_text_preview": [
+        "HOW TO APPLY",
+        "ACKNOWLEDGEMENT OF APPLICATION FORMS",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Fee Structure & Payment Details",
+      "content_type": "FEES_AND_PAYMENT",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P13_034",
+        "CHK_SOET_POLICY_2026_P13_035",
+        "CHK_SOET_POLICY_2026_P14_037",
+        "CHK_SOET_POLICY_2026_P14_040",
+        "CHK_SOET_POLICY_2026_P16_045",
+        "CHK_SOET_POLICY_2026_P18_048",
+        "CHK_SOET_POLICY_2026_P19_055",
+        "TAB_SOET_POLICY_2026_T15_1_P13",
+        "TAB_SOET_POLICY_2026_T15_2_P13",
+        "TAB_SOET_POLICY_2026_T16_1_P14",
+        "TAB_SOET_POLICY_2026_T16_2_P14",
+        "TAB_SOET_POLICY_2026_T16_4_P16",
+        "TAB_SOET_POLICY_2026_T21_1_P19"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        13,
+        19
+      ],
+      "combined_text_preview": [
+        "TUITION FEE",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Refund & Withdrawal Policy",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P19_054",
+        "CHK_SOET_POLICY_2026_P19_056",
+        "CHK_SOET_POLICY_2026_P20_059",
+        "CHK_SOET_POLICY_2026_P23_065",
+        "CHK_SOET_POLICY_2026_P28_070"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        19,
+        28
+      ],
+      "combined_text_preview": [
+        "REFUND/CANCELLATION POLICY",
+        "Table 21.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+        "MID-COURSE WITHDRAWALS"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Legal Undertakings & Affidavits",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "children_ids": [
+        "CHK_SOET_POLICY_2026_P21_063",
+        "CHK_SOET_POLICY_2026_P22_064",
+        "CHK_SOET_POLICY_2026_P24_066",
+        "CHK_SOET_POLICY_2026_P25_067",
+        "CHK_SOET_POLICY_2026_P26_068",
+        "CHK_SOET_POLICY_2026_P27_069",
+        "CHK_SOET_POLICY_2026_P29_071",
+        "CHK_SOET_POLICY_2026_P30_072",
+        "CHK_SOET_POLICY_2026_P31_073"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        21,
+        31
+      ],
+      "combined_text_preview": [
+        "DECLARATION-CUM-UNDERTAKING",
+        "FORM-1",
+        "FORM-2"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_General_University_Policies_AN",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "General University Policies & Rules",
+      "content_type": "GENERAL_POLICY",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P01_001",
+        "CHK_SOM_POLICY_2026_P02_002",
+        "CHK_SOM_POLICY_2026_P03_003",
+        "CHK_SOM_POLICY_2026_P03_004",
+        "CHK_SOM_POLICY_2026_P03_007",
+        "CHK_SOM_POLICY_2026_P06_009",
+        "CHK_SOM_POLICY_2026_P06_010",
+        "CHK_SOM_POLICY_2026_P06_012",
+        "CHK_SOM_POLICY_2026_P07_013",
+        "CHK_SOM_POLICY_2026_P07_015",
+        "CHK_SOM_POLICY_2026_P08_016",
+        "CHK_SOM_POLICY_2026_P08_017",
+        "CHK_SOM_POLICY_2026_P08_018",
+        "CHK_SOM_POLICY_2026_P08_020",
+        "CHK_SOM_POLICY_2026_P08_021",
+        "CHK_SOM_POLICY_2026_P09_026",
+        "CHK_SOM_POLICY_2026_P10_029",
+        "CHK_SOM_POLICY_2026_P10_031",
+        "CHK_SOM_POLICY_2026_P11_035",
+        "CHK_SOM_POLICY_2026_P12_038",
+        "CHK_SOM_POLICY_2026_P13_041",
+        "CHK_SOM_POLICY_2026_P13_043",
+        "CHK_SOM_POLICY_2026_P15_046",
+        "CHK_SOM_POLICY_2026_P15_047",
+        "CHK_SOM_POLICY_2026_P16_051",
+        "CHK_SOM_POLICY_2026_P17_053",
+        "CHK_SOM_POLICY_2026_P17_054",
+        "CHK_SOM_POLICY_2026_P17_056",
+        "CHK_SOM_POLICY_2026_P17_057",
+        "CHK_SOM_POLICY_2026_P27_068",
+        "CHK_SOM_POLICY_2026_P28_069",
+        "CHK_SOM_POLICY_2026_P29_070",
+        "CHK_SOM_POLICY_2026_P30_071"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        1,
+        30
+      ],
+      "combined_text_preview": [
+        "Admission Policy 2026-27",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_Programme_Eligibility_AND_Sele",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Programme Eligibility & Selection",
+      "content_type": "ELIGIBILITY",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P03_005",
+        "CHK_SOM_POLICY_2026_P03_006",
+        "CHK_SOM_POLICY_2026_P05_008",
+        "CHK_SOM_POLICY_2026_P06_011",
+        "CHK_SOM_POLICY_2026_P07_014",
+        "TAB_SOM_POLICY_2026_T2_1_P03",
+        "TAB_SOM_POLICY_2026_T2_3_P06"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        3,
+        7
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_Application_AND_Admission_Proc",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Application & Admission Procedure",
+      "content_type": "ADMISSION_PROCEDURE",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P08_019",
+        "CHK_SOM_POLICY_2026_P09_022",
+        "CHK_SOM_POLICY_2026_P09_023",
+        "CHK_SOM_POLICY_2026_P09_024",
+        "CHK_SOM_POLICY_2026_P09_025",
+        "CHK_SOM_POLICY_2026_P10_027",
+        "CHK_SOM_POLICY_2026_P10_028",
+        "CHK_SOM_POLICY_2026_P16_048",
+        "CHK_SOM_POLICY_2026_P16_049",
+        "CHK_SOM_POLICY_2026_P17_058",
+        "TAB_SOM_POLICY_2026_T8_2_P08",
+        "TAB_SOM_POLICY_2026_T10_1_P09"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        8,
+        17
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_Fee_Structure_AND_Payment_Deta",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Fee Structure & Payment Details",
+      "content_type": "FEES_AND_PAYMENT",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P10_030",
+        "CHK_SOM_POLICY_2026_P11_032",
+        "CHK_SOM_POLICY_2026_P11_033",
+        "CHK_SOM_POLICY_2026_P12_037",
+        "CHK_SOM_POLICY_2026_P13_042",
+        "CHK_SOM_POLICY_2026_P15_045",
+        "TAB_SOM_POLICY_2026_T14_1_P10",
+        "TAB_SOM_POLICY_2026_T14_16_P11",
+        "TAB_SOM_POLICY_2026_T15_A_P11",
+        "TAB_SOM_POLICY_2026_T15_B_P12",
+        "TAB_SOM_POLICY_2026_T15_D_P13",
+        "TAB_SOM_POLICY_2026_T20_1_P16"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        10,
+        15
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "General Policy",
+        "Table 14.16 Converted to Natural Language Sentences for RAG and NLP Chunking:"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_Merit_AND_Category_Scholarship",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Merit & Category Scholarships",
+      "content_type": "SCHOLARSHIP",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P11_034",
+        "CHK_SOM_POLICY_2026_P12_036",
+        "CHK_SOM_POLICY_2026_P13_039",
+        "CHK_SOM_POLICY_2026_P13_040",
+        "CHK_SOM_POLICY_2026_P14_044",
+        "TAB_SOM_POLICY_2026_T15_C_P13"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        11,
+        14
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "General Policy",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_Refund_AND_Withdrawal_Policy",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Refund & Withdrawal Policy",
+      "content_type": "REFUND_AND_WITHDRAWAL",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P16_050",
+        "CHK_SOM_POLICY_2026_P16_052",
+        "CHK_SOM_POLICY_2026_P17_055",
+        "CHK_SOM_POLICY_2026_P20_061",
+        "CHK_SOM_POLICY_2026_P25_066"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        16,
+        25
+      ],
+      "combined_text_preview": [
+        "General Policy",
+        "Table 20.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+        "General Policy"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_Legal_Undertakings_AND_Affidav",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Legal Undertakings & Affidavits",
+      "content_type": "STATUTORY_UNDERTAKING",
+      "children_ids": [
+        "CHK_SOM_POLICY_2026_P18_059",
+        "CHK_SOM_POLICY_2026_P19_060",
+        "CHK_SOM_POLICY_2026_P21_062",
+        "CHK_SOM_POLICY_2026_P22_063",
+        "CHK_SOM_POLICY_2026_P23_064",
+        "CHK_SOM_POLICY_2026_P24_065",
+        "CHK_SOM_POLICY_2026_P26_067"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        18,
+        26
+      ],
+      "combined_text_preview": [
+        "CUM-UNDERTAKING",
+        "STUDENT & PARENTS UNDERTAKING",
+        "FORM-2"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_TABLE_2_3_P04",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOL_POLICY_2026_T2_3_P04"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        4,
+        4
+      ],
+      "combined_text_preview": [
+        "Table 2.3: Supernumerary Seats under PM Cares Scheme (Academic Year 2026-27)"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOL_POLICY_2026_TABLE_28_1_P14",
+      "document_id": "SOL_POLICY_2026",
+      "school_or_scope": "School of Law (SOL)",
+      "topic": "Helpline & Directory Table",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOL_POLICY_2026_T28_1_P14"
+      ],
+      "source_file": "source_policy_law.txt",
+      "source_page_range": [
+        14,
+        14
+      ],
+      "combined_text_preview": [
+        "Table 28.1: School of Law Official Admission Hotline & University Contacts (Academic Year 2026-27)"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOB_POLICY_2026_TABLE_25_1_P12",
+      "document_id": "SOB_POLICY_2026",
+      "school_or_scope": "School of Business (SOB)",
+      "topic": "Helpline & Directory Table",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOB_POLICY_2026_T25_1_P12"
+      ],
+      "source_file": "source_policy_sob.txt",
+      "source_page_range": [
+        12,
+        12
+      ],
+      "combined_text_preview": [
+        "Table 25.1: School of Business Official Admission Hotline & University Contacts (Academic Year 2026-27)"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_TABLE_8_2_P08",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOET_POLICY_2026_T8_2_P08"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        8,
+        8
+      ],
+      "combined_text_preview": [
+        "Table 8.2: Supernumerary Seats under PM Cares Scheme for COVID-Affected Children"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_TABLE_8_2_P10",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Document Checklist Table",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOET_POLICY_2026_T8_2_P10",
+        "TAB_SOET_POLICY_2026_T8_2_P11"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        10,
+        10
+      ],
+      "combined_text_preview": [
+        "Table 8.2: Mandatory Document Upload Checklist for SOET Programmes"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOET_POLICY_2026_TABLE_26_1_P20",
+      "document_id": "SOET_POLICY_2026",
+      "school_or_scope": "School of Engineering & Technology (SOET)",
+      "topic": "Helpline & Directory Table",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOET_POLICY_2026_T26_1_P20"
+      ],
+      "source_file": "source_policy_soet.txt",
+      "source_page_range": [
+        20,
+        20
+      ],
+      "combined_text_preview": [
+        "Table 26.1: School of Engineering & Technology Official Admission Hotline Directory"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_TABLE_2_4_P07",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Seat Distribution & Reservation Matrix",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOM_POLICY_2026_T2_4_P07"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        7,
+        7
+      ],
+      "combined_text_preview": [
+        "Table 2.4: Supernumerary Seats under PM Cares Scheme (Academic Year 2026-27)"
+      ]
+    },
+    {
+      "parent_id": "PAR_SOM_POLICY_2026_TABLE_25_1_P17",
+      "document_id": "SOM_POLICY_2026",
+      "school_or_scope": "School of Management & Liberal Studies (SOM&LS)",
+      "topic": "Helpline & Directory Table",
+      "content_type": "TABLE",
+      "children_ids": [
+        "TAB_SOM_POLICY_2026_T25_1_P17"
+      ],
+      "source_file": "source_policy_som.txt",
+      "source_page_range": [
+        17,
+        17
+      ],
+      "combined_text_preview": [
+        "Table 25.1: Admission Helpline & Official University Contacts (Academic Year 2026-27)"
+      ]
+    }
+  ]
+}

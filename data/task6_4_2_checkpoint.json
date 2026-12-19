@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-11-23T02:13:58",
+  "provider": "ollama",
+  "model": "llama3.2:3b",
+  "results": [
+    {
+      "id": 1,
+      "category": "FEES",
+      "batch": 1,
+      "query": "What is the total annual fee for B.Tech Computer Science and Engineering at NCU for AY 2026–27? Give the tuition fee and development fee separately.",
+      "description": "B.Tech CSE AY 2026-27 fee breakdown (Tuition: ₹2,62,000, Dev: ₹65,500, Total: ₹3,27,500)",
+      "expected_facts": [
+        "2,62,000",
+        "65,500",
+        "3,27,500"
+      ],
+      "found_facts": [
+        "2,62,000",
+        "65,500",
+        "3,27,500"
+      ],
+      "missing_facts": [],
+      "disallowed_found": [],
+      "eval_status": "PASS",
+      "eval_score": 1.0,
+      "abstained": false,
+      "abstention_reason": null,
+      "latency_seconds": 173.31,
+      "latency_ms": 173310.0,
+      "prompt_chars": 7624,
+      "prompt_approx_tokens": 1906,
+      "citations": [
+        {
+          "source_file": "source_policy_soet.txt",
+          "section": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOET_POLICY_2026_P13_036"
+        }
+      ],
+      "answer": "<response>\n\nBased on the retrieved evidence, the total annual fee for B.Tech Computer Science and Engineering at NCU for AY 2026–27 is INR 3,27,500/- per year.\n\nThe tuition fee for resident Indian students is INR 2,62,000, and the development fee is INR 65,500. \n\nTherefore, the total annual fee for Indian students is the sum of the tuition fee and the development fee, which is INR 2,62,000 + INR 65,500 = INR 3,27,500.\n\nFor Children/Wards of NRI or International students, the total annual fee is INR 4,68,000/- per year.\n\n</response>\n\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §General Policy, Page 13 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P13_036`)",
+      "provider": "OllamaProvider",
+      "model": "llama3.2:3b",
+      "timestamp": "2026-11-23T02:13:58"
+    }
+  ]
+}

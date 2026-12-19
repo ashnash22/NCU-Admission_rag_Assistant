@@ -1,0 +1,20 @@
+{
+  "prepared_at": "2026-11-19T10:39:23.727670",
+  "total_documents": 378,
+  "vocabulary_size": 2032,
+  "total_indexed_tokens": 67856,
+  "average_tokens_per_doc": 179.5,
+  "tokenizer": "regex_[a-zA-Z0-9\u20b9%]+_lowercase_stopword_filtered",
+  "parity_with_dense": true,
+  "sample_key_terms_present": {
+    "clat": true,
+    "cuet": true,
+    "cat": true,
+    "btech": true,
+    "llb": true,
+    "mba": true,
+    "scholarship": true,
+    "tuition": true,
+    "haryana": true
+  }
+}

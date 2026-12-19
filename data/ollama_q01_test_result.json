@@ -1,0 +1,22 @@
+{
+  "query": "What is the annual B.Tech CSE fee for AY 2026-27? Break down tuition fee, development charges and total fee.",
+  "provider": "OllamaProvider",
+  "model": "llama3.2:3b",
+  "latency_ms": 249328.4,
+  "answer": "<response>\n\nBased on the retrieved evidence, the annual B.Tech CSE fee for AY 2026-27 is as follows:\n\n- Tuition Fee: INR 2,62,000\n- Development Charges: INR 65,500\n- Total Annual Fee for Indian students: INR 3,27,500\n\nThe total annual fee is payable in two equal bi-annual semester installments of INR 1,63,750 in advance.\n\nFor Children/Wards of NRI or International students, the Total Annual Fee for BTech-CSE is INR 4,68,000/- per year payable annually in advance.\n\nPlease note that there are no cross-document fee contradictions present in the provided evidence.\n\n</response>\n\n\n\ud83d\udcda **Verified Official Sources:**\n- *source_policy_soet.txt*, \u00a7General Policy, Page 13 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P13_036`)",
+  "citations": [
+    {
+      "source_file": "source_policy_soet.txt",
+      "section": "General Policy",
+      "page": 13
+    }
+  ],
+  "factual_audit": {
+    "tuition_262000": true,
+    "development_65500": true,
+    "total_327500": true,
+    "legacy_leakage_295000": false,
+    "valid_citations": true,
+    "passed": true
+  }
+}

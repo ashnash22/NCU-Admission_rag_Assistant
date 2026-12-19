@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-10-18T09:09:18.874291+00:00",
+  "total_discovered_sources": 13,
+  "sources_validated": 13,
+  "sources_needing_review": 0,
+  "sources_failed": 0,
+  "total_records": 1049,
+  "total_tables": 95,
+  "total_pages": 140,
+  "ocr_pages_processed": 0,
+  "scanned_pages_detected": 0,
+  "category_breakdown": {
+    "admission_policies": {
+      "EXTRACTED": 4
+    },
+    "eligibility": {
+      "EXTRACTED": 1
+    },
+    "fee_structure": {
+      "EXTRACTED": 7
+    },
+    "scholarships": {
+      "EXTRACTED": 1
+    }
+  },
+  "source_issues": [],
+  "is_complete": true
+}

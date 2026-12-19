@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-11-06T17:01:05.997996+00:00",
+  "pipeline_version": "1.0.0",
+  "total_sources_discovered": 13,
+  "total_sources_extracted": 13,
+  "total_sources_validated": 13,
+  "total_sources_failed": 0,
+  "total_sources_needs_review": 0,
+  "total_pages_processed": 140,
+  "total_ocr_pages": 0,
+  "total_scanned_pages": 0,
+  "total_tables_extracted": 95,
+  "total_records_extracted": 1049,
+  "total_errors_recorded": 14,
+  "category_breakdown": {
+    "admission_policies": {
+      "sources": 4,
+      "tables": 55,
+      "failed": 0
+    },
+    "eligibility": {
+      "sources": 1,
+      "tables": 0,
+      "failed": 0
+    },
+    "fee_structure": {
+      "sources": 7,
+      "tables": 25,
+      "failed": 0
+    },
+    "scholarships": {
+      "sources": 1,
+      "tables": 15,
+      "failed": 0
+    }
+  },
+  "resume_commands": {
+    "eligibility": "e:\\anaconda\\python.exe -m ingestion.run --category eligibility --resume",
+    "admission_policies": "e:\\anaconda\\python.exe -m ingestion.run --category admission_policies --resume",
+    "fee_structure": "e:\\anaconda\\python.exe -m ingestion.run --category fee_structure --resume",
+    "scholarships": "e:\\anaconda\\python.exe -m ingestion.run --category scholarships --resume",
+    "all": "e:\\anaconda\\python.exe -m ingestion.run --category all --resume"
+  },
+  "output_locations": {
+    "eligibility_txt": "data/ncu_raw/eligibility/eligibility_all.txt",
+    "admission_policies_txt": "data/ncu_raw/admission_policies/admission_policies_all.txt",
+    "fee_structure_txt": "data/ncu_raw/fee_structure/fee_structure_all.txt",
+    "scholarships_txt": "data/ncu_raw/scholarships/scholarships_all.txt",
+    "source_registry": "data/ncu_raw/shared/source_registry.jsonl",
+    "checkpoint_db": "data/ncu_raw/shared/crawl_state.sqlite",
+    "validation_report": "data/ncu_raw/shared/validation_report.json",
+    "run_summary": "data/ncu_raw/shared/run_summary.json",
+    "source_conflict_report": "data/ncu_raw/shared/source_conflict_report.json",
+    "data_quality_report_md": "data/processed/reports/data_quality_report.md",
+    "normalized_records": "data/processed/normalized_dataset/normalized_records.json"
+  }
+}

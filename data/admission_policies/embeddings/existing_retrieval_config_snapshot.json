@@ -1,0 +1,80 @@
+{
+  "version": "4.0.0",
+  "updated_at": "2026-11-19T00:13:24.600911",
+  "dense_retrieval": {
+    "model_name": "BAAI/bge-m3",
+    "model_revision": "main",
+    "embedding_dimensions": 1024,
+    "similarity_metric": "Cosine",
+    "normalize_embeddings": true,
+    "max_seq_length": 8192,
+    "batch_size": 16,
+    "device": "auto (cuda if available else cpu)",
+    "query_prefix": "",
+    "document_prefix": ""
+  },
+  "sparse_retrieval": {
+    "algorithm": "BM25Okapi",
+    "library": "rank-bm25",
+    "parameters": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "tokenizer": "regex: [a-zA-Z0-9\u20b9%]+, lowercase",
+    "stopword_filtering": "domain-aware (preserves entrance tests, currency, degree titles, and numbers)",
+    "exact_term_preservation": [
+      "BBA-LL.B",
+      "LL.B",
+      "LL.M",
+      "MBA",
+      "BTech",
+      "B.Tech",
+      "CLAT",
+      "AILET",
+      "LSAT",
+      "LNAT",
+      "CUET-UG",
+      "CUET-PG",
+      "CAT",
+      "XAT",
+      "MAT",
+      "GMAT",
+      "NMAT",
+      "GATE",
+      "NIMCET",
+      "Scholarship",
+      "Merit",
+      "Tuition",
+      "Caution Money",
+      "Red Cross",
+      "CGPA",
+      "Haryana",
+      "OBC",
+      "SC"
+    ]
+  },
+  "hybrid_fusion": {
+    "fusion_method": "rrf",
+    "rrf_k": 60,
+    "weights": {
+      "dense_weight": 0.65,
+      "sparse_weight": 0.35
+    },
+    "dense_top_k": 30,
+    "sparse_top_k": 30,
+    "fusion_top_n": 30,
+    "final_top_k": 8
+  },
+  "reranking": {
+    "model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "enabled": true,
+    "top_n": 25,
+    "score_threshold": null
+  },
+  "vector_store": {
+    "engine": "Qdrant",
+    "collection_name": "ncu_admission_knowledge",
+    "storage_mode": "local_persistent",
+    "path": "data/vector_store/qdrant"
+  }
+}

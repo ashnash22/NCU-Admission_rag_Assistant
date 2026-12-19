@@ -1,0 +1,490 @@
+{
+  "generated_at": "2026-11-18T23:53:24.216502",
+  "total_documents": 4,
+  "total_lines": 5243,
+  "total_words": 64589,
+  "total_raw_tables": 55,
+  "total_converted_nl_blocks": 46,
+  "documents": [
+    {
+      "document_id": "SOL_POLICY_2026",
+      "school": "School of Law (SOL)",
+      "filename": "source_policy_law.txt",
+      "source_doc": "Law-Policy.pdf",
+      "file_path": "data\\ncu_raw\\admission_policies\\extracted\\source_policy_law.txt",
+      "file_size_bytes": 104440,
+      "total_lines": 1011,
+      "total_words": 15607,
+      "total_characters": 104367,
+      "total_pages_detected": 26,
+      "raw_tables_count": 14,
+      "converted_nl_blocks_count": 14,
+      "pipe_table_lines_count": 76,
+      "raw_tables": [
+        {
+          "table_id": "2.1",
+          "title": "School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "2.2",
+          "title": "Distribution of Seats for School of Law Programmes (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "2.3",
+          "title": "Supernumerary Seats under PM Cares Scheme (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Mandatory Self-Attested Document Checklist by Law Programme"
+        },
+        {
+          "table_id": "10.1",
+          "title": "School of Law Important Dates & Admission Calendar (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "14.1",
+          "title": "School of Law Annual Fee Structure (Academic Year 2026-27, in INR)"
+        },
+        {
+          "table_id": "14.2",
+          "title": "Online Fee Payment & Bank RTGS / NEFT Transfer Details"
+        },
+        {
+          "table_id": "15.1",
+          "title": "BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.2",
+          "title": "LL.B (3 Years) Merit Scholarship Based on Graduation Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.3",
+          "title": "National Entrance Test Merit Scholarship Slabs for School of Law (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "16.1",
+          "title": "LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "21.1",
+          "title": "Schedule for Orientation Programme (Tentative Dates)"
+        },
+        {
+          "table_id": "23.1",
+          "title": "UGC Fee Refund Percentage Matrix for School of Law (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "28.1",
+          "title": "School of Law Official Admission Hotline & University Contacts (Academic Year 2026-27)"
+        }
+      ],
+      "converted_tables": [
+        {
+          "table_id": "2.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "2.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "2.3",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "10.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.3",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "16.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "21.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "23.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "28.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        }
+      ]
+    },
+    {
+      "document_id": "SOB_POLICY_2026",
+      "school": "School of Business (SOB)",
+      "filename": "source_policy_sob.txt",
+      "source_doc": "SOB-Policy.pdf",
+      "file_path": "data\\ncu_raw\\admission_policies\\extracted\\source_policy_sob.txt",
+      "file_size_bytes": 84586,
+      "total_lines": 1003,
+      "total_words": 12272,
+      "total_characters": 84377,
+      "total_pages_detected": 30,
+      "raw_tables_count": 11,
+      "converted_nl_blocks_count": 11,
+      "pipe_table_lines_count": 54,
+      "raw_tables": [
+        {
+          "table_id": "1.3",
+          "title": "School of Business MBA Programmes, Approved Intake, and Minimum Eligibility Criteria (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "1.5",
+          "title": "Distribution of Seats for School of Business Programmes (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Mandatory Self-Attested Document Upload Checklist for School of Business Application"
+        },
+        {
+          "table_id": "10.1",
+          "title": "School of Business Important Dates & Admission Calendar (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "14.1",
+          "title": "School of Business Annual Fee Structure (Academic Year 2026-27, in INR)"
+        },
+        {
+          "table_id": "14.16",
+          "title": "School of Business Online RTGS / NEFT Fee Payment Bank Details"
+        },
+        {
+          "table_id": "15.A",
+          "title": "MBA & MBA-BA Admission Merit Scholarship Based on National Level Test (NLT) Scores (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "18.1",
+          "title": "Schedule for Orientation Programme (Tentative Dates)"
+        },
+        {
+          "table_id": "20.1",
+          "title": "UGC Fee Refund Percentage Matrix for School of Business (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "25.1",
+          "title": "School of Business Official Admission Hotline & University Contacts (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "14.2",
+          "title": "First Semester MBA Fee Payable at Admission (Academic Year 2026-27, in INR)"
+        }
+      ],
+      "converted_tables": [
+        {
+          "table_id": "1.3",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "1.5",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "10.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.16",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.A",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "18.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "20.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "25.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        }
+      ]
+    },
+    {
+      "document_id": "SOET_POLICY_2026",
+      "school": "School of Engineering & Technology (SOET)",
+      "filename": "source_policy_soet.txt",
+      "source_doc": "SOET-Policy.pdf",
+      "file_path": "data\\ncu_raw\\admission_policies\\extracted\\source_policy_soet.txt",
+      "file_size_bytes": 123024,
+      "total_lines": 1169,
+      "total_words": 18267,
+      "total_characters": 122686,
+      "total_pages_detected": 32,
+      "raw_tables_count": 17,
+      "converted_nl_blocks_count": 8,
+      "pipe_table_lines_count": 105,
+      "raw_tables": [
+        {
+          "table_id": "2.1",
+          "title": "SOET 4-Year BTech Programmes, Approved Intake & Eligibility (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "2.2",
+          "title": "SOET Postgraduate Programmes (2 Years), Approved Intake & Eligibility (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "2.3",
+          "title": "Centre for Media & Entertainment (CME) Programmes, Intake & Eligibility (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "8.1",
+          "title": "School of Engineering & Technology Seat Allocation Matrix (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Supernumerary Seats under PM Cares Scheme for COVID-Affected Children"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Mandatory Document Upload Checklist for SOET Programmes"
+        },
+        {
+          "table_id": "8.2",
+          "title": "(Contd.): Document Upload Checklist for MTech Programmes"
+        },
+        {
+          "table_id": "10.1",
+          "title": "School of Engineering & Technology Admission Schedule (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.1",
+          "title": "School of Engineering & Technology Annual Fee Structure (Academic Year 2026-27, in INR)"
+        },
+        {
+          "table_id": "15.2",
+          "title": "Bank RTGS / NEFT Online Payment Transfer Details for SOET"
+        },
+        {
+          "table_id": "16.1",
+          "title": "BTech, BCA, BSC Merit Scholarship Slabs on 12th Board Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "16.2",
+          "title": "National Entrance Test Merit Scholarships for BTech, BCA & BSc Programmes (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "16.3",
+          "title": "Postgraduate Qualifying Degree Merit Scholarships for MCA & MTech (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "16.4",
+          "title": "GATE, NIMCET & CUET-PG Merit Scholarship Slabs for MTech & MCA (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "19.1",
+          "title": "Schedule for Orientation Programme (Tentative Dates)"
+        },
+        {
+          "table_id": "21.1",
+          "title": "UGC Fee Refund Percentage Matrix for SOET (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "26.1",
+          "title": "School of Engineering & Technology Official Admission Hotline Directory"
+        }
+      ],
+      "converted_tables": [
+        {
+          "table_id": "2.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "2.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "2.3",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "10.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "19.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "21.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "26.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        }
+      ]
+    },
+    {
+      "document_id": "SOM_POLICY_2026",
+      "school": "School of Management & Liberal Studies (SOM&LS)",
+      "filename": "source_policy_som.txt",
+      "source_doc": "SOM-Policy.pdf",
+      "file_path": "data\\ncu_raw\\admission_policies\\extracted\\source_policy_som.txt",
+      "file_size_bytes": 124468,
+      "total_lines": 2060,
+      "total_words": 18443,
+      "total_characters": 122335,
+      "total_pages_detected": 30,
+      "raw_tables_count": 13,
+      "converted_nl_blocks_count": 13,
+      "pipe_table_lines_count": 116,
+      "raw_tables": [
+        {
+          "table_id": "2.1",
+          "title": "School of Management & Liberal Studies (SOM&LS) Approved Intake and Minimum Eligibility Criteria (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "2.3",
+          "title": "Distribution of Seats for School of Management & Liberal Studies Programmes (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "2.4",
+          "title": "Supernumerary Seats under PM Cares Scheme (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Self-Attested Documents to be Submitted with Online Application (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "10.1",
+          "title": "School of Management & Liberal Studies Important Dates & Admission Calendar (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "14.1",
+          "title": "School of Management & Liberal Studies Annual Fee Structure (Academic Year 2026-27, in INR)"
+        },
+        {
+          "table_id": "14.16",
+          "title": "Online Fee Payment & RTGS/NEFT Bank Account Details (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.A",
+          "title": "Fee Concession-cum-Scholarship Based on 12th Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.B",
+          "title": "Admission Scholarship Based on National Level Test (NLT / CUET-UG) Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.C",
+          "title": "Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "15.D",
+          "title": "Postgraduate Admission Scholarship Based on National-level Test (NLT / CUET-PG) Score (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "20.1",
+          "title": "UGC Fee Refund Percentage Matrix for SOM&LS (Academic Year 2026-27)"
+        },
+        {
+          "table_id": "25.1",
+          "title": "Admission Helpline & Official University Contacts (Academic Year 2026-27)"
+        }
+      ],
+      "converted_tables": [
+        {
+          "table_id": "2.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "2.3",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "2.4",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "8.2",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "10.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "14.16",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.A",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.B",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.C",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "15.D",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "20.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        },
+        {
+          "table_id": "25.1",
+          "title": "Converted to Natural Language Sentences for RAG and NLP Chunking:"
+        }
+      ]
+    }
+  ]
+}

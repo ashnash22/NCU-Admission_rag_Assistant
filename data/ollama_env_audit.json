@@ -1,0 +1,18 @@
+{
+  "ollama_installed": false,
+  "ollama_service_running": false,
+  "installed_models": [],
+  "total_ram_gb": 7.77,
+  "available_ram_gb": 2.19,
+  "cuda_available": false,
+  "gpu_name": "None",
+  "baseline_assets": {
+    "chunk_count": 378,
+    "chunk_hash": "27880d9f17b693fe36f8ab042ddfca4afb9de81be7eb9703c38c9833b9884d06",
+    "bm25_count": 378,
+    "emb_count": 378,
+    "emb_dim": 1024,
+    "qdrant_count": 378,
+    "qdrant_dim": 1024
+  }
+}

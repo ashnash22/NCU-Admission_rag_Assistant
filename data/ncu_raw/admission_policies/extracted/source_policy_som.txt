@@ -1,0 +1,2060 @@
+================================================================================
+SOURCE: School of Management & Liberal Studies Admission Policy
+CATEGORY: ADMISSION_POLICIES
+SCHOOL: School of Management & Liberal Studies (SOM&LS)
+INSTITUTION: The NorthCap University (NCU), Gurugram, Haryana
+PROGRAMMES: BBA (General, Digital Marketing, Business Analytics, Entrepreneurship & Family Business), BCom (Hons, Financial Markets), BA (Hons - Economics, Psychology, English), M.Com (BFSI), MA (Psychology, English)
+ACADEMIC YEAR: 2026-27
+DOCUMENT: https://www.ncuindia.edu/wp-content/uploads/SOM-Policy.pdf
+PAGE OR SECTION: All Sections (Pages 1 to 30)
+RETRIEVED AT: 2026-10-17T20:47:28.002980+00:00
+EXTRACTION METHOD: pymupdf_pdf_parser_with_nlp_rag_enrichment
+VERIFICATION STATUS: Extracted, Validated, and Enriched with Keywords & Tabular Sentences
+================================================================================
+
+RAG DOCUMENT CONTEXT & RETRIEVAL METADATA:
+- Institution: The NorthCap University (NCU), HUDA Sector-23A, Gurugram, Haryana 122017.
+- Academic Unit: School of Management & Liberal Studies (SOM&LS).
+- Statutory Status & Accreditations: Recognised by the University Grants Commission (UGC) under Section 2(f) and Section 22(1) with 12(b) status; AICTE aligned.
+- Degree Programmes Governed:
+- Undergraduate (UG): Bachelor of Business Administration (BBA - General, 3/4 Years Hons NEP 2020), BBA in Digital Marketing (BBA-DM, 3 Years), BBA in Business Analytics (BBA-BA, 3 Years), BBA in Entrepreneurship & Family Business (BBA-E&FB, 3 Years), Bachelor of Commerce (Hons) (BCom (Hons), 3 Years), BCom (Hons) in Financial Markets (BCom (Hons)-FM, 3 Years), Bachelor of Arts (Hons) in Economics (BA (Hons)-Eco, 3 Years), Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy, 3 Years), Bachelor of Arts (Hons) in English (BA (Hons)-Eng, 3 Years).
+- Postgraduate (PG): Master of Commerce in Banking, Financial Services and Insurance (M.Com (BFSI), 2 Years), Master of Arts in Psychology (MA-Psy, 2 Years), Master of Arts in English (MA-Eng, 2 Years).
+- Approved Seat Intake: Total proposed intake of 400 seats (UG: 350 seats, PG: 50 seats) across all 12 programmes, plus 8 supernumerary Kashmiri Migrant seats = 408 total seats.
+- Core Policy Topics: Minimum Academic Eligibility Criteria, Qualifying Entrance Examinations (CUET-UG, CUET-PG, National Tests, NCU Institutional Entrance Test), Approved Intake by Programme, Category-wise Seat Distribution Matrix (General Category, Children of NRI/International 15%, SC 10% of 25% Haryana, OBC 27%, Kashmiri Migrants Supernumerary 1 seat per branch, PM Cares Supernumerary 2 seats each for BCom Hons, BA Psy, BA Eng), Specialisation Choice Allotment Guidelines, Multiple Entry and Exit Scheme (MEES), Academic Bank of Credits (ABC), Self-Attested Document Checklists for Application and Verification, Admission Calendar & Important Dates, Annual Fee Structure & Registration Payments, Merit-based Scholarships (12th Board Score slabs of 35% and 25%, CUET-UG score slabs of 35% and 25%, Postgraduate Degree score Rs. 25,000 scholarship, CUET-PG score slabs of 30% and 20%, Single Girl Child 15%, Alumni 10%, University Staff/Spouse 25%), UGC-Compliant Fee Refund & Cancellation Policy, and Mid-Course Withdrawal Rules.
+================================================================================
+
+--- PAGE 1 OF 30 ---
+
+Admission Policy 2026-27
+www.ncuindia.edu
+School of Management
+and Liberal Studies (SOM&LS)
+Recognised by the University Grants Commission
+Accorded UGC 12 (b) Status
+
+========================================
+
+--- PAGE 2 OF 30 ---
+
+2
+Admission
+26-2027
+POLICY
+School of Management
+& Liberal Studies
+For the Academic Year 2026-27
+DISCLAIMER
+While every eﬀort has been made to ensure that the information in this brochure is accurate 
+at the time of publication (January 2026), all matters that it covers may be subject to change 
+without notice. The information is meant for illustrative purposes only, and cannot be quoted 
+as authority, for which the rules, regulations and notifications concerned shall be referred to. In 
+particular, information about the structure of studies of the diﬀerent branches of Engineering, 
+Management and Law taught at the university is subject to continuous upgradation. The 
+University does not intend, by the publication of this brochure, to create any contractual or 
+other legal relations with students, their advisors or any other stakeholders and the university 
+reserves the exclusive right to change or withdraw any statement in this brochure without 
+notice.
+We have no other branch or campus in India. NCU trademark has been registered vide 
+Registration no. 3001127 dated 8th September 2016.
+Admission Policy
+Bachelor of Business Administration (BBA)-General
+BBA in Digital Marketing
+BBA in Business Analytics
+BBA in Entrepreneurship & Family Business
+Bachelor of Commerce (Hons)
+Bachelor of Commerce (Hons) in Financial Markets
+Bachelor of Arts (Hons) Economics
+Bachelor of Arts (Hons) in Psychology
+Bachelor of Arts (Hons) English
+Master of Commerce (BFSI)
+Master of Arts in Psychology
+Master of Arts in English
+
+========================================
+
+--- PAGE 3 OF 30 ---
+
+3
+Admission
+
+26-2027
+POLICY
+
+This policy shall be called the 'ADMISSION POLICY 2026' (AP - 2026) for admission to the degree programmes offered by THE
+
+SCHOOL OF MANAGEMENT & LIBERAL STUDIES, THE NORTHCAP UNIVERSITY, GURUGRAM, at the postgraduate and the
+
+undergraduate levels.
+
+This Admission Policy 2026 is approved by the Board of Management of The NorthCap University, Gurugram. All admissions shall
+
+be made strictly in accordance with merit in a fair and transparent manner on the basis of minimum eligibility criteria as prescribed
+
+for each programme.
+
+1.	
+APPLICABILITY
+
+1.1	
+This "Admission Policy 2026" is valid for the academic year 2026-27 and shall be applicable for admissions of all resident
+
+Indian students to UG/PG programmes of School of Management & Liberal Studies and also covers children/wards of Non
+
+Resident Indians (NRIs)/International students wherever applicable.
+
+1.2	
+The university has a comprehensive and transparent policy regarding fee structure, refund, cancellation & withdrawal.
+
+The Refund & Cancellation policy is in line with UGC/MOE/AICTE policy on the matter as per UGC Notification dated 12th
+
+June 2024 & any subsequent notifications.
+
+2.	
+PROGRAMMES OFFERED BY THE SCHOOL OF MANAGEMENT & LIBERAL STUDIES - THEIR INTAKE AND MINIMUM ELIGIBILITY CRITERIA FOR THE YEAR 2026-27
+
+### Table 2.1: School of Management & Liberal Studies (SOM&LS) Approved Intake and Minimum Eligibility Criteria (Academic Year 2026-27)
+
+| S. No. | Department & Programme Title | Approved Intake | Minimum Academic Eligibility & Qualifying Entrance Examinations |
+|---|---|---|---|
+| **Undergraduate Programmes** | | | |
+| **Department of Management & Commerce** | | | |
+| 1 | Bachelor of Business Administration (BBA) - General (3/4 Years** Hons.) | 60 | 10+2 examination conducted by Central Board of Secondary Education (CBSE) or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| 2 | Bachelor of Business Administration in Digital Marketing (BBA-DM) (3 Years) | 60 (Shared pool with BBA-BA and BBA-E&FB; Total BBA Intake = 120) | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| 3 | Bachelor of Business Administration in Business Analytics (BBA-BA) (3 Years) | Shared within BBA specialization pool (Total BBA Intake = 120) | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| 4 | Bachelor of Business Administration in Entrepreneurship & Family Business (BBA-E&FB) (3 Years) | Shared within BBA specialization pool (Total BBA Intake = 120) | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| 5 | Bachelor of Commerce (Hons) (BCom (Hons)) (3 Years) | 100 (Shared intake pool for BCom (Hons) and BCom (Hons)-FM) | 10+2 examination conducted by Central Board of Secondary Education (CBSE) or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| 6 | Bachelor of Commerce (Hons) in Financial Markets (BCom (Hons)-FM) (3 Years) | Shared pool of 100 with BCom (Hons) | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| 7 | Bachelor of Arts (Hons) in Economics (BA (Hons)-Eco) (3 Years) | 20 | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| **Department of Psychology** | | | |
+| 8 | Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) (3 Years) | 80 | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| **Centre for Language Learning** | | | |
+| 9 | Bachelor of Arts (Hons) in English (BA (Hons)-Eng) (3 Years) | 30 | 10+2 examination conducted by CBSE or equivalent examination from a recognized board in any stream. Must qualify CUET-UG / Any other National Test in the discipline of UG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of UG programme. |
+| **Postgraduate Programmes (2 Years)** | | | |
+| **Department of Management & Commerce** | | | |
+| 10 | Master of Commerce - M. Com (BFSI) (2 Years) | 20 | Candidate must have successfully completed a Bachelor's degree from a recognized University. Must qualify CUET-PG / Any other National Test in the discipline of PG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of PG programme. |
+| **Department of Psychology** | | | |
+| 11 | Master of Arts in Psychology (MA-Psy) (2 Years) | 20 | Candidate must have successfully completed a Bachelor's degree from a recognized University. Must qualify CUET-PG / Any other National Test in the discipline of PG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of PG programme. |
+| **Centre for Language Learning** | | | |
+| 12 | Master of Arts in English (MA-Eng) (2 Years) | 10 | Candidate must have successfully completed a Bachelor's degree from a recognized University. Must qualify CUET-PG / Any other National Test in the discipline of PG programme. In case a student has not appeared in any of the above-mentioned entrance examinations, NCU will conduct its own entrance test in the discipline of PG programme. |
+| - | **TOTAL APPROVED INTAKE** | **400** | Across all 12 Undergraduate and Postgraduate Programmes at School of Management & Liberal Studies (SOM&LS), The NorthCap University. |
+
+Footnotes:
+- `**` BBA is a 3 years / 4 years (optional) Honours degree programme aligned with the New Education Policy (NEP 2020).
+- `*` The programme is approved by the NCU Academic Council, submitted for approval of Directorate of Higher Education, Haryana (DHE) Govt. of Haryana.
+
+### Table 2.1 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission to the Bachelor of Business Administration (BBA) – General programme at the Department of Management & Commerce, School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27, the duration is 3 years or 4 years (optional Honours aligned with NEP 2020), and the approved intake is 60 students. Candidates must have passed the 10+2 examination conducted by CBSE or an equivalent examination from a recognized board in any stream, and must qualify CUET-UG, any other national-level test in the UG discipline, or the NCU institutional entrance test.
+- For admission to the Bachelor of Business Administration in Digital Marketing (BBA-DM) 3-Year programme at SOM&LS, NCU Gurugram, the approved intake is 60 seats (sharing a combined 120-seat BBA pool with BBA-General and specialisations). Candidates from any stream who passed 10+2 from CBSE or an equivalent recognized board are eligible, subject to qualifying CUET-UG, a relevant national entrance test, or the NCU entrance test.
+- For admission to the Bachelor of Business Administration in Business Analytics (BBA-BA) 3-Year programme at SOM&LS, NCU Gurugram, the intake is offered within the 120-seat BBA programme pool. Eligible applicants must have passed 10+2 in any stream from CBSE or a recognized equivalent board and qualify CUET-UG, another national entrance test, or the NCU entrance test.
+- For admission to the Bachelor of Business Administration in Entrepreneurship & Family Business (BBA-E&FB) 3-Year programme at SOM&LS, NCU Gurugram, the intake is offered within the 120-seat BBA programme pool. Candidates must have passed 10+2 in any stream from CBSE or an equivalent board and qualify CUET-UG, a national entrance test, or the NCU entrance test.
+- For admission to the Bachelor of Commerce (Hons) (BCom (Hons)) 3-Year programme and Bachelor of Commerce (Hons) in Financial Markets (BCom (Hons)-FM) 3-Year programme at the Department of Management & Commerce, SOM&LS, NCU Gurugram, the combined approved intake is 100 students. Candidates from any stream who have passed the 10+2 examination from CBSE or an equivalent recognized board are eligible, provided they qualify CUET-UG, another national-level test in commerce/UG discipline, or the NCU entrance test.
+- For admission to the Bachelor of Arts (Hons) in Economics (BA (Hons)-Eco) 3-Year programme at the Department of Management & Commerce, SOM&LS, NCU Gurugram for Academic Year 2026-27, the approved intake is 20 students. Candidates must have passed 10+2 from CBSE or an equivalent recognized board in any stream and must qualify CUET-UG, any national test in the UG discipline, or the NCU entrance test.
+- For admission to the Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) 3-Year programme at the Department of Psychology, SOM&LS, NCU Gurugram for Academic Year 2026-27, the approved intake is 80 students. Candidates from any academic stream who passed 10+2 from CBSE or an equivalent recognized board are eligible upon qualifying CUET-UG, another national-level test, or the NCU entrance test.
+- For admission to the Bachelor of Arts (Hons) in English (BA (Hons)-Eng) 3-Year programme at the Centre for Language Learning, SOM&LS, NCU Gurugram for Academic Year 2026-27, the approved intake is 30 students. Eligibility requires passing 10+2 from CBSE or an equivalent recognized board in any stream, and qualifying CUET-UG, a national test, or the NCU entrance test.
+- For admission to the Master of Commerce in Banking, Financial Services and Insurance (M.Com (BFSI)) 2-Year Postgraduate programme at the Department of Management & Commerce, SOM&LS, NCU Gurugram, the approved intake is 20 students. Applicants must hold a successfully completed Bachelor's degree from a recognized university and must qualify CUET-PG, any other national test in the PG discipline, or the NCU entrance test.
+- For admission to the Master of Arts in Psychology (MA-Psy) 2-Year Postgraduate programme at the Department of Psychology, SOM&LS, NCU Gurugram, the approved intake is 20 students. Applicants must have completed a Bachelor's degree from a recognized university and qualify CUET-PG, any other national test in the PG discipline, or the NCU entrance test.
+- For admission to the Master of Arts in English (MA-Eng) 2-Year Postgraduate programme at the Centre for Language Learning, SOM&LS, NCU Gurugram, the approved intake is 10 students. Applicants must hold a Bachelor's degree from a recognized university and qualify CUET-PG, a national entrance test in the PG discipline, or the NCU entrance test.
+- The total approved intake across the School of Management & Liberal Studies (SOM&LS) at The NorthCap University for Academic Year 2026-27 is 400 seats (Undergraduate: 350 seats; Postgraduate: 50 seats).
+- General admission requirements across all SOM&LS programmes stipulate that where an applicant has not appeared in CUET-UG, CUET-PG, or another designated national entrance examination, The NorthCap University will administer its own institutional entrance test in the discipline of the applied programme.
+
+========================================
+
+--- PAGE 5 OF 30 ---
+
+5
+Admission
+
+26-2027
+POLICY
+
+shown in the table above is subject to change by the university. An increase/decrease in intake of up to 20% of seats
+
+could take place within the total intake without compromising quality and minimum eligibility criteria.
+
+(iii)	
+Admission will be based solely on the merit criteria as per procedure while ensuring an overall intake of 25% of total
+
+seats for Haryana residents.
+
+(iv)	
+The applicants may note that merely meeting minimum eligibility criteria shall not assure admission to the applied
+
+programme. Admission shall be strictly based on merit and the university reserves the right to decide the merit cutoffs
+
+for various programmes and subsequent notification.
+
+(v)	
+Merit will be determined after equalisation of scores from different entrance tests as decided by the admissions
+
+committee.
+
+2.2	
+Guidelines for allotting specialisations in SOM&LS (UG) programmes are as follows:
+
+1.	
+Students can indicate their preferred specialisation choice in a particular programme in the application form at the time of
+
+application. Students can give their choices in a particular programme in order of priority.
+
+2.	
+The seats shall be allotted to students based on merit and their indicated preferences based on the availability of seats.
+
+3.	
+After successful completion, all the students enrolled in these specialisation tracks shall get their regular UG degree in
+
+their respective chosen programme. Further, in addition to the UG degree in the programme, an additional certificate
+
+mentioning the specialisation done will also be awarded to these students.
+
+4.	
+In case, a student voluntarily withdraws from specialisation but continues his/her degree, he/she shall be awarded only
+the UG degree in the chosen programme, subject to his/her fulfilling the total credit requirements as prescribed for the
+3 Years.
+
+========================================
+
+--- PAGE 6 OF 30 ---
+
+6
+Admission
+
+26-2027
+POLICY
+
+Postgraduate (PG) Programmes - Entry or Exit Options and Certifications
+
+For a two-year Master's programme, the following exit options are available:
+
+START PG
+
+Year 1 → PG Diploma → (Exit or Continue/Entry)
+
+(on earning a minimum of 40 credits & 4 credits of vocational course/Internship)
+
+Year 2 → Master's Degree
+
+(on successful completion of all programme requirements)
+
+Note:
+
+One-year Master's programmes are permitted only for students with a 4-year UG degree (Honours/Research) who
+
+directly join the Year 2 of the PG Programme.
+
+Academic Bank of Credits (ABC)
+
+The Academic Bank of Credits (ABC) is a digital credit repository established by the University Grants Commission (UGC) to support
+
+the MEES. Under ABC:
+
+•	
+Students can accumulate, store, transfer, and redeem credits earned across multiple institutions.
+
+•	
+Credits remain valid for a stipulated time (typically up to 7 years).
+
+The ABC ensures flexibility, especially for learners who face life or career interruptions during their academic journey.
+
+Important Notes:
+
+Students must ensure that their institutions are ABC-compliant for the benefits of credit transfer and re-entry. Institutions implementing
+
+MEES must align with the National Higher Education Qualifications Framework (NHEQF) and register with the ABC portal.
+
+TABLES ON PAGE 6:
+
+### 2.3 DISTRIBUTION OF SEATS FOR THE PROGRAMMES AT THE SCHOOL OF MANAGEMENT & LIBERAL STUDIES, THE NORTHCAP UNIVERSITY, GURUGRAM
+
+### Table 2.3: Distribution of Seats for School of Management & Liberal Studies Programmes (Academic Year 2026-27)
+
+| Programme | Proposed Intake | General Category | Children of NRI/ International Students (15%) | SC (10%) of 25% | OBC (27%) | Kashmiri Migrant (1 seat in each branch, super numerary) | Total No. of seats |
+|---|---|---|---|---|---|---|---|
+| BBA-General<br>BBA in Digital Marketing<br>BBA in Business Analytics<br>BBA in Entrepreneurship & Family Business | 120 | 67 | 18 | 3 | 32 | 1 | 121 |
+| BCom (Hons)<br>BCom (Hons) in Financial Markets | 100 | 55 | 15 | 3 | 27 | 1 | 101 |
+| BA (Hons) in Psychology | 80 | 45 | 12 | 2 | 21 | 1 | 81 |
+| BA (Hons) in Economics | 20 | 11 | 3 | 1 | 5 | 1 | 21 |
+| BA (Hons) in English | 30 | 17 | 4 | 1 | 8 | 1 | 31 |
+| M. Com (BFSI) | 20 | 11 | 3 | 1 | 5 | 1 | 21 |
+| MA in Psychology | 20 | 11 | 3 | 1 | 5 | 1 | 21 |
+| MA in English | 10 | 5 | 1 | 1 | 3 | 1 | 11 |
+| **Total School of Management & Liberal Studies Seats** | **400** | **222** | **59** | **13** | **106** | **8** | **408** |
+
+Note: Seats remaining vacant in any of the categories including NRI but excluding Kashmiri Migrants shall be merged in General category.
+
+### Table 2.3 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For the Bachelor of Business Administration group of programmes (BBA-General, BBA in Digital Marketing, BBA in Business Analytics, and BBA in Entrepreneurship & Family Business) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: The proposed base intake is 120 seats. The seat distribution across categories is: General Category has 67 seats; Children of NRI / International Students quota (15%) has 18 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 3 seats; Other Backward Classes (OBC) reservation (27%) has 32 seats; Kashmiri Migrant supernumerary quota (1 seat in each branch) has 1 seat; resulting in a total of 121 seats.
+- For the Bachelor of Commerce group of programmes (BCom (Hons) and BCom (Hons) in Financial Markets) at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 100 seats. The seat distribution across categories is: General Category has 55 seats; Children of NRI / International Students quota (15%) has 15 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 3 seats; Other Backward Classes (OBC) reservation (27%) has 27 seats; Kashmiri Migrant supernumerary quota (1 seat in each branch) has 1 seat; resulting in a total of 101 seats.
+- For the Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) programme at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 80 seats. The seat distribution across categories is: General Category has 45 seats; Children of NRI / International Students quota (15%) has 12 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 2 seats; Other Backward Classes (OBC) reservation (27%) has 21 seats; Kashmiri Migrant supernumerary quota has 1 seat; resulting in a total of 81 seats.
+- For the Bachelor of Arts (Hons) in Economics (BA (Hons)-Eco) programme at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 20 seats. The seat distribution across categories is: General Category has 11 seats; Children of NRI / International Students quota (15%) has 3 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 1 seat; Other Backward Classes (OBC) reservation (27%) has 5 seats; Kashmiri Migrant supernumerary quota has 1 seat; resulting in a total of 21 seats.
+- For the Bachelor of Arts (Hons) in English (BA (Hons)-Eng) programme at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 30 seats. The seat distribution across categories is: General Category has 17 seats; Children of NRI / International Students quota (15%) has 4 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 1 seat; Other Backward Classes (OBC) reservation (27%) has 8 seats; Kashmiri Migrant supernumerary quota has 1 seat; resulting in a total of 31 seats.
+- For the Master of Commerce in Banking, Financial Services and Insurance (M. Com (BFSI)) programme at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 20 seats. The seat distribution across categories is: General Category has 11 seats; Children of NRI / International Students quota (15%) has 3 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 1 seat; Other Backward Classes (OBC) reservation (27%) has 5 seats; Kashmiri Migrant supernumerary quota has 1 seat; resulting in a total of 21 seats.
+- For the Master of Arts in Psychology (MA in Psychology) programme at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 20 seats. The seat distribution across categories is: General Category has 11 seats; Children of NRI / International Students quota (15%) has 3 seats; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 1 seat; Other Backward Classes (OBC) reservation (27%) has 5 seats; Kashmiri Migrant supernumerary quota has 1 seat; resulting in a total of 21 seats.
+- For the Master of Arts in English (MA in English) programme at SOM&LS, NCU Gurugram for Academic Year 2026-27: The proposed base intake is 10 seats. The seat distribution across categories is: General Category has 5 seats; Children of NRI / International Students quota (15%) has 1 seat; Scheduled Caste (SC) reservation (10% of 25% Haryana resident seats) has 1 seat; Other Backward Classes (OBC) reservation (27%) has 3 seats; Kashmiri Migrant supernumerary quota has 1 seat; resulting in a total of 11 seats.
+- Vacant Seat Merger Rule: Seats remaining vacant in any of the categories including NRI but excluding Kashmiri Migrants shall be merged in General category upon completion of the admission cycles.
+- Total seats across the School of Management & Liberal Studies at The NorthCap University: The cumulative proposed base intake across all 12 programmes is 400 seats (General Category: 222 seats; Children of NRI/International: 59 seats; Haryana SC: 13 seats; OBC: 106 seats). With 8 supernumerary seats allocated to Kashmiri Migrants (1 seat per branch/programme), the aggregate seat total is 408 seats. In addition, 2 supernumerary seats each are provided under the PM Cares scheme for COVID-orphaned children in BCom (Hons), BA (Hons) in Psychology, and BA (Hons) in English.
+
+========================================
+
+--- PAGE 7 OF 30 ---
+
+7
+Admission
+
+26-2027
+POLICY
+
+2.4	
+SUPERNUMERARY SEATS IN THE UNIVERSITY FOR ACADEMIC YEAR 2026-2027
+
+Supernumerary seats to accommodate children who have lost their parent during the COVID pandemic, in alignment with the "PM
+
+Cares" Scheme initiated by the Government of India.
+
+3.	
+DEFINITIONS
+
+3.1	
+INDIAN NATIONALS: All Indian nationals from any part of the country, who comply with the minimum eligibility criteria,
+
+are eligible to apply.
+
+3.2	
+CHILDREN of NRIs/INTERNATIONAL APPLICANTS: The applicant must be a child/ward of a Non-Resident Indian
+
+(NRI)/as defined under Income Tax Act and must comply with the minimum eligibility criteria to be eligible under
+
+this category. In addition, international applicants can also apply under this category and their admission will be
+
+based on the aggregate marks secured in Classes X and XII for admission to the undergraduate programmes and
+
+on the aggregate marks secured in Classes 10 and 12 or an equivalent of their qualification.  Applicants who have
+
+obtained a foreign qualification at the Class 12 /Bachelor's or an equivalent level would be required to submit a
+
+certificate of equivalence from AIU (Association of Indian Universities). International applicants will have to get all
+
+clearances, including but not limited to visa requirements etc. from all statutory bodies of their respective countries
+
+and India. Applicants admitted under this category will pay a higher fee as per Clause 14.1 of this AP - 2026.
+
+The extra fee collected from these students will be used to give fee concessions to students on merit-cum-means
+
+programme/category in which admission is sought.
+
+### Table 2.4: Supernumerary Seats under PM Cares Scheme (Academic Year 2026-27)
+
+| S. No. | Programme | No. of Supernumerary Seats (PM Cares Scheme) |
+|---|---|---|
+| 1 | Bachelor of Commerce (Hons) (BCom (Hons)) | 02 |
+| 2 | Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) | 02 |
+| 3 | Bachelor of Arts (Hons) in English (BA (Hons)-Eng) | 02 |
+
+### Table 2.4 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- In alignment with the "PM Cares" scheme initiated by the Government of India, The NorthCap University has reserved supernumerary seats to accommodate children who have lost their parent during the COVID pandemic for Academic Year 2026-27.
+- For the Bachelor of Commerce (Hons) (BCom (Hons)) programme at School of Management & Liberal Studies (SOM&LS), NCU Gurugram, 02 supernumerary seats are allocated under the PM Cares scheme.
+- For the Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) programme at SOM&LS, NCU Gurugram, 02 supernumerary seats are allocated under the PM Cares scheme.
+- For the Bachelor of Arts (Hons) in English (BA (Hons)-Eng) programme at SOM&LS, NCU Gurugram, 02 supernumerary seats are allocated under the PM Cares scheme.
+
+========================================
+
+--- PAGE 8 OF 30 ---
+
+8
+Admission
+
+26-2027
+POLICY
+
+5.4	
+Students/parents are cautioned not to use any intermediary or broker for securing admission. Besides being illegal, such 
+	
+an action could render the candidate ineligible to participate in the admission process. If parents or students are 
+	
+approached by any such bogus agents, they should report their details to the Registrar, The NorthCap University, 
+	
+Gurugram. NCU has not authorised any person/body whatsoever for any part of the Admission Process including 
+	
+counseling of students/parents.
+5.5	
+A student who wishes to be admitted after a gap period of one year and/or more (after passing the 10+2/Graduation 
+	
+examination) shall submit at the time of admission, an affidavit duly notarised, justifying the reasons for the gap period 
+	
+and certifying that he/she had not taken admission in any college/university or had not been rusticated or had not 
+	
+been sentenced to jail for a criminal offence. In case a student had taken admission in any other college/university 
+	
+during the gap years he/she shall have to provide an NOC/migration certificate from the said college/university. He/she 
+	
+will necessarily have to comply with the minimum eligibility criteria including programme wise applicable entrance
+
+examination, if any.
+
+6.	
+ADMISSIONS COMMITTEE
+
+6.1	
+Admissions shall be made by the Admissions Committee comprising of faculty and administrative staff of the school/
+
+university to be nominated by the Vice Chancellor.
+
+6.2	
+The committee shall scrutinise the application forms for admission of the candidates in accordance with the eligibility
+
+criteria prescribed in this 'Admission Policy 2026-27'.
+
+6.3	
+The decision of the Admissions Committee on any matter concerning the Admission Policy shall be final and binding on
+
+all concerned, subject to review as per Clause 17 (Grievances and Redressal Mechanism) of this AP-2026.
+
+7.	
+ADMISSION NOTICE
+
+7.1	
+To fill the seats for UG/PG programmes offered for the Academic Session 2026-27, the university shall publish an
+
+admission notice inviting applications from interested candidates.
+
+7.2	
+A copy of the admission notice along with this 'Admission Brochure 2026-27' shall be uploaded on the website of the
+
+university www.ncuindia.edu for the information of all concerned.
+
+8.	
+HOW TO APPLY
+
+8.1	
+A candidate can participate in the admission process ONLY through filling of an online application on the university's
+
+website www.ncuindia.edu. Students can fill in the form online and pay the Application fee of Rs. 1500/- (non-
+
+refundable) online, and upload self-attested scanned copies of documents mentioned in Clause 8.2. They will receive
+
+an email confirmation for their online application.
+
+8.2	
+SELF-ATTESTED DOCUMENTS TO BE SUBMITTED WITH APPLICATION
+
+NOTE: These certificates/documents are required for all courses:
+
+### Table 8.2: Self-Attested Documents to be Submitted with Online Application (Academic Year 2026-27)
+
+| S.No. | Programme | Documents Required |
+|---|---|---|
+| 1 | Bachelor of Business Administration (BBA) | i. Class X marksheet (as proof of date of birth)<br>ii. Class XII (or equivalent) marksheet<br>iii. Passport Size Photo<br>iv. Aadhar Card<br>v. ABC ID Card<br>vi. National Level Test Scorecard (CUET-UG / relevant test) if Applicable<br>vii. Income Certificate if Applicable |
+| 2 | BBA in Digital Marketing | (Same as above) |
+| 3 | BBA in Entrepreneurship & Family Business | (Same as above) |
+| 4 | BBA in Business Analytics | (Same as above) |
+| 5 | Bachelor of Commerce (Hons) (BCom (Hons)) | (Same as above) |
+| 6 | BCom (Hons) in Financial Markets | (Same as above) |
+| 7 | Bachelor of Arts (Hons) in Psychology | (Same as above) |
+| 8 | Bachelor of Arts (Hons) in Economics | (Same as above) |
+| 9 | Bachelor of Arts (Hons) in English | (Same as above) |
+| 10 | Master of Commerce - M. Com (BFSI) | i. Class X marksheet (as proof of date of birth)<br>ii. Class XII (or an equivalent) marksheet<br>iii. UG Degree final semester marksheet with grand total<br>iv. Passport Size Photo<br>v. Aadhar Card<br>vi. ABC ID Card<br>vii. National Level Test Scorecard (CUET-PG / relevant test) if Applicable<br>viii. Income Certificate if Applicable |
+| 11 | Master of Arts in Psychology (MA in Psychology) | (Same as above for PG) |
+| 12 | Master of Arts in English (MA in English) | (Same as above for PG) |
+
+NOTE: These certificates/documents are required for all courses.
+
+### Table 8.2 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For undergraduate (UG) admissions to programmes at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27—including Bachelor of Business Administration (BBA General), BBA in Digital Marketing, BBA in Entrepreneurship & Family Business, BBA in Business Analytics, Bachelor of Commerce (BCom Hons), BCom (Hons) in Financial Markets, BA (Hons) in Psychology, BA (Hons) in Economics, and BA (Hons) in English—applicants are required to upload self-attested scanned copies of the following mandatory documents with their online application: (1) Class X marksheet as proof of date of birth, (2) Class XII (or equivalent) marksheet, (3) Recent passport-size photograph, (4) Aadhar Card, (5) ABC ID Card (Academic Bank of Credits), (6) National Level Test Scorecard (such as CUET-UG) if applicable, and (7) Income Certificate if applicable.
+- For postgraduate (PG) admissions to programmes at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27—including Master of Commerce in Banking, Financial Services and Insurance (M.Com BFSI), Master of Arts in Psychology (MA in Psychology), and Master of Arts in English (MA in English)—applicants are required to upload self-attested scanned copies of the following mandatory documents with their online application: (1) Class X marksheet as proof of date of birth, (2) Class XII (or equivalent) marksheet, (3) Undergraduate (UG) Degree final semester marksheet showing grand total marks/CGPA, (4) Recent passport-size photograph, (5) Aadhar Card, (6) ABC ID Card (Academic Bank of Credits), (7) National Level Test Scorecard (such as CUET-PG) if applicable, and (8) Income Certificate if applicable.
+
+========================================
+
+--- PAGE 9 OF 30 ---
+
+9
+Admission
+
+26-2027
+POLICY
+
+8.3 	
+SELF-ATTESTED COPIES TO BE SUBMITTED DURING DOCUMENT VERIFICATION
+
+3 passport-sized photographs, aadhar card, medical fitness certificate, migration certificate, character certificate, Anti-
+
+ragging declaration by student and parent, ABC ID Document.
+
+Notes:
+
+•	
+If applicants total household Annual income is less than 8 lakhs. Income proof document to be submitted - ITR/Bank
+
+Statement/notarized affidavit on a Rs 100/- stamp paper signed by a first class Judicial magistrate/ SDM/ Executive Magistrate.
+
+•	
+In addition to the above, Haryana domicile/Haryana SC certificate (Form 2 & Form 3 enclosed) should be attached, for those
+
+who are applying in Haryana General or Haryana Scheduled Caste Category.
+
+•	
+Kashmiri Migrants should attach J&K Migrant's certificate issued from Government of Jammu & Kashmir Office of the Relief &
+
+Rehabilitation Commissioner (M) Jammu, with the application form.
+
+8.4	
+ADMISSION BROCHURE: The Admission Policy 2026-27 for admission to all UG/PG  programmes of the School of Management &
+
+Liberal Studies shall be available in soft copy form on the university website. All candidates are advised to thoroughly
+
+read the entire Admission Policy 2026-27 before applying for admission.
+
+8.5	
+Applicants should submit only one application form for the selected programme.
+
+8.6	
+It is made clear that admissions shall be made strictly on merit, to those who have applied on the prescribed form, within
+
+the stipulated time limit prescribed in this Admission Policy 2026-27 or as may be amended and uploaded on the
+
+website and whose application has not been invalidated due to any deficiency. Applications which are incomplete and
+
+not in the prescribed form and not accompanied by the self-attested copies of documents as given in Clause 8.2 of AP
+
+- 2026-27 shall be rejected.
+
+9.	
+ACKNOWLEDGEMENT OF APPLICATION FORMS
+
+9.1	
+Online applications shall be acknowledged by e-mail confirmation.
+
+9.2	
+The receipt/acknowledgement shall constitute the only evidence for timely submission of the application form.
+
+10.	
+IMPORTANT DATES FOR ALL PROGRAMMES
+
+10.1	
+Important Dates for All Programmes - BBA, BBA Specialization in Digital Marketing, BBA Specialization in Business Analytics,
+
+BBA Entrepreneurship & Family Business, BCom (Hons), BCom (Hons) Financial Markets, BA (Hons) Psychology, MA
+
+Psychology, BA (Hons) Economics, BA (Hons) English, MA English and BA Journalism & Mass Communication.
+
+10.2	
+The above dates do not apply to NRI/International students. For their deadlines/dates they must refer to "Admission
+
+Policy 2026-27 Annexures" applicable for children/wards of NRI/International students.
+
+10.3	
+Dates are tentative and subject to changes. Changes in date if at all will be uploaded/notified on the website www.
+
+ncuindia.edu.
+
+TABLES ON PAGE 9:
+
+### Table 10.1: School of Management & Liberal Studies Important Dates & Admission Calendar (Academic Year 2026-27)
+**Programmes Covered:** BBA, BBA in Digital Marketing, BBA in Business Analytics, BBA in Entrepreneurship & Family Business, BCom (Hons), BCom (Hons) in Financial Markets, BA (Hons) in Psychology, BA (Hons) in Economics, BA (Hons) in English, M.Com (BFSI), MA in Psychology, MA in English, and BA Journalism & Mass Communication.
+
+| Event / Activity | Important Dates | Notes / Details |
+|---|---|---|
+| Uploading of admission form on website | 1st December 2025 | Online application form available at www.ncuindia.edu |
+| Last date for submission of application forms | 30th September 2026 | Online application submissions close |
+| Announcement of first admission-cum-merit list | 20th May 2026 | Date may change as per CBSE board result declaration date |
+| Last date for payment of first semester fees for students offered admission in first merit list | Within 10 days of the offer letter date | To secure admission offer |
+| Announcement of subsequent merit lists | On rolling basis | Announced periodically as seats become available |
+| Last date for payment of first semester fees for students offered admission in subsequent merit lists | As mentioned in the offer letter | Strict deadline indicated in offer letter |
+| Last date of admission | 30th September 2026 | Final closing date for all SOM&LS admissions |
+| Student Orientation Programme | 27th July 2026 | Mandatory orientation for newly admitted students |
+| Student Induction Session | 27th July to 21st August 2026 | Comprehensive academic induction programme |
+| Commencement of Academic Session | 24th August 2026 | Formal classes commence |
+
+### Table 10.1 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission to all Undergraduate and Postgraduate programmes at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27 (including BBA, BBA in Digital Marketing, BBA in Business Analytics, BBA in Entrepreneurship & Family Business, BCom (Hons), BCom (Hons) in Financial Markets, BA (Hons) in Psychology, BA (Hons) in Economics, BA (Hons) in English, M.Com (BFSI), MA in Psychology, MA in English): Online application forms opened on the official university website (www.ncuindia.edu) on 1st December 2025.
+- The last date for submission of online application forms for School of Management & Liberal Studies (SOM&LS) programmes at The NorthCap University is 30th September 2026.
+- The First Admission-cum-Merit List for SOM&LS programmes at NCU Gurugram is scheduled to be announced on 20th May 2026 (subject to adjustment depending on CBSE Class 12 board result declaration).
+- Applicants offered admission in the first merit list must pay their first-semester fees within 10 days of the offer letter date to secure their seat.
+- Subsequent admission merit lists for SOM&LS at The NorthCap University are published on a rolling basis, and candidates selected in subsequent lists must pay their first-semester fees by the specific date stated in their individual offer letter.
+- The final closing date for all admissions at the School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for AY 2026-27 is 30th September 2026.
+- The mandatory Student Orientation Programme at SOM&LS, NCU Gurugram is scheduled for 27th July 2026.
+- Student Induction sessions for all newly admitted SOM&LS students run from 27th July to 21st August 2026.
+- Formal commencement of the academic session and regular classes for SOM&LS programmes at The NorthCap University is 24th August 2026.
+- Note on NRI/International dates: The above admission dates do not apply to NRI/International applicants, who must refer to the specific NRI/International Annexures.
+
+========================================
+
+--- PAGE 10 OF 30 ---
+
+10
+Admission
+
+26-2027
+POLICY
+
+11.	
+ADMISSION-CUM-MERIT LIST
+
+11.1	
+First Admission-cum-merit list will be announced and informed to students through registered email.
+
+11.2	
+The last date for payment of fees for securing admission and fee payable shall be in accordance with clauses 10 and
+
+14 respectively.
+
+11.3	
+Merely depositing fee will not confirm the admission. Submitting/getting documents verified is a necessary condition
+
+before final admission is offered.
+
+12.	
+SECURING YOUR ADMISSION
+
+12.1	
+Applicants whose names appear in the first or subsequent merit-cum-admission lists MUST deposit their first semester
+
+fee in full on or before the last date specified for the purpose, to secure their admission.
+
+12.2	
+In the event an applicant fails to deposit his/her fee on or before the date specified, the offer of admission will stand
+
+automatically withdrawn and the applicant will have no claim whatsoever on the seat.
+
+13.	
+FILLING OF DROPOUT SEATS UPTO THE LAST DATE OF ADMISSION
+
+Since seats are perishable and must be filled before the last date of admission, vacant and drop out seats if any shall be filled
+
+on a 'first-come-first-serve' basis, subject to the minimum eligibility criteria, up to the close of admissions.
+
+14.	
+TUITION FEE
+
+14.1	
+Tuition and total annual fee for the programmes is as follows:
+
+Note: For SAARC countries fee package is different, for details please contact admission team on Hotline No. 9311300803
+
+14.2	
+Caution Money Deposit: Rs. 10,000/- This amount is interest-free and shall be refunded to the students at the time
+
+of withdrawal or at the end of their programmes, whichever is earlier, after deduction of dues, if any.
+
+TABLES ON PAGE 10:
+
+### Table 14.1: School of Management & Liberal Studies Annual Fee Structure (Academic Year 2026-27, in INR)
+
+| S. No. | Programme Title | Annual Tuition Fee (INR) | Annual Development Fee (INR) | Total Annual Fee for Indian Students (INR) | Total Annual Fee for Children of NRI / International Students (INR) |
+|---|---|---|---|---|---|
+| 1 | Bachelor of Business Administration (BBA) - General | 1,92,800 | 48,200 | 2,41,000 | 3,30,000 |
+| 2 | BBA in Digital Marketing (BBA-DM) | 2,13,600 | 53,400 | 2,67,000 | 3,51,000 |
+| 3 | BBA in Business Analytics (BBA-BA) | 2,13,600 | 53,400 | 2,67,000 | 3,51,000 |
+| 4 | BBA in Family Business & Entrepreneurship (BBA-E&FB) | 2,13,600 | 53,400 | 2,67,000 | 3,51,000 |
+| 5 | Bachelor of Commerce (Hons) – BCom (Hons) | 1,48,000 | 37,000 | 1,85,000 | 2,72,000 |
+| 6 | BCom (Hons) in Financial Markets (BCom (Hons)-FM) | 1,62,400 | 40,600 | 2,03,000 | 2,96,000 |
+| 7 | Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) | 1,00,000 | 25,000 | 1,25,000 | 1,88,000 |
+| 8 | Bachelor of Arts (Hons) in Economics (BA (Hons)-Eco) | 1,13,600 | 28,400 | 1,42,000 | 3,28,500 |
+| 9 | Bachelor of Arts (Hons) in English (BA (Hons)-Eng) | 1,13,600 | 28,400 | 1,42,000 | 3,28,500 |
+| 10 | Master of Commerce – M.Com (BFSI) (2 Years) | 1,24,000 | 31,000 | 1,55,000 | 2,44,000 |
+| 11 | Master of Arts in Psychology (MA-Psy) (2 Years) | 1,32,000 | 33,000 | 1,65,000 | 2,87,000 |
+| 12 | Master of Arts in English (MA-Eng) (2 Years) | 1,32,000 | 33,000 | 1,65,000 | 2,87,000 |
+| - | Hostel Fee (where applicable) | - | - | Rs. 85,000 per semester (subject to revision) | Rs. 85,000 per semester (subject to revision) |
+
+### Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For the Bachelor of Business Administration (BBA) – General programme at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: The annual tuition fee for Indian students is INR 1,92,800, the annual development fee is INR 48,200, bringing the total annual fee for Indian students to INR 2,41,000. For children of NRI and international students, the total annual fee is INR 3,30,000.
+- For the Bachelor of Business Administration in Digital Marketing (BBA-DM) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 2,13,600, the annual development fee is INR 53,400, resulting in a total annual fee of INR 2,67,000 for Indian students. For NRI and international students, the total annual fee is INR 3,51,000.
+- For the Bachelor of Business Administration in Business Analytics (BBA-BA) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 2,13,600, the annual development fee is INR 53,400, resulting in a total annual fee of INR 2,67,000 for Indian students. For NRI and international students, the total annual fee is INR 3,51,000.
+- For the Bachelor of Business Administration in Family Business & Entrepreneurship (BBA-E&FB) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 2,13,600, the annual development fee is INR 53,400, resulting in a total annual fee of INR 2,67,000 for Indian students. For NRI and international students, the total annual fee is INR 3,51,000.
+- For the Bachelor of Commerce (Hons) (BCom (Hons)) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,48,000, the annual development fee is INR 37,000, resulting in a total annual fee of INR 1,85,000 for Indian students. For NRI and international students, the total annual fee is INR 2,72,000.
+- For the Bachelor of Commerce (Hons) in Financial Markets (BCom (Hons)-FM) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,62,400, the annual development fee is INR 40,600, resulting in a total annual fee of INR 2,03,000 for Indian students. For NRI and international students, the total annual fee is INR 2,96,000.
+- For the Bachelor of Arts (Hons) in Psychology (BA (Hons)-Psy) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,00,000, the annual development fee is INR 25,000, resulting in a total annual fee of INR 1,25,000 for Indian students. For NRI and international students, the total annual fee is INR 1,88,000.
+- For the Bachelor of Arts (Hons) in Economics (BA (Hons)-Eco) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,13,600, the annual development fee is INR 28,400, resulting in a total annual fee of INR 1,42,000 for Indian students. For NRI and international students, the total annual fee is INR 3,28,500.
+- For the Bachelor of Arts (Hons) in English (BA (Hons)-Eng) programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,13,600, the annual development fee is INR 28,400, resulting in a total annual fee of INR 1,42,000 for Indian students. For NRI and international students, the total annual fee is INR 3,28,500.
+- For the Master of Commerce in Banking, Financial Services and Insurance (M.Com (BFSI)) 2-Year Postgraduate programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,24,000, the annual development fee is INR 31,000, resulting in a total annual fee of INR 1,55,000 for Indian students. For NRI and international students, the total annual fee is INR 2,44,000.
+- For the Master of Arts in Psychology (MA-Psy) 2-Year Postgraduate programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,32,000, the annual development fee is INR 33,000, resulting in a total annual fee of INR 1,65,000 for Indian students. For NRI and international students, the total annual fee is INR 2,87,000.
+- For the Master of Arts in English (MA-Eng) 2-Year Postgraduate programme at SOM&LS, NCU Gurugram for AY 2026-27: The annual tuition fee is INR 1,32,000, the annual development fee is INR 33,000, resulting in a total annual fee of INR 1,65,000 for Indian students. For NRI and international students, the total annual fee is INR 2,87,000.
+- Additional Mandatory Fees and Incidentals across all SOM&LS programmes: Caution Money Deposit is Rs. 10,000/- (interest-free and refundable upon withdrawal or course completion); one-time Alumni Association Fee is Rs. 1,000/-; Industry Employability Aptitude Test Fee is Rs. 1,500/-; and Youth Red Cross Fund is Rs. 80/- annually.
+- Annual Fee Escalation and Payment Schedule: Applicable fees are subject to a year-on-year increase of 3% for the duration of the programme. Fees are payable in two equal bi-annual semester installments in advance for Indian students, while NRI/International students pay annually in advance.
+- Hostel Fee: The hostel fee at The NorthCap University campus, wherever applicable, is INR 85,000 per semester (subject to revision).
+
+========================================
+
+--- PAGE 11 OF 30 ---
+
+11
+Admission
+
+26-2027
+POLICY
+
+14.3	
+Alumni Association Fee: A one-time Alumni Association fee of Rs. 1,000/- for all programmes is payable by all students.
+
+14.4	
+Industry Employability Aptitude Test Fee: Industry Employability Aptitude Test fees of Rs. 1,500/- is payable for School of
+
+Management programmes.
+
+14.5	
+Youth Red Cross Fund: Rs. 80 is payable by all students.
+
+14.6	
+The fee as given in Table 14.1 is the total annual fee.
+
+14.7	
+Fees applicable in the year of admission shall be subject to year-on-year increase of 3% for the duration of the
+
+programme.
+
+14.8	
+The total fee for the year including hostel charges (if applicable) will be payable in two equal bi-annual installments
+
+(semester-wise, in advance). Children/ward of NRI/International students shall pay the fee annually, in advance.
+
+14.9	
+Semester fee will not be accepted in parts or in installments.
+
+14.10	
+Fees can be paid by cash (subject to Clause 14.11 below), demand draft, credit card or debit card. All demand drafts
+
+shall be made in favour of The NorthCap University, Gurugram, and shall be payable at Gurugram/Delhi.
+
+14.11	
+Unless otherwise provided by extant Govt. rules, a maximum cumulative of Rs. 2 lakhs only shall be accepted in cash
+
+from a student during the entire duration of his/her programme.
+
+14.12	
+Taxes if applicable under subsequent Govt./GST rules will be extra.
+
+14.13	
+Children/ward of NRI or International students will not be eligible for refund before or after the last date of admission
+
+in case of withdrawal.
+
+14.14	
+Students must obtain a receipt for every payment made to the university as that shall constitute their only proof of
+
+payment.
+
+14.15	
+Admission/semester fee can be paid online or at the Accounts Office of the university on any working day from Monday
+
+to Saturday from 9.00 AM to 4:00 PM.
+
+14.16	
+We have a policy for online payment of fees. It is not mandatory to come and deposit the fee in person in the Accounts
+
+Office. Please find below the details:
+
+14.17	
+EDUCATION LOANS: Many Nationalised and private banks like SBI, Syndicate Bank, HDFC & Kotak Mahindra Bank offer
+
+education loans to needy students on the bank's terms and conditions.
+
+A Canara Bank branch is also located on the campus and provides Education loans to students of NCU subject to
+
+fulfilling eligibility criteria and guidelines as per their education loan scheme.
+
+15	
+FEE CONCESSION-CUM-SCHOLARSHIP
+
+15.A     Based on 12th Score
+
+Note: Students applying with 2025 scores are not eligible for fee-concession.
+
+Terms & Conditions
+
+i.	
+Aggregate marks of the best 5 subjects in class XIIth examination conducted by CBSE or an equivalent examination from a
+
+recognised board will be considered for scholarship criteria.
+
+ii.	
+Scholarship will be reimbursed only after payment of complete fee during admission for AY 2026-27. Scholarship is
+
+admissible semester-wise, based on meeting the criteria, and disbursed once in a year during the Fee Concession and
+
+Scholarship Distribution ceremony. Students who apply by the due date given in the offer letter will only be eligible for
+
+scholarships.
+
+TABLES ON PAGE 11:
+
+### Table 14.16: Online Fee Payment & RTGS/NEFT Bank Account Details (Academic Year 2026-27)
+
+| Online RTGS / NEFT Banking Details | Post-Payment Email Intimation Requirements (fees2026-27oddsem@ncuindia.edu) |
+|---|---|
+| **Account Name:** THE NORTHCAP UNIVERSITY<br>**Account No.:** 8246966739<br>**Bank Name:** Kotak Mahindra Bank<br>**Bank Address:** KG MARG, New Delhi<br>**IFSC Code:** KKBK0000172 | After completing the RTGS/NEFT transfer, send an email to **fees2026-27oddsem@ncuindia.edu** with:<br>1. Student Name along with enrolled Course/Programme Name<br>2. Contact Mobile Number<br>3. UTR Number, Transfer Amount, and Payment Date<br>4. Remitter Account Holder Name |
+
+### Table 14.16 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For electronic fee payments and semester fee deposits for School of Management & Liberal Studies (SOM&LS) programmes at The NorthCap University (NCU), Gurugram for Academic Year 2026-27: RTGS and NEFT bank transfers must be directed to Account Name "THE NORTHCAP UNIVERSITY", Account Number 8246966739 at Kotak Mahindra Bank, KG Marg Branch, New Delhi (IFSC Code: KKBK0000172).
+- Mandatory email notification following bank transfer: After initiating fee payment via RTGS/NEFT, students must send an email confirmation to fees2026-27oddsem@ncuindia.edu with four mandatory details: (1) Student full name and programme/course name, (2) Contact phone number, (3) Unique Transaction Reference (UTR) number with transaction amount and date, and (4) Bank account holder's name.
+
+### Table 15.A: Fee Concession-cum-Scholarship Based on 12th Score (Academic Year 2026-27)
+**Programmes Covered:** BCom (Hons), BBA, BA (Hons) in Psychology, BA (Hons) in Economics, BA (Hons) in English
+
+| % of Scholarship on Tuition Fee | Eligibility (For CBSE / an equivalent recognised board) as per percentage score in applicable subjects by programme |
+|---|---|
+| 35% | CBSE: 95% and above |
+| 25% | CBSE: 90% <= 94.99% |
+
+Note: Students applying with 2025 scores are not eligible for fee-concession.
+
+### Table 15.A Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission to Bachelor of Business Administration (BBA - all specialisations including BBA General, BBA in Digital Marketing, BBA in Entrepreneurship & Family Business, and BBA in Business Analytics) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.A based on Class 12 board scores, a candidate securing 95% and above in Class 12 CBSE (or equivalent recognised board) receives a 35% scholarship on tuition fees; and a candidate securing between 90% and 94.99% receives a 25% scholarship on tuition fees (applicable strictly to 2026 board exam scores, with a minimum of 30 enrolments in the programme).
+- For admission to Bachelor of Commerce (Hons) (BCom Hons and BCom Hons in Financial Markets) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.A based on Class 12 board scores, a candidate securing 95% and above in Class 12 CBSE (or equivalent recognised board) receives a 35% scholarship on tuition fees; and a candidate securing between 90% and 94.99% receives a 25% scholarship on tuition fees (applicable strictly to 2026 board exam scores, with a minimum of 30 enrolments in the programme).
+- For admission to Bachelor of Arts (Hons) in Psychology (BA Hons Psychology) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.A based on Class 12 board scores, a candidate securing 95% and above in Class 12 CBSE (or equivalent recognised board) receives a 35% scholarship on tuition fees; and a candidate securing between 90% and 94.99% receives a 25% scholarship on tuition fees (applicable strictly to 2026 board exam scores, with a minimum of 30 enrolments in the programme).
+- For admission to Bachelor of Arts (Hons) in Economics (BA Hons Economics) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.A based on Class 12 board scores, a candidate securing 95% and above in Class 12 CBSE (or equivalent recognised board) receives a 35% scholarship on tuition fees; and a candidate securing between 90% and 94.99% receives a 25% scholarship on tuition fees (applicable strictly to 2026 board exam scores, with a minimum of 30 enrolments in the programme).
+- For admission to Bachelor of Arts (Hons) in English (BA Hons English) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.A based on Class 12 board scores, a candidate securing 95% and above in Class 12 CBSE (or equivalent recognised board) receives a 35% scholarship on tuition fees; and a candidate securing between 90% and 94.99% receives a 25% scholarship on tuition fees (applicable strictly to 2026 board exam scores, with a minimum of 30 enrolments in the programme).
+- Important eligibility conditions for SOM&LS 12th board merit scholarships (Scheme 15.A) at The NorthCap University (NCU), Gurugram: Percentage score is calculated on the aggregate of best 5 subjects in Class 12th CBSE or equivalent examination; students applying with Class 12 scores from exams held prior to 2026 (such as 2025 scores) are not eligible; scholarship is not offered for programmes with fewer than 30 enrolments; continuation in subsequent years requires obtaining and maintaining a minimum CGPA of 8.50 on a 10-point scale with no backlog and no disciplinary cases.
+
+========================================
+
+--- PAGE 12 OF 30 ---
+
+12
+Admission
+
+26-2027
+POLICY
+
+iii.	
+Scholarship will not be offered for any programme with less than 30 enrolments.
+
+iv.	
+At any point of time during an academic year, a student can benefit from one scholarship plan only. Students who once
+
+avail any scholarship will not be eligible for any other scholarship.
+
+v.	
+The management reserves the right to change the scholarship policy as per their discretion.
+
+vi.	
+The scholarship will be awarded based on the above criteria at the sole discretion of the Admission and Scholarship
+
+Committee.
+
+vii.	
+Continuation of Admission Scholarship is subject to obtaining CGPA of 8.50 and above on a scale of 10, having no
+
+backlog, and having no case of indiscipline being recorded against the student. Once discontinued, the scholarship
+
+under this scheme can't be reinstated.
+
+viii.	
+Students applying with 12th scores of exams held prior to 2026 are not eligible for above scholarship.
+
+ix.	
+Candidates must enroll for the programme by depositing the complete fee by the given due date in the admission offer
+
+letter. Should a candidate fail to do so, the candidate shall have no claim over the scholarship. The Scholarship,
+
+thereafter, shall be passed on to the next eligible candidate.
+
+x.	
+The Merit & For Means Fee Concession includes Haryana Residents and shall be as per the Standard Operating
+
+Procedure of The NorthCap University from time-to-time and available at www.ncuindia.edu.
+
+15.B	
+Based on National Level Test (NLT) Score
+
+Notes:  a) Students applying with valid NLT scores are only eligible for Merit Based Scholarship.
+
+b) CUET-UG Scores should be calculated as a sum of marks achieved in English and programme wise relevant 3 subjects
+
+(excluding General Subject) i.e. out of a maximum 1000 Marks.
+
+Important Note: How to calculate CUET-UG score for scholarship eligibility: For e.g. CUET-UG Marks of 4 subjects is 850
+
+out of 1000 = 85% SCORE
+
+(*) : Aggregate 75% of best 5 subjects in class 12th
+
+Terms & Conditions
+
+i.	
+Students eligible for the merit-based scholarship under this scheme will be intimated of the same in the admission list
+
+itself.
+
+ii.	
+Students applying with NLT 2026 scores but with 12th scores of 2025 are also eligible for scholarship.
+
+iii.	
+All candidates selected for this merit-based scholarship will have to deposit their first semester fee to secure their
+
+admission. Scholarship amounts will be disbursed during the annual fee concession and scholarship distribution ceremony
+
+as per practice followed for other scholarships.
+
+iv.	
+In case the recipient of this scholarship does not deposit his/her fee on or before the last date specified in the offer
+
+letter, the offer of admission/merit scholarship shall stand automatically withdrawn without any obligation on the
+
+university to issue notice of such withdrawal.
+
+v.	
+Students currently receiving scholarships from other university schemes or external agencies will be eligible for the
+
+scholarship from only one source, ensuring they receive the maximum awarded amount.
+
+vi.	
+Continuation of this merit scholarship is subject to obtaining CGPA of 8.50 and above on a scale of 10, having no backlog
+
+and no case of indiscipline/UMC being recorded against the student. Once discontinued, the scholarship under this
+
+TABLES ON PAGE 12:
+
+### Table 15.B: Admission Scholarship Based on National Level Test (NLT / CUET-UG) Score (Academic Year 2026-27)
+
+| PROGRAMMES | SLABS (% Scholarship on Tuition Fee) | SELECTION CRITERIA (CUET-UG Score) | ELIGIBILITY (12th Board Score) |
+|---|---|---|---|
+| BBA (All Programmes) | 35% | CUET SCORE-UG ≥ 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BBA (All Programmes) | 25% | 75% ≤ CUET SCORE-UG < 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BCom (Hons) (All Programmes) | 35% | CUET SCORE-UG ≥ 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BCom (Hons) (All Programmes) | 25% | 75% ≤ CUET SCORE-UG < 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BA (Hons) in Economics | 35% | CUET SCORE-UG ≥ 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BA (Hons) in Economics | 25% | 75% ≤ CUET SCORE-UG < 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BA (Hons) in Psychology | 35% | CUET SCORE-UG ≥ 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BA (Hons) in Psychology | 25% | 75% ≤ CUET SCORE-UG < 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BA (Hons) in English | 35% | CUET SCORE-UG ≥ 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+| BA (Hons) in English | 25% | 75% ≤ CUET SCORE-UG < 87.5% | (*) Aggregate of 75% and above in 12th CBSE / an equivalent examination of a recognised board |
+
+Notes:
+a) Students applying with valid NLT scores are only eligible for Merit Based Scholarship.
+b) CUET-UG Scores should be calculated as a sum of marks achieved in English and programme wise relevant 3 subjects (excluding General Subject) i.e. out of a maximum 1000 Marks.
+Important Note: How to calculate CUET-UG score for scholarship eligibility: For e.g. CUET-UG Marks of 4 subjects is 850 out of 1000 = 85% SCORE.
+(*) : Aggregate 75% of best 5 subjects in class 12th.
+
+### Table 15.B Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission to Bachelor of Business Administration (BBA - all specialisations including BBA General, BBA in Digital Marketing, BBA in Entrepreneurship & Family Business, and BBA in Business Analytics) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.B based on CUET-UG score, a 35% merit scholarship on tuition fees is awarded for a CUET-UG score of 87.5% or above, and a 25% merit scholarship on tuition fees is awarded for a CUET-UG score between 75% and 87.49% (75% <= CUET SCORE-UG < 87.5%), provided the candidate has secured an aggregate of 75% and above in the best 5 subjects in Class 12 CBSE or equivalent examination.
+- For admission to Bachelor of Commerce (Hons) (BCom Hons and BCom Hons in Financial Markets) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.B based on CUET-UG score, a 35% merit scholarship on tuition fees is awarded for a CUET-UG score of 87.5% or above, and a 25% merit scholarship on tuition fees is awarded for a CUET-UG score between 75% and 87.49% (75% <= CUET SCORE-UG < 87.5%), provided the candidate has secured an aggregate of 75% and above in the best 5 subjects in Class 12 CBSE or equivalent examination.
+- For admission to Bachelor of Arts (Hons) in Economics (BA Hons Economics) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.B based on CUET-UG score, a 35% merit scholarship on tuition fees is awarded for a CUET-UG score of 87.5% or above, and a 25% merit scholarship on tuition fees is awarded for a CUET-UG score between 75% and 87.49% (75% <= CUET SCORE-UG < 87.5%), provided the candidate has secured an aggregate of 75% and above in the best 5 subjects in Class 12 CBSE or equivalent examination.
+- For admission to Bachelor of Arts (Hons) in Psychology (BA Hons Psychology) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.B based on CUET-UG score, a 35% merit scholarship on tuition fees is awarded for a CUET-UG score of 87.5% or above, and a 25% merit scholarship on tuition fees is awarded for a CUET-UG score between 75% and 87.49% (75% <= CUET SCORE-UG < 87.5%), provided the candidate has secured an aggregate of 75% and above in the best 5 subjects in Class 12 CBSE or equivalent examination.
+- For admission to Bachelor of Arts (Hons) in English (BA Hons English) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.B based on CUET-UG score, a 35% merit scholarship on tuition fees is awarded for a CUET-UG score of 87.5% or above, and a 25% merit scholarship on tuition fees is awarded for a CUET-UG score between 75% and 87.49% (75% <= CUET SCORE-UG < 87.5%), provided the candidate has secured an aggregate of 75% and above in the best 5 subjects in Class 12 CBSE or equivalent examination.
+- Calculation formula for CUET-UG score for undergraduate scholarships at SOM&LS, NCU Gurugram: CUET-UG score is calculated as the sum of marks obtained in English and 3 programme-relevant domain subjects (excluding General Test), out of a maximum of 1000 marks (for example, scoring 850 marks out of 1000 across the 4 subjects equals an 85% score).
+- Terms and continuation conditions for SOM&LS CUET-UG scholarships (Scheme 15.B) at The NorthCap University (NCU), Gurugram: Students applying with valid 2026 NLT scores but Class 12th board scores from 2025 remain eligible. Continuation in subsequent semesters requires maintaining a minimum CGPA of 8.50 on a 10-point scale with no backlog and no disciplinary/UMC infraction. Once discontinued, it cannot be reinstated.
+
+========================================
+
+--- PAGE 13 OF 30 ---
+
+13
+Admission
+
+26-2027
+POLICY
+
+scheme can't be reinstated.
+
+vii.	
+The Merit & For Means Fee Concession includes Haryana Residents and shall be as per the Standard Operating
+
+Procedure of The NorthCap University from time-to-time and available at www.ncuindia.edu.
+
+viii.	
+In the event, a student is granted scholarship under this scheme based on misrepresentation of facts/falsified marksheets
+
+etc. the admission & scholarship shall be liable for cancellation. In such cases, if the scholarship has been granted, the
+
+same shall have to be refunded to the university failing which appropriate legal proceedings will be initiated against the
+
+recipient at his/her risk and peril as to costs and consequences.
+
+15.C	
+Postgraduate Admissions
+
+Based on Qualifying Degree Score
+
+Terms & Conditions
+
+i.	
+Students having 60% and above marks/CGPA above 6.0 in graduation are qualified for scholarship of Rupees Twenty-
+
+Five Thousand, in the first year only, subject to successfully passing the first semester of master's degree programme at The
+
+NorthCap University.
+
+ii.	
+Scholarship will be reimbursed only after payment of complete fee during admission for AY 2026-27. Scholarships are
+
+disbursed once a year during the Fee Concession and Scholarship Distribution ceremony. Students who apply by the due
+
+date given in the offer letter will only be eligible for scholarships.
+
+iii.	
+At any point of time during an academic year, a student can avail themselves of benefits from one scholarship plan only.
+
+Students who once avail themselves of any scholarship will not be eligible for any other scholarship.
+
+iv.	
+The management reserves the right to change the scholarship policy as per their discretion.
+
+v.	
+The scholarship will be awarded based on the above criteria at the sole discretion of the Admission and Scholarship
+
+Committee.
+
+vi.	
+Scholarship not to be offered for any programmes with less than 10 enrolments in AY 2026-27.
+
+vii.	
+Candidates must enroll for the program by depositing the complete fee by the given due date in the admission Offer
+
+Letter. Should a candidate fail to do so, the candidate shall have no claim over the scholarship. The Scholarship,
+
+thereafter, shall be passed on to the next eligible candidate.
+
+15.D	
+Based on National-level Test Score
+
+Note: 	 Students applying with valid NLT scores are only eligible for Merit Based Scholarship.
+
+Important Note: How to calculate CUET-PG score for scholarship eligibility: For e.g. CUET-PG Marks obtained is 240
+
+out of 300 = 80% SCORE.
+
+Terms & Conditions
+
+i.	
+Students eligible for the merit-based scholarship under this scheme will be intimated of the same in the admission list
+
+itself.
+
+ii.	
+Students who apply with 2026 NLT scores, but possess qualifying degree score of 2025, are also eligible for the
+
+scholarship.
+
+iii.	
+All candidates selected for this merit-based scholarship will have to deposit their first semester fee to secure their
+
+admission. Scholarship amounts will be disbursed during the annual fee concession and scholarship distribution ceremony
+
+as per practice followed for other scholarships.
+
+iv.	
+In case the recipient of this scholarship does not deposit his/her fee on or before the last date specified in the offer
+
+letter, the offer of admission/merit scholarship shall stand automatically withdrawn without any obligation on the
+
+university to issue notice of such withdrawal.
+
+TABLES ON PAGE 13:
+
+### Table 15.C: Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)
+**Programmes Covered:** M. Com (BFSI), MA in Psychology and MA in English
+
+| Scholarship Amount | Eligibility Criteria |
+|---|---|
+| Rs. 25,000/- | Graduation: 60% and above marks / CGPA above 6.0 in qualifying Bachelor's degree |
+
+### Table 15.C Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission to Master of Commerce in Banking, Financial Services and Insurance (M.Com BFSI) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.C based on Qualifying Degree Score, a scholarship of Rs. 25,000/- (Rupees Twenty-Five Thousand) is awarded in the first year to applicants who have secured 60% and above marks or CGPA above 6.0 in graduation, subject to passing the first semester and the programme having at least 10 enrolled students.
+- For admission to Master of Arts in Psychology (MA in Psychology) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.C based on Qualifying Degree Score, a scholarship of Rs. 25,000/- (Rupees Twenty-Five Thousand) is awarded in the first year to applicants who have secured 60% and above marks or CGPA above 6.0 in graduation, subject to passing the first semester and the programme having at least 10 enrolled students.
+- For admission to Master of Arts in English (MA in English) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.C based on Qualifying Degree Score, a scholarship of Rs. 25,000/- (Rupees Twenty-Five Thousand) is awarded in the first year to applicants who have secured 60% and above marks or CGPA above 6.0 in graduation, subject to passing the first semester and the programme having at least 10 enrolled students.
+- Terms and conditions for SOM&LS Postgraduate Qualifying Degree Scholarships (Scheme 15.C) at The NorthCap University (NCU), Gurugram: The Rs. 25,000 scholarship is awarded in the first year only, subject to the student successfully passing the first semester of the master's degree programme; the scholarship will be reimbursed only after payment of complete fee during admission during the annual Fee Concession and Scholarship Distribution ceremony; students must apply by the due date in their offer letter; at any point, a student can avail benefits from only one scholarship scheme; this scholarship is not offered for any programme with fewer than 10 total student enrolments in AY 2026-27.
+
+### Table 15.D: Postgraduate Admission Scholarship Based on National-level Test (NLT / CUET-PG) Score (Academic Year 2026-27)
+
+| PROGRAMME | SLABS (% Scholarship on Tuition Fee) | SELECTION CRITERIA (CUET-PG Score) | ELIGIBILITY (Qualifying Degree Score) |
+|---|---|---|---|
+| M. Com (BFSI), MA (All Programmes) | 30% | CUET-PG SCORE ≥ 66.6% | Minimum 75% marks / min 7.5 CGPA in Qualifying Degree |
+| M. Com (BFSI), MA (All Programmes) | 20% | 50% ≤ CUET-PG SCORE < 66.6% | Minimum 75% marks / min 7.5 CGPA in Qualifying Degree |
+
+Note: Students applying with valid NLT scores are only eligible for Merit Based Scholarship.
+Important Note: How to calculate CUET-PG score for scholarship eligibility: For e.g. CUET-PG Marks obtained is 240 out of 300 = 80% SCORE.
+
+### Table 15.D Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission to Master of Commerce in Banking, Financial Services and Insurance (M.Com BFSI) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.D based on National Level Test (CUET-PG) scores, a candidate with a CUET-PG score of 66.6% or higher receives a 30% scholarship on tuition fees, and a candidate with a CUET-PG score between 50% and 66.59% (50% <= CUET-PG < 66.6%) receives a 20% scholarship on tuition fees, provided the candidate has secured a minimum of 75% marks or 7.5 CGPA in their qualifying Bachelor's degree.
+- For admission to Master of Arts in Psychology (MA in Psychology) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.D based on National Level Test (CUET-PG) scores, a candidate with a CUET-PG score of 66.6% or higher receives a 30% scholarship on tuition fees, and a candidate with a CUET-PG score between 50% and 66.59% (50% <= CUET-PG < 66.6%) receives a 20% scholarship on tuition fees, provided the candidate has secured a minimum of 75% marks or 7.5 CGPA in their qualifying Bachelor's degree.
+- For admission to Master of Arts in English (MA in English) at School of Management & Liberal Studies (SOM&LS), The NorthCap University (NCU), Gurugram for Academic Year 2026-27: Under Scheme 15.D based on National Level Test (CUET-PG) scores, a candidate with a CUET-PG score of 66.6% or higher receives a 30% scholarship on tuition fees, and a candidate with a CUET-PG score between 50% and 66.59% (50% <= CUET-PG < 66.6%) receives a 20% scholarship on tuition fees, provided the candidate has secured a minimum of 75% marks or 7.5 CGPA in their qualifying Bachelor's degree.
+- Formula for CUET-PG score calculation for SOM&LS scholarships at The NorthCap University, Gurugram: The CUET-PG score is calculated against total test marks of 300 (for example, obtaining 240 marks out of 300 equals an 80% score).
+- Terms and continuation conditions for SOM&LS postgraduate CUET-PG scholarships (Scheme 15.D) at The NorthCap University (NCU), Gurugram: Candidates applying with 2026 CUET-PG scores but possessing qualifying bachelor's degrees from 2025 are eligible; continuation requires obtaining and maintaining a minimum CGPA of 8.50 on a 10-point scale with no backlogs and no disciplinary case; once discontinued, the scholarship cannot be reinstated.
+
+========================================
+
+--- PAGE 14 OF 30 ---
+
+14
+Admission
+26-2027
+POLICY
+v.	
+Students currently receiving scholarships from other university schemes or external agencies will be eligible for the 
+	
+scholarship from only one source, ensuring they receive the maximum awarded amount.
+vi.	
+Continuation of this merit scholarship is subject to obtaining CGPA of 8.50 and above on a scale of 10, having no backlog 
+	
+and no case of indiscipline/UMC being recorded against the student. Once discontinued, the scholarship under this 
+	
+scheme can't be reinstated.
+vii.	
+In the event, a student is granted scholarship under this scheme based on misrepresentation of facts/falsified marksheets 
+	
+etc., the admission & scholarship shall be liable for cancellation. In such cases, if the scholarship has been granted, the 
+	
+same shall have to be refunded to the university failing which appropriate legal proceedings will be initiated against the 
+	
+recipient at his/her risk and peril as to costs and consequences.
+15.E	
+OTHER ADMISSION SCHOLARSHIPS:
+1.	
+Alumni Scholarship:
+	
+Postgraduate (PG) Programmes
+	 i.	
+	
+Recognising the value of our university's alumni community, alumni admitted to our postgraduate (PG) programmes 
+	
+	
+(across all schools) receive an additional 10% scholarship on tuition fees for their first year, subject to successfully passing 
+	
+	
+first semester of master's degree programme at NCU.
+2.	
+Scholarships For Single Girl Child for Undergraduate Programmes
+	
+The NorthCap University, Gurugram, offers a 15% scholarship on the tuition fee of its undergraduate programmes to single 
+	
+female students. To be eligible for this scholarship scheme, candidates must meet the following criteria:
+	
+Eligibility:
+•	
+	The applicant must be the sole female child in her family.
+•	
+	Single female students without any brothers, or those with a twin sister, are also eligible.
+•	
+	The candidate should have achieved a minimum aggregate of 75% marks [75% aggregate of best 5 subjects 
+for other students] in the 12th grade examination of CBSE/an equivalent recognised board. (No gap year)
+•	
+	The annual family income of the applicant should not exceed Rs 10 Lakh.
+•	
+	This scholarship aims to support and encourage the academic pursuits of single female students, providing 
+financial assistance to deserving candidates.
+ 
+Terms & Conditions
+i.	
+Students eligible for scholarships under this scheme will be intimated of the same in the admission list itself.
+ii.	
+The student seeking scholarship under this scheme must submit a notarised affidavit on a ₹ 100 stamp paper 
+	
+signed by a first-class Judicial magistrate/ SDM/ Executive Magistrate, attesting to their fulfillment of the eligibility 	 	
+
+	
+requirements outlined above.
+iii.	
+All candidates selected for this scholarship will have to deposit their first semester fee to secure their admission. 
+	
+Scholarship amounts will be disbursed during the annual fee concession and scholarship distribution ceremony as per 
+	
+practice followed for other scholarships.
+iv.	
+In case the recipient of this scholarship does not deposit his/her fee on or before the last date specified in the 
+	
+offer letter, the offer of admission/ merit scholarship shall stand automatically withdrawn without any obligation 
+	
+on the University to issue notice of such withdrawal.
+v.	
+Students currently receiving scholarships from other university schemes or external agencies will be eligible for 	
+	
+
+	
+the scholarship from only one source, ensuring they receive the maximum awarded amount.
+vi.	
+Continuation of this merit scholarship is subject to obtaining CGPA of 8.50 and above on a scale of 10, having 
+	
+no backlog and no case of indiscipline/UMC being recorded against the student. Once discontinued, the 
+	
+scholarship under this scheme can't be reinstated.
+vii.	
+In the event, a student is granted Scholarship under this scheme on the basis of misrepresentation of facts/ 
+	
+falsified marksheets. etc. the admission & scholarship shall be liable for cancellation. In such cases, if the scholarship has been 
+	
+granted, the same shall have to be refunded to the university failing which appropriate legal proceedings will 
+	
+be initiated against the recipient at his/her risk and peril as to costs and consequences.
+
+========================================
+
+--- PAGE 15 OF 30 ---
+
+15
+Admission
+26-2027
+POLICY
+15.F	
+OTHER FINANCIAL ASSISTANCE
+a.	
+i). Fee concession for the Wards of University Staff/Employees
+	
+25% fee concession on the tuition fee to the university (confirmed/regular) staff/employees' ward(s) admitted under 	
+	
+any programme, as per the scholarship terms and conditions of the university.
+	
+ii). Fee Concession for the Spouse of University Staff/Employees
+	
+25% Fee Concession on Tuition fee to University (confirmed/regular) staff / employees' spouse admitted under any 		
+	
+programme, as per the scholarship terms and conditions of the university.
+b.	
+i). Fee Concession for the Ward(s) of University Alumni
+	
+15% scholarship of the tuition fee for the university alumni's ward(s), in the first-year only. The scholarship is admissible 
+	
+semester-wise, subject to clearing the continuity requirements of the scholarship viz. CGPA of 8.5 and above on a scale 
+	
+of 10, having no backlog and no case of indiscipline being recorded against the student.
+	
+ii) Fee Concession for the Spouse of University Alumni
+	
+15% Fee Concession on Tuition fee for Spouse of University Alumni admitted to PG & PhD Programmes, in the First 	
+	
+Year only. The scholarship is admissible semester wise, subject to clearing the continuity requirements of the scholarship 	
+	
+viz. CGPA of 8.5 and above on a scale of 10, having no backlog and no case of indiscipline being recorded against 	
+	
+the student.
+	
+Terms and Conditions for University Alumni Ward/Wards Concession:
+	
+a)	
+Only up to two children per alumni can avail this concession.
+c. 	
+Fee Concession for (Confirmed / Regular) Staff / Employees.
+	
+25% Fee Concession on Tuition fee to University (confirmed/regular) staff /employees admitted to the PhD Programme.
+16.	
+VERIFICATION AND NON-RETENTION OF STUDENTS ACADEMIC AND PERSONAL TESTIMONIALS
+16.1	
+All original academic and personal certificates and testimonials like marksheets, school leaving certificates and other 
+	
+such documents, other than migration certificate shall be returned by the university after their due verification and receipt 
+	
+of fee. In case a student withdraws before the last date of admission (refer Clause 10 of this AP -2026), the original 
+	
+migration certificate shall also be returned.
+16.2	
+However, migration from the last institution to The NorthCap University shall be deemed to be complete only after 
+	
+submitting the migration certificate. In case a student leaves after the last date of admission for vacant and dropout 
+	
+seats (at any other university) the original migration certificate submitted by the candidate will accordingly be cancelled 
+	
+by stamping across it. Migration certificate shall be issued by the university under its seal in case of migration/withdrawal 
+	
+after the last date of admission and/or completion of the degree subject to fulfilment of all requirements as per rules/ 
+	
+regulations of the university.
+16.3	
+The self-attested testimonials of students shall be held valid and authentic for all purposes and administrative requirements, 
+	
+and should there be a need for physical verification at any time during the course of programme of study, such verification 
+	
+shall be undertaken in the presence of the student and certificates and testimonials thus verified shall be returned 
+	
+immediately to the student.
+17.	
+GRIEVANCE REDRESSAL
+17.1	
+Grievance/complaints, if any, against any action/decision of the Admissions Committee can be made in writing within 
+	
+3 days of the decision to the Grievance Redressal Committee, constituted as per UGC (Grievance Redressal) regulation 
+	
+2012 amended from time-to-time.
+17.2	
+In case there is any ambiguity whatsoever, with respect to this policy, the Vice Chancellor's interpretation/clarification/
+	
+decision shall be final and binding on all concerned.
+
+========================================
+
+--- PAGE 16 OF 30 ---
+
+16
+Admission
+
+26-2027
+POLICY
+
+18.	
+ORIENTATION PROGRAMME
+
+It is compulsory for all newly admitted students to attend the orientation program. For details, see table below:
+
+19.	
+COMMENCEMENT OF ACADEMIC SESSION Date: 24th August 2026.
+
+20. 	
+REFUND / CANCELLATION POLICY
+
+a)	
+The university has a comprehensive and transparent policy regarding Fee Structure, refund, cancellation & withdrawal.
+
+The Refund & Cancellation policy is in line with UGC/Moe/AICTE policy on the matter as per UGC Notification dated
+
+12th June 2024 and subsequent notification & appropriate court rulings.
+
+b)	
+The fee for refund implies the amount applicable for the first semester. Further the applicable fee shall be the amount
+
+indicated in the brochure against the programme. Scholarships, if applicable, is an independent incentive and shall not
+
+be considered as deductible for purpose of calculation of refund.
+
+c)	
+Candidates who are offered final admission based on declared scores in the application, will be required to produce
+
+proof of having passed the qualifying examination i.e. (10+2 or an equivalent e.g. IB, ICSE diploma/certificate or any other
+
+foreign board) to the university authorities, during document verification at the time of registration, failing which, such
+
+admission will stand withdrawn. It shall be the responsibility of the candidates to bring out variations in the scores/marks
+
+recorded in the admission offer letter and actual marks obtained in qualifying/eligibility examination, before accepting the
+
+offer. Any wrong information of marks/scores in the application, which provide undue advantage, if found even after
+
+registration, shall lead to cancellation of admission to the candidate or scholarship, as the case may be.
+
+d)	
+If for any reason whatsoever, including insufficient students, the university is unable to run any programme, 100% of tuition
+
+fees and all other charges collected at the time of admission shall be refunded. In such cases, application fees will also
+
+be refunded.
+
+e)	
+The refund shall be made in the name of the student by crossed account payee cheque only and shall be mailed by
+
+registered post to the student within fifteen days from the date of receiving application. There is no need for the student
+
+and/or his/her parent to visit the university in this regard.
+
+f)	
+In case a student does not have a bank, account and wishes to have his/her refund cheque in the name of either parent,
+
+he/she shall submit a notarised affidavit along with the application for withdrawal (specimen of affidavit available at
+
+Form-5)
+
+g)	
+Since children/ward of NRIs/international students are admitted on 'First-come-first-serve' basis and not on the basis of
+
+merit of a common entrance test or marks, in case of withdrawal before or after the last date of withdrawal/admission,
+
+no fee/fund by whatsoever name called is refundable in their case.
+
+h)	
+How to apply for a refund of fees?
+
+Mail for admission cancellation/refund shall be sent at admissioncancellation@ncuindia.edu with complete details of
+
+admission including application number, fee receipt and the reason of refund, before lapse of last date of refund as
+
+specified by UGC.
+
+21.	
+LAPTOPS
+
+As part of The NorthCap University's commitment to fostering a technology-driven learning environment, 	allstudents
+
+are required to have their own laptops tailored to the technical requirements of their chosen programme of study.
+
+The laptop must be fast, efficient, and reliable to meet the demands of modern educational pedagogy, including
+
+advanced software applications and online learning platforms. It is the responsibility of the students to ensure that the
+
+software present in their laptop is licensed. NCU will not be held responsible for any type of licensing issue.
+
+SCHEDULE FOR ORIENTATION PROGRAMME (TENTATIVE DATES)
+
+DATE
+
+27th July 2026
+
+TABLES ON PAGE 16:
+
+### Table 20.1: UGC Fee Refund Percentage Matrix for SOM&LS (Academic Year 2026-27)
+
+| S. No. | Percentage of Refund of Tuition Fees | Point of Time when Notice of Withdrawal of Admission is Received by NCU |
+|---|---|---|
+| 1 | 100% Refund (less processing fee as per UGC) | Notice of withdrawal received before the last date of admission as specified by UGC. |
+| 2 | NIL (0% Refund) | Notice of withdrawal received after lapse of last date of refund / admission as specified by UGC. |
+
+### Table 20.1 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- Under the School of Management & Liberal Studies (SOM&LS) Refund Policy at The NorthCap University (NCU), Gurugram for Academic Year 2026-27 (aligned with UGC/MOE/AICTE notifications dated 12th June 2024): A candidate who withdraws their admission receives a 100% refund of tuition fees (subject only to a nominal processing fee deduction as permitted under UGC guidelines) if formal written notice of withdrawal is received before the last date of admission specified by UGC.
+- If a candidate submits notice of withdrawal of admission from SOM&LS at The NorthCap University after the lapse of the last date of refund as specified by UGC, NIL (0% refund) is admissible and all deposited fees stand fully forfeited.
+- Mid-course withdrawal liability: For withdrawals after the last date of admission, in addition to the forfeiture of first semester fee, the university is legally entitled to claim the balance years' tuition fees for the entire duration of the programme as per the Supreme Court of India Constitution Bench judgment in "Islamic Academy of Education Vs State of Karnataka".
+- Non-commencement of programme: If The NorthCap University does not run any SOM&LS programme due to fewer than 10 enrolments, 100% of the fees deposited by the students shall be refunded in full.
+
+========================================
+
+--- PAGE 17 OF 30 ---
+
+17
+Admission
+
+26-2027
+POLICY
+
+Registrar
+The NorthCap University,
+
+Gurugram
+
+22.	
+LIMITED LIABILITY
+
+All admissions made by the Admissions Committee are provisional and subject to confirmation by the Chancellor of the
+
+university. If the admission of any candidate is not confirmed by the Chancellor, for any reason whatsoever, the liability
+
+of the university will be limited only to the refund of full fee paid by the candidate and that there shall be no further
+
+consequent liability on the university and/or any of its employee.
+
+23.	
+MID-COURSE WITHDRAWALS
+
+In the event of a mid-course withdrawal i.e. withdrawals after the last date of admission for vacant and dropout seats,
+
+no refund of fee shall be admissible, as the seat so vacated cannot be filled by the university and shall continue to remain
+
+vacant for the entire duration of the programme. Being an unaided, self-financed University, in addition to the first semester
+
+tuition fee, the university is entitled to claim the balance years' fee, in view of the Constitution Bench Judgment of the
+
+Hon'ble Supreme Court of India in the case titled, "Islamic Academy of Education Vs State of Karnataka" bearing CWP
+
+no. 350 of 1993 and related subsequent judgements.
+
+24.	
+JURISDICTION
+
+Disputes, if any, arising out of this University Admission Policy shall be the subject matter exclusively of courts in Gurugram
+
+only.
+
+25.	
+ADMISSION HOTLINE
+
+Queries, if any, regarding the admissions process and/or any aspect thereof may please be addressed to:
+
+TABLES ON PAGE 17:
+
+### Table 25.1: Admission Helpline & Official University Contacts (Academic Year 2026-27)
+
+| Contact Channel | Official Details |
+|---|---|
+| **Admission Hotline / Telephone** | 9311300803 |
+| **Official Email Address** | admissions@ncuindia.edu |
+| **Official University Website** | www.ncuindia.edu |
+| **Campus Address** | The NorthCap University (NCU), HUDA Sector-23A, Gurugram, Haryana 122017 |
+
+### Table 25.1 Converted to Natural Language Sentences for RAG and NLP Chunking:
+- For admission inquiries, counselling, and document verification assistance for School of Management & Liberal Studies (SOM&LS) programmes at The NorthCap University (NCU), Gurugram for Academic Year 2026-27, applicants may contact the university admission helpline at phone number 9311300803.
+- Official email correspondence regarding SOM&LS admissions should be directed to admissions@ncuindia.edu, and the official university portal is www.ncuindia.edu. The campus is located at HUDA Sector-23A, Gurugram, Haryana 122017.
+
+========================================
+
+--- PAGE 18 OF 30 ---
+
+18
+Admission
+26-2027
+POLICY
+FOR ALL PROGRAMMES
+DECLARATION-
+CUM-UNDERTAKING
+
+========================================
+
+--- PAGE 19 OF 30 ---
+
+19
+Admission
+26-2027
+POLICY
+STUDENT & PARENTS UNDERTAKING
+I have read and understood that The NorthCap University, Gurugram has been established by the Haryana State Legislature under 
+The Haryana Private Universities (Third amendment) Act, 2009 and The NorthCap University is a Private Self Financed University 
+recognized by UGC and has the right to confer degrees under Section 22(J) of the UGC Act, 1956. The NorthCap University has 
+been included by UGC in their select list of approved Universities and also by the Bar Council of India for its Law courses. This 
+list of recognized Universities can be obtained from the UGC website www.ugc.ac.in
+I have clearly understood that the functions of Admission, Course Design, Curriculum Structures, Teaching Methodologies, 
+Examinations/ Evaluation System (Internal and External) and all other issues related thereto including but not limited to the credit/ 
+grading system, promotion system etc. shall be performed entirely by the university in accordance with the guidelines prescribed 
+in the Statute/ordinances as approved by The NorthCap University from time to time.
+I hereby agree and undertake that if admitted, my child /ward shall abide by all the rules and regulations of The NorthCap 
+University from time to time including but not limited to attendance, course work, examinations, evaluation all academic and 
+administrative issue, matters of discipline, timely payment of fee etc. I understand that my admission to The NorthCap University 
+if at all,is provisional and subject to confirmation by Chancellor.
+My ward shall abide by the 'Code of Conduct' of the university [Document No. NCU/DISC/COC-S/2024 - Ver 1] at all times, and 
+in case my ward is found violating the code of conduct, necessary action as per the rules and regulations of the university can 
+be taken against him/her.
+I hereby affirm that the information furnished in the Application Form is true and no material information has been concealed. 
+If any information is found to be false, incorrect or misleading, The NorthCap University shall have the authority to cancel my 
+candidature/admission without any further enquiry or notice. Under the circumstances, all fee paid for whatsoever purpose shall 
+stand fully forfeited.
+I hereby certify that I have no criminal antecedents and have not been involved in any kind of criminal / unlawful activity and no 
+criminal, or any unlawful activity case is pending against me anywhere in India, or outside India.
+I understand and agree that Ragging, Smoking and Consuming Liquor within the premises of the University and/or its hostels is 
+illegal and strictly prohibited. I understand that the University has a ZERO Tolerance policy for indulging in any such act and that, 
+if I am found engaging in any such act(s) or any other unlawful act(s) directly or indirectly, besides Police/Legal Action against 
+me, I shall be expelled from the University. In such an event my fee shall also be forfeited.
+I also affirm that I have read in detail the University Admission Brochure of The NorthCap University including its fee structure and 
+the refund and cancellation policy before submitting this application and agree to unconditionally abide by the same.
+Only applicable to BTech Programme: I further undertake that the programme preferences where applicable and the categories 
+which I belong to as indicated by me in the Application Form shall be irrevocable. I understand and agree that the branch allotted 
+to me in the first/ second list will automatically change in the event of my higher preference becoming available before filling up 
+vacant/ dropout seats, unless I relinquish this right in writing at the time of payment of semester/ admission fees. I also undertake 
+and agree that no change of Branch will be permitted after display of final sliding list under any circumstances whatsoever.
+I have clearly understood that if l withdraw my admission, after the last date of withdrawal, but before the last date of admission, 
+the fee deposited by me, can only be refunded in case the seat/programme so vacated by me is filled up as per the University 
+Admission Brochure before the last date of admission.
+FORM-1
+
+========================================
+
+--- PAGE 20 OF 30 ---
+
+20
+Admission
+26-2027
+POLICY
+I have clearly understood the refund and cancellation policy of the University and the financial impact of a mid-course withdrawal 
+on an unaided self financed University like NCU. Therefore, in the event my child/ward withdraws his/her admission after the last 
+date of admission clearly specified in the University Admission Procedure or mid-course before the completion of the course, I 
+agree to pay the balance years fee since the seat cannot be filled by the University mid-course and shall therefore remain vacant. 
+Being an unaided self financed University, I am aware that the University is entitled to claim the said amounts in view of the 
+Constitution Bench judgment of the Hon'bIe Supreme Court of India in the case titled "Islamic Academy of Education vs. State of 
+Karnataka" bearing CWP No. 350 of 1993 as I am neither submitting a bond / bank guarantee. This declaration is in lieu of bond/
+bank guarantee as required by the said Supreme Court ruling.
+I undertake to pay the university the fee as stated herein above on the basis of a written demand made by the university at my 
+aforesaid address and the same shall be a conclusive proof of the seat and programme remaining unfilled at the university after 
+the withdrawal of admission by my child.
+That the demand for the balance year's fee by the university shall be final and acceptable to me and I undertake not to object/ 
+express surprise on the same and undertake to pay the same within the period stated in the demand letter. In case I fail to do 
+so, besides withholding my no dues clearance/ Migration, the University shall be entitled to take legal recourse to recover the 
+same at my risk and peril as to costs and consequences.
+That the contents of this undertaking have been read over and explained to me in vernacular and I am executing the same after 
+understanding the contents thereof. Should any of the above information be found to be false at a later date, I understand that 
+besides Police/ Legal Action against me, the university can take disciplinary action against me, which could also include expulsion 
+from the university.
+* Its parents & applicants' responsibility to update the mobile & email in case of there is a change in this information.
+MOBILE: ______________________________________________ 	
+	
+	
+	
+      ________________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+SIGNATURE OF PARENT/GUARDIAN
+EMAIL: _______________________________________________ 	
+	
+	
+               DATE ______________________PLACE________________________
+____________________________________________________________
+      SIGNATURE OF APPLICANT
+DATE ______________________PLACE____________________
+
+========================================
+
+--- PAGE 21 OF 30 ---
+
+21
+Admission
+26-2027
+POLICY
+FORM-2
+FOR ALL PROGRAMMES
+HARYANA RESIDENT CERTIFICATE
+(For Bonafede Residents of Haryana only)
+Certified that Sh/Km _______________________________________________________________________________________________________________________________________________ son/daughter 
+of Sh/Smt _______________________________________________________________________________________________________________________________________________________________________
+R/o _____________________________________________________________________________________________________________________________________________________________________________________
+_________________________________________________________(complete address) since ___________________________________________________ and applicant for admission to
+______________________________________________________________________________________________________________________________________________________________ Course at The NorthCap 
+University Gurugram, Haryana, is a Bonafede resident of Haryana State in terms of Chief Secretary, Haryana letter No. 62/17/95 
+- 6GSI dated 3.10.96, letter No. 62/32/2000 - 6GSI dated 23.05.2003, letter No. 62/27/2003/6 GSI dated 29.7.2003, letter No. 
+22/28/2003 - 3GS - III dated 30.1.2004.
+No. ________________________________________	
+	
+	
+	
+(Signature of the attesting authority) 	
+Date ______________________________________	
+	
+	
+	
+Name ___________________________________________________________________________________________
+Place _____________________________________	
+	
+	
+	
+Designation ___________________________________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+(with legible office seal)
+NOTE:
+I)	
+The competent authorities to issue Haryana Resident Certificate will be as per State Govt. letter No. 22/28/2003 - 3 GS 
+	
+- III dated 30.01.2004.
+ii)	
+The candidates who have passed their qualifying examinations from the universities/board/institutes located in 
+	
+Haryana, are not required to produce Certificate of Haryana Resident.
+iii)	
+The certificate must have been issued on or after 31.01.2005.
+
+========================================
+
+--- PAGE 22 OF 30 ---
+
+22
+Admission
+26-2027
+POLICY
+FORM-3
+FOR ALL PROGRAMMES
+HARYANA SCHEDULED CASTE CERTIFICATE
+Certified that Sh/Km _______________________________________________________________________________________________________________________________________________ son/daughter
+of Sh/Smt _________________________________________________________________________________________R/o _________________________________________________________________________________
+_________________________________________________________ (complete address) belongs to _______________________________________________________________ Caste which has 
+been notified as Scheduled Caste by the Haryana Government.
+This certificate is being issued to him/her according to the Haryana Govt. Circular Letter No. 333(I) - 97, dated 25-2-97, No. 
+22/28/2003 - 3 GS - III dated 30.01.2004 and letter dated 21-6-2004.
+No. ________________________________________	
+	
+	
+	
+(Signature of the attesting authority) 	
+Date ______________________________________	
+	
+	
+	
+Name ___________________________________________________________________________________________
+Place _____________________________________	
+	
+	
+	
+Designation ___________________________________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+(with legible office seal)
+
+========================================
+
+--- PAGE 23 OF 30 ---
+
+23
+Admission
+26-2027
+POLICY
+FORM-4
+FOR ALL PROGRAMMES
+ANTI-RAGGING
+SELF DECLARATION BY THE STUDENT
+1.	
+I, _________________________________________________________________________________ (fuII  name of student with admission registration/enrolment  	
+	
+number) S/o, D/o Mr./Mrs./Ms. _______________________________having been admitted to The NorthCap University, Gurugram have 	
+	
+received a copy of the UGC Regulations on Curbing the Menace of  Ragging in Higher Education Institutions, 2009, 	
+	
+(hereinafter called the "Regulations") carefully read and fully understood the provisions contained in the said Regulations.
+2.	
+I have, in particular, perused clause 3 of the Regulations and am aware as to what constitutes ragging.
+3.	
+I have also, in particular, perused clause 7 and clause 9.1 of the Regulations and am fully aware of the penal and 
+	
+administrative action that is liable to be taken against me in case I am found guilty of or abetting ragging, actively or 
+	
+passively, or being part of a conspiracy to promote ragging.
+4.	
+I hereby solemnly aver and undertake that:
+	
+a.	
+I will not indulge in any behaviour or act that may be constituted as ragging under clause 3 of the Regulations.
+	
+b.	
+I will not participate in or abet or propagate through any act of commission or omission that may be constituted as 
+	
+	
+ragging under clause 3 of the Regulations.
+5.	
+I hereby affirm that, if found guilty of ragging, I am liable for punishment according to the clause 9.1 of the Regulations, 
+	
+without prejudice to any other criminal action that may be taken against me under any penal law or any law for the 
+	
+time being in force.
+6.	
+I hereby declare that I have not been expelled or debarred from admission in any institution in the country on account of 
+	
+being found guilty of, abetting or being part of a conspiracy to promote, ragging: and further affirm that, in case the 
+	
+declaration is found to be untrue, I am aware that my admission is liable to be cancelled.
+Declare this _____________________________________ day of __________________________________ month of ____________________________	year.
+_______________________________________________
+      Signature of Student
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Name: _______________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Address:	 ___________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Telephone/Mobile No.: _______________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Email ID: ___________________________________________________________
+
+========================================
+
+--- PAGE 24 OF 30 ---
+
+24
+Admission
+26-2027
+POLICY
+FOR ALL PROGRAMMES
+ANTI-RAGGING
+SELF-DECLARATION BY PARENT/GUARDIAN
+1.	
+I_________________________________________________________________________________________________________________________________________________________________________________________,
+	
+(full name of parent/guardian) father/mother/guardian of _______________________________________________________________________________________	(f u l l
+	
+name of student with University Roll Number), having been admitted to The NorthCap University, Gurugram, have 
+	
+received a copy of the UGC Regulations on Curbing the Menace of Ragging in Higher Education Institutions, 2009, 
+	
+(hereinafter called the "Regulations") carefully read and fully understood the provisions contained in the said 	
+	
+	
+Regulations.
+2.	
+I have, in particular, perused clause 3 of the Regulations and am aware as to what constitutes ragging.
+3.	
+I have also, in particular, perused clause 7 and clause 9.1 of the Regulations and am fully aware of the penal and 
+	
+administrative action that is liable to be taken against my ward in case he/she is found guilty of or abetting ragging, 
+	
+actively or passively, or being part of a conspiracy to promote ragging.
+4.	
+I hereby solemnly aver and undertake that:
+	
+a.	
+My ward will not indulge in any behaviour or act that may be constituted as ragging under clause 3 of the 	
+	
+	
+Regulations.
+	
+b.	
+My ward will not participate in or abet or propagate through any act of commission or omission that may be constituted 
+	
+	
+as ragging under clause 3 of the Regulations.
+5.	
+I hereby affirm that, if found guilty of ragging, my ward is liable for punishment according to the clause 9.1 of the 
+	
+Regulations, without prejudice to any other criminal action that may be taken against my ward under any penal law or 
+	
+any law for the time being in force.
+6.	
+I hereby declare that my ward has not been expelled or debarred from admission in any institution in the country on 
+	
+account of being found guilty of, abetting or being part of a conspiracy to promote, ragging; and further affirm that, in 
+	
+case the declaration is found to be untrue, the admission of my ward is liable to be cancelled.
+Declare this _____________________________________ day of __________________________________ month of ____________________________	year.
+_______________________________________________
+      Signature of Parent/Guardian		
+	
+	
+	
+	
+Name: _______________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Address:	 ___________________________________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Telephone/Mobile No. _______________________________________
+	
+	
+	
+	
+	
+	
+	
+	
+	
+Email ID: ___________________________________________________________
+FORM-4 (contd.)
+
+========================================
+
+--- PAGE 25 OF 30 ---
+
+25
+Admission
+26-2027
+POLICY
+FORM-5
+FOR ALL PROGRAMMES
+AFFIDAVIT
+(Only for authorising parent in lieu of student to receive refund after withdrawal of admission)
+(To be executed only on leaving, by the student, on a stamp paper of 50 duly attested by a First-Class Magistrate or Notary Public)
+I, ____________________________________________________________, D/O, S/O _________________________________________________ aged about ____________________________________ years
+R/O ___________________________________________________________________________________________________________, do here by solemnly affirm and declare as under:
+1.	
+That the deponent had appeared in the 10+2 having Roll No. ________________________________________________________ and got admission at 
+	
+The NorthCap University in (name of course) _____________________________________________________________________________________________________ course.
+2.	
+That the deponent has withdrawn his/her admission from the university and as per the refund policy of the university, I 
+	
+am entitled to the refund of fees after deducting.
+	
+________________________________________________________________, since the admission was withdrawn before the last date of withdrawal. 	
+	
+Since I do not have a bank A/c, therefore the cheque towards refund of fees may be issued in the name of my 
+	
+father/mother, Mr./Mrs. _________________________________.
+	
+3.	
+I accept and acknowledge that neither I nor my parents shall have any right or claim subsisting against The NorthCap 
+	
+University, its management or its employees after the refund of fees in name of my father/mother instead of my name 
+	
+from the university.
+4.	
+I state that I have read over and understood the rules of the university and have executed an Undertaking/
+	
+Declaration on my own free will and consent and without any force, fraud and coercion. Similarly, my parents
+	
+have also executed an undertaking which is also acceptable to me.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+  DEPONENT
+VERIFICATION:
+Verified this  ____________________ day of ____________________ month of ____________________  year that the contents of paras 1 to 4 of the above 
+affidavit are true and correct to my knowledge and no part of it is false and nothing has been concealed there from.
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+  DEPONENT
+
+========================================
+
+--- PAGE 26 OF 30 ---
+
+26
+Admission
+26-2027
+POLICY
+BY HAND
+NRI CERTIFICATE
+_________________________________________________________________ 2026
+THE VICE CHANCELLOR,
+THE NORTHCAP UNIVERSITY
+SECTOR-23A, GURUGRAM
+Dear Sir,
+Further to my application dated _____________________________ received by you vide your receipt no. _________________________________________________________	
+
+Mr./Ms. _____________________________________________________________________________________ resident of __________________________________________________________________________________
+
+_______________________________________________________________________________________________________________________________________________________________	 Enclose here with non 
+
+refundable Cash/Draft/Cheque No. ____________________________________________ dated _________________________________ drawn on ____________________________________	
+
+amounting to Rs. ______________________________ /- towards the first years' Annual Fee to secure the admission of my child/ward
+
+Mr./Ms._______________________________________________________________________ in the course/discipline/programme.
+Since I am securing my admission on 'first-come-first-served' basis, I understand and agree that this fee deposited by me is 
+non-refundable under any circumstances whatsoever and change of branch/discipline/programme is also not possible under any 
+circumstances hereafter.
+I also understand and appreciate that no mid-course admissions can be made by the university to fill a dropout seat. Under the 
+circumstances, I unambiguously agree that, since I am not furnishing a bank guarantee/bond for the balance year's fees, in case 
+my child/ward withdraws his/her admission mid-course i.e. before the completion of the degree, I shall have to pay the balance 
+year's fee to the university since the seat shall remain vacant as per the decision of the Hon'ble Supreme Court of India.
+I am aware that having taken a seat under NRI category on 'first-come-first-served' basis, I cannot apply for a seat in the Resident 
+Indian category for my son/daughter/ward and the latter shall automatically stand cancelled, if applied. Lastly, I am also aware 
+that I can withdraw or cancel my wards NRI seat only after paying the balance year's fees.
+Yours faithfully,
+NAME OF NRI WITH SIGNATURE
+FORM-N2
+
+========================================
+
+--- PAGE 27 OF 30 ---
+
+27
+Admission
+26-2027
+POLICY
+BY HAND
+_________________________________________________________________ 2026
+THE VICE CHANCELLOR,
+THE NORTHCAP UNIVERSITY
+SECTOR-23A, GURUGRAM
+NRI STUDENT CERTIFICATE
+Dear Sir,
+I Mr./Ms. ______________________________________________________________________________________ hereby confirm that I am seeking and accepting admission at 
+
+The NorthCap University under the category as the child/wards of Mr./Ms. _____________________________________________________________ who is a 
+
+Non-Resident Indian in the course/discipline/programme____________________________________________________________________.
+	
+I hereby declare that, as per the rules, my full fee shall be paid by him/her for all years of the degree annually in advance each 
+year. I understand and agree that my admission and continuation thereof shall be automatically cancelled if I fail to deposit the 
+Annual fee on time to the University for any reason what ever and/or if I fail to comply with any other rules and regulations of 
+the university from time-to-time.
+I am aware that having taken a seat under NRI category on 'first-come-first-served' basis, I cannot apply for a seat in the Resident 
+Indian category and the latter shall automatically stand cancelled, if applied. I am also aware that the course/discipline cannot 
+be changed by me hereafter under any circumstances. Lastly, I am also aware that I can withdraw or cancel my NRI seat only 
+after paying the balance year's fees.
+NAME OF NRI WITH SIGNATURE
+FORM-N3
+
+========================================
+
+--- PAGE 28 OF 30 ---
+
+28
+Admission
+26-2027
+POLICY
+BY HAND
+_________________________________________________________________ 2026
+THE VICE CHANCELLOR,
+THE NORTHCAP UNIVERSITY
+SECTOR-23A, GURUGRAM
+PARENT CERTIFICATE
+Dear Sir,
+I Mr./Ms. __________________________________________________ father/mother of Mr./Ms. _____________________________________________ hereby confirm that I have 
+
+appointed Mr./Ms. _________________________________________________ who is a Non-Resident Indian as the guardian/sponsor of my son/daughter 
+
+Mr./Ms. ________________________________________________________ .
+Mr./Ms. _________________________________________________________________ shall be paying the Annual fee of my son/daughter for all years. I understand 
+and agree that the admission of my son/daughter shall be automatically cancelled in the event his/her aforesaid appointed 
+guardian/sponsor fails to deposit the full fee on time to the university as may be applicable.
+Also, I agree that since I nor the guardian/sponsor is furnishing a bank guarantee/bond for the balance year's fees as per decision 
+of the Hon'ble Supreme Court of India, in case my child/ward withdraws his/her admission before the completion of the degree, 
+his/her appointed guardian/sponsor shall have to pay the balance year's fees to the university since the seat shall remain vacant. 
+In the event he/she does not, I shall be liable to pay the same.
+I am aware that having taken a seat under NRI category on 'first-come-first-served' basis, I cannot apply for a seat in the Resident 
+Indian category for my son/daughter/ward and the latter shall automatically stand cancelled, if applied. Lastly, I am also aware 
+that I can withdraw or cancel my child/ward's NRI/International student's seat only after paying the balance year's fees.
+Yours faithfully,
+NAME OF FATHER / MOTHER OF THE STUDENT
+(WITH SIGNATURE)
+PARENT EMAIL ID:
+PARENT MOBILE NO:
+FORM-N4
+
+========================================
+
+--- PAGE 29 OF 30 ---
+
+29
+Admission
+26-2027
+POLICY
+
+========================================
+
+--- PAGE 30 OF 30 ---
+
+©The NorthCap University. All Rights Reserved
+HUDA Sector-23A, Gurugram 122017, India
+Tel: +91 124 2365811 to 13, Fax: +91 124 2367488
+Email: ncu@ncuindia.edu, Web: www.ncuindia.edu
+
+================================================================================
+END OF SOURCE
+================================================================================

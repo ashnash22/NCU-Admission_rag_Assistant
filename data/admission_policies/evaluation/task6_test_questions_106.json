@@ -1,0 +1,1029 @@
+[
+  {
+    "id": "T45_FEE_01",
+    "question": "What is the total annual fee for each programme at NCU?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_02",
+    "question": "What is the tuition fee for BBA-LL.B (Hons.) at School of Law?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "BBA-LL.B (Hons.)",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_03",
+    "question": "What is the tuition fee for B.Tech Computer Science and Engineering (CSE)?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "B.Tech CSE",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_04",
+    "question": "What is the tuition fee for Master of Business Administration (MBA)?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "MBA",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_05",
+    "question": "What is the admission or registration fee charged during admission?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_06",
+    "question": "What other charges are payable during admission in addition to tuition fees?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_07",
+    "question": "Is caution money refundable and how much is charged?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_08",
+    "question": "What is the semester-wise fee installment structure?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_09",
+    "question": "What is the complete programme fee for the 5-year BBA-LL.B (Hons.) degree?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "BBA-LL.B (Hons.)",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_10",
+    "question": "Are university examination fees included in the annual tuition fee?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_11",
+    "question": "Are hostel accommodation and transport facility fees included in the academic fees?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_12",
+    "question": "What is the fee for different specialisations in B.Tech CSE such as AI & ML or Cyber Security?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "B.Tech CSE Specialisations",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_13",
+    "question": "Are fees different for different academic years or do they increase annually?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_14",
+    "question": "What is the applicable fee structure for undergraduate programmes in School of Management and Liberal Studies?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "SOM&LS UG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_15",
+    "question": "What is the applicable fee structure for postgraduate programmes like LL.M, M.Tech, and MCA?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "PG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_FEE_16",
+    "question": "What are the applicable fee payment conditions, deadlines, and late payment penalties?",
+    "category": "FEE",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_01",
+    "question": "What is the minimum qualification for admission to B.Tech programmes?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "B.Tech",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_02",
+    "question": "What minimum percentage of marks is required in Class 12 for BBA-LL.B (Hons.)?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "BBA-LL.B (Hons.)",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_03",
+    "question": "What minimum marks are required for MBA admission at School of Business?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "MBA",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_04",
+    "question": "Which entrance examinations are accepted for admission to BBA-LL.B (Hons.) and LL.B?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "Law Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_05",
+    "question": "Is CLAT accepted for admission to School of Law programmes?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_06",
+    "question": "Is AILET accepted for admission to law programmes?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_07",
+    "question": "Is CUET-UG accepted for undergraduate admissions?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "UG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_08",
+    "question": "Is CUET-PG accepted for postgraduate admissions?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "PG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_09",
+    "question": "Is CAT or another national management entrance examination accepted for MBA?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "MBA",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_10",
+    "question": "What happens if a student has not appeared for an accepted national entrance examination?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_11",
+    "question": "Is the university's own entrance test or NCU selection process available?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_12",
+    "question": "What are the eligibility requirements for undergraduate programmes across all schools?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "UG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_13",
+    "question": "What are the eligibility requirements for postgraduate programmes across all schools?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "PG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_14",
+    "question": "What is the specific eligibility criteria for 3-Year LL.B?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "LL.B (3-Year)",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_15",
+    "question": "What is the specific eligibility criteria for 1-Year LL.M?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "LL.M (1-Year)",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_ELIG_16",
+    "question": "Are there programme-specific subject requirements like compulsory Mathematics and Physics for B.Tech?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [],
+    "target_programme": "B.Tech",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_01",
+    "question": "What scholarships are available for new students at NCU?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_02",
+    "question": "What are the scholarship categories offered across schools?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_03",
+    "question": "What percentage fee waiver is available under merit scholarships?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_04",
+    "question": "What are the merit-based scholarship slabs based on Class 12 marks?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "UG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_05",
+    "question": "What entrance examination scores qualify for national level test scholarships?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_06",
+    "question": "Are CAT, XAT, MAT, GMAT, or NMAT scores accepted for MBA merit scholarships?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "MBA",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_07",
+    "question": "Are CLAT, AILET, or LSAT scores considered for law scholarships?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "Law Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_08",
+    "question": "Are fee concessions or scholarships available for Haryana residents?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_09",
+    "question": "Are scholarships available for different schools including SOL, SOB, SOET, and SOM&LS?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Schools",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_10",
+    "question": "What specific scholarship conditions apply to B.Tech, MBA, and BBA-LL.B programmes?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "Professional Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_11",
+    "question": "Can a student combine multiple scholarships or fee concessions?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_12",
+    "question": "Are scholarships calculated on tuition fees or the total academic fees?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_13",
+    "question": "What are the mandatory conditions for scholarship renewal in subsequent semesters?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_14",
+    "question": "Is a minimum CGPA required for scholarship renewal and what is the exact cut-off?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_15",
+    "question": "What happens if a student fails to meet the scholarship renewal requirements in a semester?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_SCH_16",
+    "question": "Does attendance or disciplinary misconduct affect scholarship renewal?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_01",
+    "question": "What documents are required to be submitted during admission at NCU?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_02",
+    "question": "What documents are required during physical verification on campus?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_03",
+    "question": "Is a Class 10 marksheet required during admission and what purpose does it serve?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_04",
+    "question": "Is a Class 12 marksheet mandatory for undergraduate admission?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "UG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_05",
+    "question": "Is a graduation marksheet or degree certificate required for postgraduate programmes?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "PG Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_06",
+    "question": "Is a migration certificate required and when must it be submitted?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_07",
+    "question": "Is a transfer certificate or school leaving certificate required?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_08",
+    "question": "Is an income certificate required for admission or fee concession?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_09",
+    "question": "Is a Haryana domicile certificate required and which official format is used?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_10",
+    "question": "What documents are required to prove eligibility for merit scholarships?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_11",
+    "question": "What documents are required for scholarship renewal in subsequent years?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_12",
+    "question": "Are original documents required to be produced during verification?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_13",
+    "question": "Are self-attested photocopies of certificates accepted for submission?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_14",
+    "question": "What happens if a required document or qualifying result is unavailable at the time of admission?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_15",
+    "question": "Which documents are mandatory and which documents are conditional upon specific claims?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T45_DOC_16",
+    "question": "Is a gap-year affidavit required if there is a break in studies?",
+    "category": "DOCUMENT",
+    "expected_policy_facts": [],
+    "target_programme": "All Programmes",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_FEE_017",
+    "question": "Is caution money refundable and when is it returned?",
+    "category": "FEE_STRUCTURE",
+    "expected_policy_facts": [
+      "caution money",
+      "refundable",
+      "completion"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_FEE_018",
+    "question": "What other charges besides tuition fee are applicable for BBA-LL.B?",
+    "category": "FEE_STRUCTURE",
+    "expected_policy_facts": [
+      "tuition fee",
+      "other charges",
+      "caution money"
+    ],
+    "target_programme": "BBA-LL.B",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_FEE_019",
+    "question": "What is the annual fee for B.Tech ECE and what are the conflicting figures?",
+    "category": "FEE_STRUCTURE",
+    "expected_policy_facts": [
+      "2,42,000",
+      "4,12,000",
+      "conflicting"
+    ],
+    "target_programme": "B.Tech ECE",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_FEE_020",
+    "question": "What is the annual fee for B.Tech Robotics & AI in Academic Year 2026-27?",
+    "category": "FEE_STRUCTURE",
+    "expected_policy_facts": [
+      "2,42,000",
+      "3,27,500"
+    ],
+    "target_programme": "B.Tech Robotics & AI",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_FEE_021",
+    "question": "What is the fee for MCA at School of Engineering?",
+    "category": "FEE_STRUCTURE",
+    "expected_policy_facts": [
+      "1,75,000",
+      "1,90,500"
+    ],
+    "target_programme": "MCA",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_FEE_022",
+    "question": "What is the semester payment schedule for School of Law programmes?",
+    "category": "FEE_STRUCTURE",
+    "expected_policy_facts": [
+      "semester",
+      "installment",
+      "payment"
+    ],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_ELIG_017",
+    "question": "Can I apply for BBA-LL.B without CLAT score?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [
+      "clat",
+      "ailet",
+      "lsat",
+      "merit"
+    ],
+    "target_programme": "BBA-LL.B",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_ELIG_018",
+    "question": "What happens if I have not taken any national entrance exam for Law admission?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [
+      "qualifying",
+      "10+2",
+      "merit"
+    ],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_ELIG_019",
+    "question": "Is CUET-PG accepted for admission to LL.M?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [
+      "cuet-pg",
+      "clat-pg",
+      "ll.b degree"
+    ],
+    "target_programme": "LL.M",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_ELIG_020",
+    "question": "What is the minimum qualification and age requirement for 3-Year LL.B?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [
+      "bachelor",
+      "degree",
+      "marks"
+    ],
+    "target_programme": "3-Year LL.B",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_ELIG_021",
+    "question": "What is the eligibility criteria for MBA in School of Business?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [
+      "graduation",
+      "bachelor",
+      "50%"
+    ],
+    "target_programme": "MBA",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_ELIG_022",
+    "question": "What entrance examinations are accepted for B.Tech CSE?",
+    "category": "ELIGIBILITY",
+    "expected_policy_facts": [
+      "jee",
+      "cuet",
+      "10+2"
+    ],
+    "target_programme": "B.Tech CSE",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SCHOL_017",
+    "question": "What are the scholarship renewal conditions regarding backlogs?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [
+      "backlog",
+      "cgpa",
+      "renewal"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SCHOL_018",
+    "question": "What is the minimum CGPA required to renew a 100% scholarship?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [
+      "cgpa",
+      "8.5",
+      "renewal"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SCHOL_019",
+    "question": "Can a student combine two merit scholarships at NCU?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [
+      "single",
+      "combine",
+      "only one"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SCHOL_020",
+    "question": "What scholarship is awarded based on CUET score in School of Law?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [
+      "cuet",
+      "scholarship",
+      "slab"
+    ],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SCHOL_021",
+    "question": "Are scholarships applicable to caution money and other charges or only tuition fee?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [
+      "tuition fee only",
+      "charges"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SCHOL_022",
+    "question": "What is the scholarship policy for defense personnel wards?",
+    "category": "SCHOLARSHIP",
+    "expected_policy_facts": [
+      "defense",
+      "ward",
+      "concession"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_001",
+    "question": "What documents are required to claim a merit scholarship at NCU?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "marksheet",
+      "scorecard",
+      "merit"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_002",
+    "question": "Is an income certificate required for merit-based scholarships?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "income",
+      "certificate",
+      "merit"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_003",
+    "question": "What domicile proof is needed for Haryana resident scholarship?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "domicile",
+      "certificate",
+      "haryana"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_004",
+    "question": "What documents must be submitted to maintain and renew scholarship in year 2?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "grade sheet",
+      "cgpa",
+      "application"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_005",
+    "question": "Is a separate scholarship application form required or is it evaluated automatically?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "automatic",
+      "form",
+      "application"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_006",
+    "question": "What document proves defense quota eligibility for scholarship?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "defense",
+      "service certificate",
+      "ward"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_007",
+    "question": "What certificate is required for sports scholarship consideration?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "sports",
+      "national",
+      "state",
+      "certificate"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_008",
+    "question": "Is an affidavit required if scholarship is claimed under special category?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "affidavit",
+      "undertaking",
+      "category"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_009",
+    "question": "Which exam scorecard must be submitted for CLAT-based scholarship?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "clat",
+      "scorecard",
+      "admit card"
+    ],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_010",
+    "question": "Which scorecard is required for JEE merit scholarship in SOET?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "jee",
+      "nta",
+      "scorecard"
+    ],
+    "target_programme": "SOET",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_011",
+    "question": "What documents are required if domicile certificate is pending?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "undertaking",
+      "provisional"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_012",
+    "question": "Do scholarship documents need to be physically verified on campus?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "physical",
+      "verification",
+      "original"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_013",
+    "question": "What attendance record document is checked for scholarship renewal?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "attendance",
+      "75%",
+      "85%"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_014",
+    "question": "What proof is required for alumni sibling scholarship discount?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "sibling",
+      "degree",
+      "id card"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_SDOC_015",
+    "question": "Are DigiLocker marksheets accepted for scholarship verification?",
+    "category": "SCHOLARSHIP_DOCUMENTS",
+    "expected_policy_facts": [
+      "digilocker",
+      "verified",
+      "marksheet"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_001",
+    "question": "What is the eligibility, accepted entrance examination, and annual fee for BBA-LL.B?",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "50%",
+      "clat",
+      "2,13,000"
+    ],
+    "target_programme": "BBA-LL.B",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_002",
+    "question": "Explain the scholarship slabs available for Haryana students and what are their renewal conditions.",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "haryana",
+      "cgpa",
+      "backlog"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_003",
+    "question": "What documents are required for admission application and what additional documents are needed for scholarship?",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "mandatory",
+      "domicile",
+      "marksheet"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_004",
+    "question": "Compare the eligibility requirements and entrance exams accepted for 3-Year LL.B and LL.M.",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "bachelor",
+      "ll.b degree",
+      "clat-pg"
+    ],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_005",
+    "question": "What is the total annual fee for B.Tech CSE and what is the caution money refund policy?",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "3,27,500",
+      "caution money",
+      "refund"
+    ],
+    "target_programme": "B.Tech CSE",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_006",
+    "question": "What is the seat intake, minimum marks, and annual fee for LL.M?",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "20 seats",
+      "50%",
+      "1,75,000"
+    ],
+    "target_programme": "LL.M",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_007",
+    "question": "Detail the admission procedure, verification deadline, and documents required for physical reporting.",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "verification",
+      "original",
+      "deadline"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_008",
+    "question": "What entrance exam ranks qualify for 100% scholarship in School of Law and what CGPA maintains it?",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "clat",
+      "100%",
+      "cgpa"
+    ],
+    "target_programme": "School of Law",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_009",
+    "question": "Explain the difference between tuition fees and total payable fees for School of Business programmes.",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "tuition fee",
+      "other charges",
+      "caution money"
+    ],
+    "target_programme": "School of Business",
+    "academic_year": "2026-27"
+  },
+  {
+    "id": "T6_MULTI_010",
+    "question": "What are the rules regarding gap year affidavit and migration certificate submission during admission?",
+    "category": "MULTI_PART",
+    "expected_policy_facts": [
+      "gap year",
+      "affidavit",
+      "migration",
+      "undertaking"
+    ],
+    "target_programme": "University Wide",
+    "academic_year": "2026-27"
+  }
+]

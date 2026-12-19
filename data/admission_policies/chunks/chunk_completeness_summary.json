@@ -1,0 +1,12 @@
+{
+  "validated_at": "2026-11-19T00:12:36.362747",
+  "total_chunks_evaluated": 378,
+  "empty_chunks_count": 0,
+  "duplicate_chunks_count": 0,
+  "total_tables_count": 55,
+  "tables_missing_nl_count": 0,
+  "eligibility_chunks_count": 26,
+  "fee_chunks_count": 23,
+  "broken_parent_links_count": 0,
+  "overall_status": "VALIDATED_AND_PASSED"
+}

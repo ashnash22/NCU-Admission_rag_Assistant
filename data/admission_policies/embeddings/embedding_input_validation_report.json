@@ -1,0 +1,57 @@
+{
+  "validated_at": "2026-11-19T00:12:59.317877",
+  "total_chunks_audited": 378,
+  "overall_validation_status": "VALIDATED_AND_PASSED",
+  "checklist": [
+    {
+      "check": "1. Unique Chunk IDs",
+      "status": "PASSED",
+      "details": "0 duplicates"
+    },
+    {
+      "check": "2. Non-Empty Text",
+      "status": "PASSED",
+      "details": "0 empty"
+    },
+    {
+      "check": "3. Source Document Provenance",
+      "status": "PASSED",
+      "details": "0 missing"
+    },
+    {
+      "check": "4. School Context Preserved",
+      "status": "PASSED",
+      "details": "0 missing"
+    },
+    {
+      "check": "5. Academic Year (2026-27)",
+      "status": "PASSED",
+      "details": "0 invalid"
+    },
+    {
+      "check": "6. Page & Section References",
+      "status": "PASSED",
+      "details": "0 missing"
+    },
+    {
+      "check": "7. Table Metadata Integrity",
+      "status": "PASSED",
+      "details": "0 invalid"
+    },
+    {
+      "check": "8. Model Token Limits (< 8192)",
+      "status": "PASSED",
+      "details": "0 oversized"
+    },
+    {
+      "check": "9. Exact Duplicate Text",
+      "status": "PASSED",
+      "details": "0 duplicates"
+    },
+    {
+      "check": "10. Parent-Child Referential Links",
+      "status": "PASSED",
+      "details": "0 broken"
+    }
+  ]
+}

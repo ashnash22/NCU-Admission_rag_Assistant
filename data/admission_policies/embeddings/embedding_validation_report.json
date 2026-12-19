@@ -1,0 +1,34 @@
+{
+  "validated_at": "2026-11-19T10:39:09.618004",
+  "total_vectors": 378,
+  "embedding_dimensions": 1024,
+  "max_norm_error": 1.1920928955078125e-07,
+  "overall_status": "VALIDATED_AND_PASSED",
+  "checklist": [
+    {
+      "check": "1. Matrix Shape (N, 1024)",
+      "status": "PASSED",
+      "details": "Shape: (378, 1024)"
+    },
+    {
+      "check": "2. Zero NaN Values",
+      "status": "PASSED",
+      "details": "NaN present: False"
+    },
+    {
+      "check": "3. Zero Inf Values",
+      "status": "PASSED",
+      "details": "Inf present: False"
+    },
+    {
+      "check": "4. Unit L2 Normalization",
+      "status": "PASSED",
+      "details": "Max norm deviation: 1.192093e-07"
+    },
+    {
+      "check": "5. Exact 1:1 Vector-to-Chunk Mapping",
+      "status": "PASSED",
+      "details": "0 mismatches"
+    }
+  ]
+}

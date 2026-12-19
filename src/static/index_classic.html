@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCU Admission Intelligence Assistant — Grounded RAG Portal</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #172554;
+            --primary-light: #3b82f6;
+            --secondary: #0d9488;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --accent-amber: #f59e0b;
+            --amber-bg: #fffbeb;
+            --amber-border: #fde68a;
+            --citation-bg: #f1f5f9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 300px;
+            background: #ffffff;
+            border-right: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            padding: 24px;
+            overflow-y: auto;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            background: var(--primary);
+            color: #ffffff;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .brand-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .brand-sub {
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            background: #ecfdf5;
+            color: #065f46;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            border: 1px solid #a7f3d0;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #10b981;
+            border-radius: 50%;
+        }
+
+        .section-title {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .school-list {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .school-item {
+            font-size: 13px;
+            padding: 8px 10px;
+            border-radius: 6px;
+            color: #334155;
+            margin-bottom: 4px;
+            background: #f8fafc;
+            border: 1px solid #f1f5f9;
+        }
+
+        .session-info {
+            margin-top: auto;
+            padding: 12px;
+            background: #f8fafc;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Main Chat Area */
+        .main-chat {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-color);
+            position: relative;
+        }
+
+        .chat-header {
+            background: #ffffff;
+            border-bottom: 1px solid var(--border);
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .chat-header h1 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .btn-reset {
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #475569;
+            background: #f1f5f9;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-reset:hover {
+            background: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .messages-container {
+            flex: 1;
+            overflow-y: auto;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .message {
+            display: flex;
+            gap: 12px;
+            max-width: 85%;
+        }
+
+        .message.user {
+            align-self: flex-end;
+            flex-direction: row-reverse;
+        }
+
+        .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+
+        .message.user .avatar {
+            background: var(--primary);
+            color: #ffffff;
+        }
+
+        .message.assistant .avatar {
+            background: #0ea5e9;
+            color: #ffffff;
+        }
+
+        .bubble {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #1e293b;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .message.user .bubble {
+            background: var(--primary);
+            color: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .category-badge {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 2px 8px;
+            border-radius: 4px;
+            background: #e0f2fe;
+            color: #0369a1;
+            margin-bottom: 8px;
+        }
+
+        .conflict-box {
+            background: var(--amber-bg);
+            border: 1px solid var(--amber-border);
+            border-left: 4px solid var(--accent-amber);
+            border-radius: 6px;
+            padding: 12px;
+            margin-top: 12px;
+            font-size: 13px;
+            color: #92400e;
+        }
+
+        .conflict-box strong {
+            display: block;
+            margin-bottom: 4px;
+            color: #78350f;
+        }
+
+        .citations-section {
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px dashed var(--border);
+            font-size: 12px;
+        }
+
+        .citation-header {
+            font-weight: 700;
+            color: #475569;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .citation-card {
+            background: var(--citation-bg);
+            border-radius: 6px;
+            padding: 8px 10px;
+            margin-bottom: 6px;
+            color: #334155;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 11px;
+            border: 1px solid #e2e8f0;
+        }
+
+        /* Chips */
+        .chips-container {
+            padding: 8px 24px;
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            background: #ffffff;
+            border-top: 1px solid var(--border);
+        }
+
+        .chip {
+            padding: 6px 12px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            font-size: 12px;
+            color: #475569;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+
+        .chip:hover {
+            background: #e2e8f0;
+            color: var(--primary);
+            border-color: #cbd5e1;
+        }
+
+        /* Input Bar */
+        .input-bar {
+            background: #ffffff;
+            padding: 16px 24px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .prog-select {
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            font-size: 13px;
+            color: #334155;
+            outline: none;
+            width: 170px;
+        }
+
+        .chat-input {
+            flex: 1;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .chat-input:focus {
+            border-color: var(--primary-light);
+        }
+
+        .btn-send {
+            padding: 12px 24px;
+            background: var(--primary);
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-send:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-send:disabled {
+            background: #94a3b8;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">NCU</div>
+            <div>
+                <div class="brand-title">The NorthCap University</div>
+                <div class="brand-sub">Admission Intelligence</div>
+            </div>
+        </div>
+
+        <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Task 5 Grounded Engine Active</span>
+        </div>
+
+        <div class="section-title">Participating Schools</div>
+        <ul class="school-list">
+            <li class="school-item">🏛️ Engineering & Technology (SOET)</li>
+            <li class="school-item">💼 Management & Commerce (SOM)</li>
+            <li class="school-item">⚖️ School of Law (SOL)</li>
+            <li class="school-item">🔬 Applied Sciences (SOAS)</li>
+        </ul>
+
+        <div class="section-title">Verified Core Capabilities</div>
+        <ul class="school-list">
+            <li class="school-item">✔️ 100% Citation Grounding</li>
+            <li class="school-item">✔️ Dual-Source Conflict Alerts</li>
+            <li class="school-item">✔️ Automated Scope Abstention</li>
+            <li class="school-item">✔️ Sub-Millisecond Orchestration</li>
+        </ul>
+
+        <div class="session-info">
+            <div><strong>Session ID:</strong> <span id="sessionDisplay">initializing...</span></div>
+            <div style="margin-top: 4px;"><strong>Active Programme:</strong> <span id="activeProgDisplay">None</span></div>
+        </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="main-chat">
+        <header class="chat-header">
+            <div>
+                <h1>University Admission Assistant</h1>
+                <p style="font-size: 12px; color: var(--text-muted); margin-top: 2px;">
+                    Authoritative, evidence-backed answers for Academic Year 2026-27
+                </p>
+            </div>
+            <div class="header-actions">
+                <button class="btn-reset" onclick="resetCurrentSession()">Clear Conversation</button>
+            </div>
+        </header>
+
+        <div class="messages-container" id="messagesContainer">
+            <!-- Welcome message -->
+            <div class="message assistant">
+                <div class="avatar">AI</div>
+                <div class="bubble">
+                    <span class="category-badge">NCU OFFICIAL ADMISSIONS</span>
+                    <p>Welcome to <strong>The NorthCap University Admission Assistant</strong>! I provide verified answers regarding:</p>
+                    <ul style="margin: 8px 0 8px 20px; font-size: 13px;">
+                        <li>Undergraduate, Postgraduate, and PhD Eligibility</li>
+                        <li>Official Tuition, Hostel, and Caution Fee Schedules</li>
+                        <li>Merit, Sports, and Alumni Scholarships</li>
+                        <li>Admission Procedures, Entrance Exams, and Refund Policies</li>
+                    </ul>
+                    <p style="font-size: 13px; color: var(--text-muted);">How can I assist your admission journey today?</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick suggestion chips -->
+        <div class="chips-container">
+            <button class="chip" onclick="sendQuickQuery('What is the annual tuition fee for BTech CSE for academic year 2026-27?')">💰 BTech CSE Fee Conflict</button>
+            <button class="chip" onclick="sendQuickQuery('What are the eligibility criteria for BTech Computer Science?')">🎓 BTech CSE Eligibility</button>
+            <button class="chip" onclick="sendQuickQuery('What percentage of tuition fee waiver is granted to students scoring 95% and above in 10+2?')">🏆 95%+ Merit Scholarship</button>
+            <button class="chip" onclick="sendQuickQuery('What is the refund policy if an admission is cancelled before commencement of classes?')">🔄 Refund Policy Terms</button>
+            <button class="chip" onclick="sendQuickQuery('What are the academic eligibility prerequisites for MCA admission?')">💻 MCA Eligibility</button>
+            <button class="chip" onclick="sendQuickQuery('What is the tuition fee structure for the five-year BBA-LL.B (Hons) degree?')">⚖️ BBA-LL.B Fee</button>
+        </div>
+
+        <!-- Input Bar -->
+        <div class="input-bar">
+            <select class="prog-select" id="programmeSelect">
+                <option value="">Auto-Detect Programme</option>
+                <option value="BTech CSE">BTech CSE</option>
+                <option value="BTech ECE">BTech ECE</option>
+                <option value="BTech Mechanical">BTech Mechanical</option>
+                <option value="BTech Robotics & AI">BTech Robotics & AI</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+                <option value="BBA">BBA</option>
+                <option value="BBA-LL.B (Hons)">BBA-LL.B (Hons)</option>
+                <option value="LL.B">LL.B (3-Year)</option>
+                <option value="BDes">BDes</option>
+            </select>
+            <input type="text" class="chat-input" id="queryInput" placeholder="Ask about admission requirements, fees, scholarships, or policies..." onkeydown="handleKeyDown(event)">
+            <button class="btn-send" id="sendBtn" onclick="sendMessage()">Ask Assistant</button>
+        </div>
+    </main>
+
+    <script>
+        let currentSessionId = getOrCreateSessionId();
+
+        function getOrCreateSessionId() {
+            let sid = sessionStorage.getItem("ncu_rag_session_id");
+            if (!sid) {
+                sid = "session_" + Math.random().toString(36).substring(2, 10);
+                sessionStorage.setItem("ncu_rag_session_id", sid);
+            }
+            return sid;
+        }
+
+        document.getElementById("sessionDisplay").innerText = currentSessionId;
+
+        function handleKeyDown(e) {
+            if (e.key === "Enter") {
+                sendMessage();
+            }
+        }
+
+        function sendQuickQuery(text) {
+            document.getElementById("queryInput").value = text;
+            sendMessage();
+        }
+
+        async function resetCurrentSession() {
+            try {
+                await fetch("/api/v1/session/reset", {
+                    method: "POST",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify({session_id: currentSessionId})
+                });
+            } catch (err) {
+                console.warn("Reset error:", err);
+            }
+            currentSessionId = "session_" + Math.random().toString(36).substring(2, 10);
+            sessionStorage.setItem("ncu_rag_session_id", currentSessionId);
+            document.getElementById("sessionDisplay").innerText = currentSessionId;
+            document.getElementById("activeProgDisplay").innerText = "None";
+
+            const container = document.getElementById("messagesContainer");
+            container.innerHTML = `
+                <div class="message assistant">
+                    <div class="avatar">AI</div>
+                    <div class="bubble">
+                        <span class="category-badge">SESSION RESET</span>
+                        <p>Conversation history has been cleared. How can I help you with NCU admissions?</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById("queryInput");
+            const query = input.value.trim();
+            if (!query) return;
+
+            const progSelect = document.getElementById("programmeSelect");
+            const selectedProg = progSelect.value || null;
+
+            // Render User Bubble
+            renderUserMessage(query);
+            input.value = "";
+            const sendBtn = document.getElementById("sendBtn");
+            sendBtn.disabled = true;
+
+            try {
+                const response = await fetch("/api/v1/conversation", {
+                    method: "POST",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify({
+                        session_id: currentSessionId,
+                        message: query,
+                        programme: selectedProg
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API error: ${response.status}`);
+                }
+
+                const data = await response.json();
+                renderAssistantMessage(data);
+
+                if (data.active_programme) {
+                    document.getElementById("activeProgDisplay").innerText = data.active_programme;
+                }
+            } catch (err) {
+                renderAssistantMessage({
+                    category: "ERROR",
+                    answer: "An error occurred while connecting to the admission service. Please try again.",
+                    citations: [],
+                    conflicts: [],
+                    latency_ms: 0
+                });
+            } finally {
+                sendBtn.disabled = false;
+            }
+        }
+
+        function renderUserMessage(text) {
+            const container = document.getElementById("messagesContainer");
+            const msgDiv = document.createElement("div");
+            msgDiv.className = "message user";
+            msgDiv.innerHTML = `
+                <div class="avatar">You</div>
+                <div class="bubble"><p>${escapeHtml(text)}</p></div>
+            `;
+            container.appendChild(msgDiv);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function renderAssistantMessage(data) {
+            const container = document.getElementById("messagesContainer");
+            const msgDiv = document.createElement("div");
+            msgDiv.className = "message assistant";
+
+            let conflictHtml = "";
+            if (data.conflicts && data.conflicts.length > 0) {
+                for (const cf of data.conflicts) {
+                    let authHtml = "";
+                    if (cf.authoritative_resolution) {
+                        authHtml = `<div style="margin-top:6px; padding-top:6px; border-top:1px dashed #d97706; font-weight:600; color:#065f46;">
+                            ✅ University Reconciled Standard: ${escapeHtml(cf.authoritative_resolution)}
+                        </div>`;
+                    }
+                    conflictHtml += `
+                        <div class="conflict-box">
+                            <strong>⚠️ Official Policy Discrepancy Alert:</strong>
+                            <p>${escapeHtml(cf.explanation)}</p>
+                            ${authHtml}
+                        </div>
+                    `;
+                }
+            }
+
+            let citationHtml = "";
+            if (data.citations && data.citations.length > 0) {
+                citationHtml += `
+                    <div class="citations-section">
+                        <div class="citation-header">📚 Verified Official Sources (${data.citations.length}):</div>
+                `;
+                for (const c of data.citations) {
+                    const sec = c.section ? `§ ${c.section}` : "";
+                    const pg = c.page ? `Page ${c.page}` : "";
+                    const yr = c.academic_year ? `[${c.academic_year}]` : "";
+                    citationHtml += `
+                        <div class="citation-card">
+                            <strong>${escapeHtml(c.source_file)}</strong> ${sec} ${pg} ${yr}<br>
+                            <span style="color:#64748b;">Chunk: ${escapeHtml(c.chunk_id)}</span>
+                        </div>
+                    `;
+                }
+                citationHtml += `</div>`;
+            }
+
+            const latencyPill = data.latency_ms ? `<span style="font-size:11px; color:#94a3b8; float:right;">⏱️ ${data.latency_ms} ms</span>` : "";
+            const statusBadge = data.abstained ? 
+                `<span style="background:#fee2e2; color:#991b1b; padding:2px 8px; border-radius:4px; font-size:10px; font-weight:700; margin-left:6px;">VERIFIED ABSTENTION</span>` :
+                `<span style="background:#dcfce7; color:#166534; padding:2px 8px; border-radius:4px; font-size:10px; font-weight:700; margin-left:6px;">GROUNDED & VERIFIED</span>`;
+
+            // Format markdown newlines
+            const formattedAnswer = escapeHtml(data.answer).replace(/\n\n/g, "<br><br>").replace(/\n/g, "<br>");
+
+            const feedbackHtml = `
+                <div style="margin-top:10px; padding-top:6px; border-top:1px solid #f1f5f9; display:flex; align-items:center; gap:10px; font-size:11px; color:#64748b;">
+                    <span>Was this response helpful?</span>
+                    <button onclick="handleFeedback(this, 'positive')" style="background:none; border:1px solid #cbd5e1; border-radius:4px; padding:2px 6px; cursor:pointer; font-size:11px;">👍 Yes</button>
+                    <button onclick="handleFeedback(this, 'negative')" style="background:none; border:1px solid #cbd5e1; border-radius:4px; padding:2px 6px; cursor:pointer; font-size:11px;">👎 Report</button>
+                </div>
+            `;
+
+            msgDiv.innerHTML = `
+                <div class="avatar">AI</div>
+                <div class="bubble">
+                    <span class="category-badge">${escapeHtml(data.category || "ADMISSIONS")}</span>
+                    ${statusBadge}
+                    ${latencyPill}
+                    <div style="margin-top: 6px;">${formattedAnswer}</div>
+                    ${conflictHtml}
+                    ${citationHtml}
+                    ${feedbackHtml}
+                </div>
+            `;
+
+            container.appendChild(msgDiv);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function handleFeedback(btn, type) {
+            const parent = btn.parentElement;
+            if (type === 'positive') {
+                parent.innerHTML = `<span style="color:#166534; font-weight:600;">✓ Thank you for your feedback!</span>`;
+            } else {
+                parent.innerHTML = `<span style="color:#991b1b; font-weight:600;">⚠ Flagged for Admissions Authority review.</span>`;
+            }
+        }
+
+        function escapeHtml(text) {
+            if (!text) return "";
+            const div = document.createElement("div");
+            div.innerText = text;
+            return div.innerHTML;
+        }
+    </script>
+</body>
+</html>

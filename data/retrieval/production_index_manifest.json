@@ -1,0 +1,25 @@
+{
+  "dataset_version": "fresh_policy_v2_2026",
+  "created_at": "2026-11-20T01:26:28.993162",
+  "qdrant_collection_name": "ncu_admission_policy_v2",
+  "qdrant_point_count": 378,
+  "dense_embedding_model": "BAAI/bge-m3",
+  "dense_embedding_dimensions": 1024,
+  "bm25_index_file": "data\\retrieval\\production_bm25_index.json",
+  "bm25_doc_count": 378,
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "rrf_k": 60,
+  "rrf_weights": {
+    "dense": 0.65,
+    "sparse": 0.35
+  },
+  "candidate_windows": {
+    "dense_top_k": 30,
+    "sparse_top_k": 30,
+    "final_top_k": 10
+  },
+  "chunks_file_sha256": "27880d9f17b693fe",
+  "embeddings_file_sha256": "d33e1caaf54af6de",
+  "validation_status": "ACCEPTED_AND_PRODUCTION_READY"
+}

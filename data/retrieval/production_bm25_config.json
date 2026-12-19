@@ -1,0 +1,10 @@
+{
+  "algorithm": "BM25Okapi",
+  "k1": 1.5,
+  "b": 0.75,
+  "tokenizer_regex": "[a-zA-Z0-9\u20b9%]+",
+  "lowercase": true,
+  "stopword_filtering": true,
+  "doc_count": 378,
+  "built_at": "2026-11-19T23:28:20.968043"
+}

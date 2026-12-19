@@ -1,0 +1,1305 @@
+{
+  "timestamp": "2026-11-22T15:10:24.342191",
+  "model_used": "gemini-2.5-flash",
+  "provider": "GeminiProvider",
+  "baseline_before": {
+    "chunk_count": 378,
+    "chunk_hash": "27880d9f17b693fe36f8ab042ddfca4afb9de81be7eb9703c38c9833b9884d06",
+    "bm25_count": 378,
+    "emb_count": 378,
+    "emb_dim": 1024,
+    "qdrant_count": 378,
+    "qdrant_dim": 1024
+  },
+  "baseline_after": {
+    "chunk_count": 378,
+    "chunk_hash": "27880d9f17b693fe36f8ab042ddfca4afb9de81be7eb9703c38c9833b9884d06",
+    "bm25_count": 378,
+    "emb_count": 378,
+    "emb_dim": 1024,
+    "qdrant_count": 378,
+    "qdrant_dim": 1024
+  },
+  "summary": {
+    "total_questions": 25,
+    "pass_count": 7,
+    "partial_count": 10,
+    "fail_count": 8,
+    "average_score": 0.543,
+    "category_stats": {
+      "FEES": {
+        "count": 5,
+        "pass": 4,
+        "partial": 1,
+        "fail": 0,
+        "scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.65
+        ]
+      },
+      "ELIGIBILITY": {
+        "count": 5,
+        "pass": 1,
+        "partial": 4,
+        "fail": 0,
+        "scores": [
+          0.65,
+          0.533,
+          1.0,
+          0.65,
+          0.65
+        ]
+      },
+      "SCHOLARSHIPS": {
+        "count": 5,
+        "pass": 2,
+        "partial": 2,
+        "fail": 1,
+        "scores": [
+          1.0,
+          0.3,
+          0.65,
+          0.65,
+          1.0
+        ]
+      },
+      "DOCUMENTS": {
+        "count": 5,
+        "pass": 0,
+        "partial": 3,
+        "fail": 2,
+        "scores": [
+          0.533,
+          0.65,
+          0.65,
+          0.0,
+          0.0
+        ]
+      },
+      "MULTI_PART": {
+        "count": 5,
+        "pass": 0,
+        "partial": 0,
+        "fail": 5,
+        "scores": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "category": "FEES",
+      "query": "What is the total annual fee for B.Tech Computer Science and Engineering at NCU for AY 2026–27? Give the tuition fee and development fee separately.",
+      "target_programme": "BTech CSE",
+      "answer": "For the Bachelor of Technology in Computer Science & Engineering (BTech-CSE) 4-Year undergraduate programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27:\n\nFor resident Indian students:\n*   The Annual Tuition Fee is INR 2,62,000 [Source: source_policy_soet.txt, §General Policy, Page 13; source_policy_soet.txt, §Table 15.1, Page 13].\n*   The Annual Development Fee is INR 65,500 [Source: source_policy_soet.txt, §General Policy, Page 13; source_policy_soet.txt, §Table 15.1, Page 13].\n*   The Total Annual Fee is INR 3,27,500/- per year [Source: source_policy_soet.txt, §General Policy, Page 13; source_policy_soet.txt, §Table 15.1, Page 13]. This is payable in two equal bi-annual semester installments of INR 1,63,750 in advance [Source: source_policy_soet.txt, §General Policy, Page 13].\n\nFor Children/Wards of NRI or International students:\n*   The Total Annual Fee for BTech-CSE is INR 4,68,000/- per year, payable annually in advance [Source: source_policy_soet.txt, §General Policy, Page 13; source_policy_soet.txt, §Table 15.1, Page 13].\n\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §General Policy, Page 13 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P13_036`)",
+      "latency_ms": 16735.2,
+      "citations": [
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOET_POLICY_2026_P13_036"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 15.2: Bank RTGS / NEFT Online Payment Transfer Details for SOET",
+          "page": 13,
+          "chunk_id": "TAB_SOET_POLICY_2026_T15_2_P13"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 15.1: School of Engineering & Technology Annual Fee Structure (Academic Year 2026-27, in INR)",
+          "page": 13,
+          "chunk_id": "TAB_SOET_POLICY_2026_T15_1_P13"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOET_POLICY_2026_P13_035"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "3,27,500",
+          "2,62,000",
+          "65,500"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 4,
+        "abstained": false
+      }
+    },
+    {
+      "id": 2,
+      "category": "FEES",
+      "query": "What is the total fee for BBA LL.B (Hons) at NCU?",
+      "target_programme": "BBA-LL.B",
+      "answer": "For the Bachelor of Business Administration and Bachelor of Laws (BBA-LL.B (Hons)) 5-Year Integrated Degree programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27:\n\n**For resident Indian students:**\n*   The Annual Tuition Fee is INR 1,70,400 [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   The Annual Development Fee is INR 42,600 [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   The Total Annual Fee is INR 2,13,000/- per year [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8]. This is payable in two equal bi-annual semester installments in advance [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n**For Children/Wards of NRI or International students:**\n*   The Total Annual Fee for BBA-LL.B (Hons) is INR 3,24,000/- per year, payable annually in advance [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n**Other mandatory charges (applicable to all students):**\n*   **Caution Money:** A refundable, interest-free sum of INR 10,000/-, charged from each student seeking admission for AY 2026-27. This is refunded at the time of withdrawal or at the end of the programme, after deduction of any dues [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   **Alumni Association Fee:** A one-time charge of INR 1,000/- payable at the time of admission [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   **Youth Red Cross Fund:** INR 80/- payable annually [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\nPlease note that fees applicable in the year of admission are subject to a year-on-year increase of 3% for the duration of the programme [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8]. Hostel fees, if applicable, are INR 85,000 per semester (subject to change) [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 14.1, Page 8 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T14_1_P08`)\n- *source_policy_law.txt*, §TUITION FEE, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_028`)\n- *source_policy_law.txt*, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_029`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 14.1: School of Law Annual Fee Structure (Academic Year 2026-27, in INR), Page 8 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T14_1_P08`)",
+      "latency_ms": 9647.8,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 14.1: School of Law Annual Fee Structure (Academic Year 2026-27, in INR)",
+          "page": 8,
+          "chunk_id": "TAB_SOL_POLICY_2026_T14_1_P08"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "[NCU School of Law] Annual Tuition Fee Structure & Banking Account Details",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_027"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "TUITION FEE",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_028"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_029"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Bank Education Loans, BBA-LL.B (Hons) 12th Score Scholarships, and LL.B Graduation Score Scholarships",
+          "page": 9,
+          "chunk_id": "CHK_SOL_POLICY_2026_P09_031"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "2,13,000"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 6,
+        "abstained": false
+      }
+    },
+    {
+      "id": 3,
+      "category": "FEES",
+      "query": "What is the annual tuition fee for the LL.B programme?",
+      "target_programme": "LL.B",
+      "answer": "For the Bachelor of Laws (LL.B) 3-Year Degree programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27:\n\n**For resident Indian students:**\n*   The Annual Tuition Fee is INR 1,40,000 [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   The Annual Development Fee is INR 35,000 [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   The Total Annual Fee is INR 1,75,000/- per year [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8]. This is payable in two equal bi-annual semester installments in advance [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n**For Children/Wards of NRI or International students:**\n*   The Total Annual Fee for LL.B is INR 2,90,000/- per year, payable annually in advance [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n**Other mandatory charges (applicable to all students):**\n*   **Caution Money:** A refundable, interest-free sum of INR 10,000/-, charged from each student seeking admission for AY 2026-27. This is refunded at the time of withdrawal or at the end of the programme, after deduction of any dues [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   **Alumni Association Fee:** A one-time charge of INR 1,000/- payable at the time of admission [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   **Youth Red Cross Fund:** INR 80/- payable annually [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\nPlease note that fees applicable in the year of admission are subject to a year-on-year increase of 3% for the duration of the programme [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8]. Hostel fees, if applicable, are INR 85,000 per semester (subject to change) [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 14.1: School of Law Annual Fee Structure (Academic Year 2026-27, in INR), Page 8 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T14_1_P08`)\n- *source_policy_law.txt*, §TUITION FEE, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_028`)\n- *source_policy_law.txt*, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_029`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §TUITION FEE, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_028`)\n- *source_policy_law.txt*, §Bank Education Loans, BBA-LL.B (Hons) 12th Score Scholarships, and LL.B Graduation Score Scholarships, Page 9 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P09_034`)",
+      "latency_ms": 9782.5,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "TUITION FEE",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_028"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 14.1: School of Law Annual Fee Structure (Academic Year 2026-27, in INR)",
+          "page": 8,
+          "chunk_id": "TAB_SOL_POLICY_2026_T14_1_P08"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_029"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Bank Education Loans, BBA-LL.B (Hons) 12th Score Scholarships, and LL.B Graduation Score Scholarships",
+          "page": 9,
+          "chunk_id": "CHK_SOL_POLICY_2026_P09_034"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.2: LL.B (3 Years) Merit Scholarship Based on Graduation Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_2_P09"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)",
+          "page": 11,
+          "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "1,40,000"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 6,
+        "abstained": false
+      }
+    },
+    {
+      "id": 4,
+      "category": "FEES",
+      "query": "Are there any additional charges apart from tuition and development fees for the selected programme?",
+      "target_programme": "General",
+      "answer": "Yes, for the Bachelor of Laws (LL.B) 3-Year Degree programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, there are additional mandatory charges apart from the annual tuition and development fees:\n\n*   **Caution Money:** A refundable, interest-free sum of INR 10,000/- is charged from each student seeking admission for AY 2026-27. This amount is refunded at the time of withdrawal or at the end of the programme, after deduction of any dues [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   **Alumni Association Fee:** A one-time charge of INR 1,000/- is payable at the time of admission [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n*   **Youth Red Cross Fund:** INR 80/- is payable annually [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\nThese charges are applicable to all students [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\nAdditionally, if opting for on-campus accommodation, hostel fees are INR 85,000 per semester (subject to change) [Source: source_policy_law.txt, §Table 14.1, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\nPlease note that fees applicable in the year of admission are subject to a year-on-year increase of 3% for the duration of the programme [Source: source_policy_law.txt, §TUITION FEE, Page 8; source_policy_law.txt, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §TUITION FEE, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_028`)\n- *source_policy_law.txt*, §Table 14.1: School of Law Annual Fee Structure (Academic Year 2026-27, in INR), Page 8 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T14_1_P08`)\n- *source_policy_law.txt*, §Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_029`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §TUITION FEE, Page 8 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P08_028`)",
+      "latency_ms": 5634.2,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "TUITION FEE",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_028"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 14.1: School of Law Annual Fee Structure (Academic Year 2026-27, in INR)",
+          "page": 8,
+          "chunk_id": "TAB_SOL_POLICY_2026_T14_1_P08"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 14.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 8,
+          "chunk_id": "CHK_SOL_POLICY_2026_P08_029"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "caution",
+          "10,000"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 3,
+        "abstained": false
+      }
+    },
+    {
+      "id": 5,
+      "category": "FEES",
+      "query": "Compare the fee components of two programmes offered by the School of Engineering and Technology.",
+      "target_programme": "SOET",
+      "answer": "The retrieved evidence pertains exclusively to programmes offered by the School of Engineering & Technology (SOET) for the Academic Year 2026-27. The Bachelor of Laws (LL.B) programme is offered by the School of Law, not the School of Engineering & Technology, and therefore, information regarding its fee components is not available in the provided SOET documents.\n\nHowever, I can compare the fee components of two programmes offered by the School of Engineering and Technology (SOET) for the Academic Year 2026-27, such as the **Bachelor of Technology in Computer Science & Engineering (BTech-CSE)** and the **Bachelor of Computer Applications (BCA)**.\n\n---\n\n### Comparison of Fee Components for BTech-CSE and BCA (Academic Year 2026-27)\n\n**1. BTech-CSE (4-Year Undergraduate Programme)**\n\n*   **For resident Indian students:**\n    *   Annual Tuition Fee: INR 2,62,000 [Source: source_policy_soet.txt, §Table 15.1, Page 13; source_policy_soet.txt, §Tables 15.1 & 15.2 Converted to\n\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §General Policy, Page 13 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P13_036`)\n- *source_policy_soet.txt*, §General Policy, Page 14 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P14_041`)",
+      "latency_ms": 10531.7,
+      "citations": [
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOET_POLICY_2026_P13_036"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 15.1: School of Engineering & Technology Annual Fee Structure (Academic Year 2026-27, in INR)",
+          "page": 13,
+          "chunk_id": "TAB_SOET_POLICY_2026_T15_1_P13"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOET_POLICY_2026_P13_035"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOET_POLICY_2026_P14_041"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 10.1: School of Engineering & Technology Admission Schedule (Academic Year 2026-27)",
+          "page": 12,
+          "chunk_id": "TAB_SOET_POLICY_2026_T10_1_P12"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "tuition"
+        ],
+        "missing_facts": [
+          "development"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 5,
+        "abstained": false
+      }
+    },
+    {
+      "id": 6,
+      "category": "ELIGIBILITY",
+      "query": "What is the minimum academic eligibility for admission to B.Tech CSE?",
+      "target_programme": "BTech CSE",
+      "answer": "For admission to the Bachelor of Technology in Computer Science & Engineering (BTech-CSE) 4-Year undergraduate programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, the minimum academic eligibility criteria are:\n\n*   Candidates must have passed the 10+2 examination conducted by the Central Board of Secondary Education or an equivalent examination from a recognized board in any stream [Source: source_policy_soet.txt, §Table 2.1, Page 3].\n*   Candidates must qualify JEE Mains/ CUET-UG/ Any other National Level Test in the discipline of the UG programme. If a student has not appeared in any of these entrance examinations, NCU will conduct its own entrance test in the discipline of the UG programme [Source: source_policy_soet.txt, §Table 2.1, Page 3].\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §Table 2.1: SOET 4-Year BTech Programmes, Approved Intake & Eligibility (Academic Year 2026-27), Page 3 (Chunk: `TAB_SOET_POLICY_2026_T2_1_P03`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §Table 2.1: SOET 4-Year BTech Programmes, Approved Intake & Eligibility (Academic Year 2026-27), Page 3 [2026-27] (Chunk: `TAB_SOET_POLICY_2026_T2_1_P03`)\n- *source_policy_soet.txt*, §Table 8.2: Mandatory Document Upload Checklist for SOET Programmes, Page 10 [2026-27] (Chunk: `TAB_SOET_POLICY_2026_T8_2_P10`)\n- *source_policy_soet.txt*, §General Policy, Page 14 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P14_041`)",
+      "latency_ms": 3922.9,
+      "citations": [
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 2.1: SOET 4-Year BTech Programmes, Approved Intake & Eligibility (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOET_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: Mandatory Document Upload Checklist for SOET Programmes",
+          "page": 10,
+          "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P10"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: Mandatory Document Upload Checklist for SOET Programmes",
+          "page": 10,
+          "chunk_id": "CHK_SOET_POLICY_2026_P10_024"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOET_POLICY_2026_P14_041"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: (Contd.): Document Upload Checklist for MTech Programmes",
+          "page": 11,
+          "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P11"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "10+2"
+        ],
+        "missing_facts": [
+          "50%"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 5,
+        "abstained": false
+      }
+    },
+    {
+      "id": 7,
+      "category": "ELIGIBILITY",
+      "query": "What are the eligibility requirements for BBA LL.B (Hons), and which entrance examinations are accepted?",
+      "target_programme": "BBA-LL.B",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably. The provided evidence details merit scholarship eligibility for BBA-LL.B (Hons) based on 12th-grade scores [Source: source_policy_law.txt, §Table 15.1, Page 9], but it does not explicitly state the minimum academic eligibility criteria for admission (e.g., specific percentage in 10+2) or list the accepted entrance examinations for the BBA LL.B (Hons) programme.\n\n\n📚 **Verified Official Sources:**\n- *source_policy_som.txt*, §General Policy, Page 3 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P03_006`)\n- *source_policy_law.txt*, §Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27), Page 9 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_1_P09`)",
+      "latency_ms": 4577.5,
+      "citations": [
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 3,
+          "chunk_id": "CHK_SOM_POLICY_2026_P03_006"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "Table 2.1: School of Management & Liberal Studies (SOM&LS) Approved Intake and Minimum Eligibility Criteria (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOM_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "Table 2.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 3,
+          "chunk_id": "CHK_SOM_POLICY_2026_P03_007"
+        }
+      ],
+      "evaluation": {
+        "score": 0.533,
+        "status": "PARTIAL",
+        "found_facts": [
+          "10+2"
+        ],
+        "missing_facts": [
+          "50%",
+          "clat"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 4,
+        "abstained": false
+      }
+    },
+    {
+      "id": 8,
+      "category": "ELIGIBILITY",
+      "query": "What is the minimum qualification required for admission to the three-year LL.B programme?",
+      "target_programme": "LL.B",
+      "answer": "For admission to the three-year Bachelor of Laws (LL.B) programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, the minimum eligibility criteria are:\n\n*   Candidates must have successfully completed a Bachelor's degree from a recognized University [Source: source_policy_law.txt, §Table 2.1, Page 3].\n*   Candidates must qualify LSAT / LNAT / CUET-PG / Any other National Test in the discipline of the UG programme. If a student has not appeared in any of these entrance examinations, NCU will conduct its own entrance test in the discipline of the UG programme [Source: source_policy_law.txt, §Table 2.1, Page 3].\n\nThe approved intake for this programme is 20 students [Source: source_policy_law.txt, §Table 2.1, Page 3].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 (Chunk: `TAB_SOL_POLICY_2026_T2_1_P03`)\n- *source_policy_law.txt*, §Table 2.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 3 (Chunk: `CHK_SOL_POLICY_2026_P03_006`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T2_1_P03`)\n- *source_policy_law.txt*, §Table 15.2: LL.B (3 Years) Merit Scholarship Based on Graduation Score (Academic Year 2026-27), Page 9 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_2_P09`)",
+      "latency_ms": 4658.3,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOL_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 2.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 3,
+          "chunk_id": "CHK_SOL_POLICY_2026_P03_006"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.2: LL.B (3 Years) Merit Scholarship Based on Graduation Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_2_P09"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "[NCU School of Law] Applicability, Seat Intake & Minimum Eligibility Criteria",
+          "page": 3,
+          "chunk_id": "CHK_SOL_POLICY_2026_P03_003"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Bank Education Loans, BBA-LL.B (Hons) 12th Score Scholarships, and LL.B Graduation Score Scholarships",
+          "page": 9,
+          "chunk_id": "CHK_SOL_POLICY_2026_P09_034"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.2 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 9,
+          "chunk_id": "CHK_SOL_POLICY_2026_P09_035"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)",
+          "page": 11,
+          "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.3: National Entrance Test Merit Scholarship Slabs for School of Law (Academic Year 2026-27)",
+          "page": 10,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_3_P10"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "graduation",
+          "bachelor"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 8,
+        "abstained": false
+      }
+    },
+    {
+      "id": 9,
+      "category": "ELIGIBILITY",
+      "query": "What are the eligibility criteria and accepted entrance tests for LL.M admission?",
+      "target_programme": "LL.M",
+      "answer": "For admission to the one-year Master of Laws (LL.M) programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, the minimum eligibility criteria are:\n\n*   Candidates must have successfully completed an LL.B degree (either a 3-year or 5-year integrated law graduate programme) from a recognized University [Source: source_policy_law.txt, §Table 2.1, Page 3].\n*   Candidates must qualify CLAT / AILET / LSAT / LNAT / CUET-PG / Any other National Test in the discipline of the PG programme. If a student has not appeared in any of these entrance examinations, NCU will conduct its own entrance test in the discipline of the PG programme [Source: source_policy_law.txt, §Table 2.1, Page 3].\n\nThe LL.M programme offers specializations in Corporate Law, Criminal & Forensic Law, Intellectual Property Rights, Constitutional & Administrative Law, and Human Rights Law. The approved intake for this programme is 20 students [Source: source_policy_law.txt, §Table 2.1, Page 3].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 (Chunk: `TAB_SOL_POLICY_2026_T2_1_P03`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T2_1_P03`)\n- *source_policy_som.txt*, §Table 2.1: School of Management & Liberal Studies (SOM&LS) Approved Intake and Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 [2026-27] (Chunk: `TAB_SOM_POLICY_2026_T2_1_P03`)\n- *source_policy_law.txt*, §Table 15.3: National Entrance Test Merit Scholarship Slabs for School of Law (Academic Year 2026-27), Page 10 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_3_P10`)",
+      "latency_ms": 4725.1,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOL_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "Table 2.1: School of Management & Liberal Studies (SOM&LS) Approved Intake and Minimum Eligibility Criteria (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOM_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.3: National Entrance Test Merit Scholarship Slabs for School of Law (Academic Year 2026-27)",
+          "page": 10,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_3_P10"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 3,
+          "chunk_id": "CHK_SOM_POLICY_2026_P03_006"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "ll.b"
+        ],
+        "missing_facts": [
+          "50%"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 4,
+        "abstained": false
+      }
+    },
+    {
+      "id": 10,
+      "category": "ELIGIBILITY",
+      "query": "Can a student apply for admission if they have not appeared for any of the listed national-level entrance examinations?",
+      "target_programme": "General",
+      "answer": "Yes, if a student has not appeared in any of the national-level entrance examinations listed for LL.M admission (CLAT / AILET / LSAT / LNAT / CUET-PG / Any other National Test in the discipline of PG programme), The NorthCap University (NCU) will conduct its own entrance test in the discipline of the PG programme [Source: source_policy_law.txt, §Table 2.1, Page 3; CHK_SOL_POLICY_2026_P03_006].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 (Chunk: `TAB_SOL_POLICY_2026_T2_1_P03`)\n- *source_policy_law.txt*, §Table 2.1 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 3 (Chunk: `CHK_SOL_POLICY_2026_P03_006`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27), Page 3 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T2_1_P03`)",
+      "latency_ms": 4850.7,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 2.1: School of Law Approved Intake & Minimum Eligibility Criteria (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOL_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 2.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 3,
+          "chunk_id": "CHK_SOL_POLICY_2026_P03_006"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "admission"
+        ],
+        "missing_facts": [
+          "merit"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 2,
+        "abstained": false
+      }
+    },
+    {
+      "id": 11,
+      "category": "SCHOLARSHIPS",
+      "query": "What scholarships are available for students applying to undergraduate programmes at NCU?",
+      "target_programme": "Undergraduate",
+      "answer": "For students applying to The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, scholarships are available for both LL.M (Postgraduate) and other Undergraduate programmes:\n\n### Scholarships for LL.M (1 Year) Programme:\n\n1.  **LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score:**\n    *   **\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §OTHER ADMISSION SCHOLARSHIPS:, Page 11 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P11_042`)\n- *source_policy_soet.txt*, §General Policy, Page 17 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P17_047`)\n- *source_policy_law.txt*, §[NCU School of Law] Merit Scholarships Based on National Level Test (NLT) Scores, Page 10 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P10_036`)",
+      "latency_ms": 20195.2,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "OTHER ADMISSION SCHOLARSHIPS:",
+          "page": 11,
+          "chunk_id": "CHK_SOL_POLICY_2026_P11_042"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)",
+          "page": 11,
+          "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 17,
+          "chunk_id": "CHK_SOET_POLICY_2026_P17_047"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "[NCU School of Law] Merit Scholarships Based on National Level Test (NLT) Scores",
+          "page": 10,
+          "chunk_id": "CHK_SOL_POLICY_2026_P10_036"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "[NCU School of Law] LL.M Degree Scholarships, Alumni & Single Girl Child Schemes",
+          "page": 11,
+          "chunk_id": "CHK_SOL_POLICY_2026_P11_039"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOM_POLICY_2026_P14_044"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 11,
+          "chunk_id": "CHK_SOL_POLICY_2026_P11_041"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.2 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 9,
+          "chunk_id": "CHK_SOL_POLICY_2026_P09_035"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "merit",
+          "scholarship"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 8,
+        "abstained": false
+      }
+    },
+    {
+      "id": 12,
+      "category": "SCHOLARSHIPS",
+      "query": "What are the eligibility criteria for merit-based scholarships?",
+      "target_programme": "General",
+      "answer": "For students applying to undergraduate programmes at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, several merit-based scholarships are available:\n\n### 1. Merit Scholarship Based on 12th Grade Scores (e.g., BBA-LL.B (Hons))\n\n*   **BBA-LL.B (Hons)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_som.txt*, §General Policy, Page 14 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P14_044`)\n- *source_policy_som.txt*, §General Policy, Page 12 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P12_036`)\n- *source_policy_law.txt*, §Table 15.2: LL.B (3 Years) Merit Scholarship Based on Graduation Score (Academic Year 2026-27), Page 9 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_2_P09`)\n- *source_policy_soet.txt*, §General Policy, Page 16 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P16_045`)",
+      "latency_ms": 10473.4,
+      "citations": [
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOM_POLICY_2026_P14_044"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 12,
+          "chunk_id": "CHK_SOM_POLICY_2026_P12_036"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.2: LL.B (3 Years) Merit Scholarship Based on Graduation Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_2_P09"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 16,
+          "chunk_id": "CHK_SOET_POLICY_2026_P16_045"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)",
+          "page": 11,
+          "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11"
+        },
+        {
+          "source_file": "source_policy_sob.txt",
+          "section_title": "General Policy",
+          "page": 9,
+          "chunk_id": "CHK_SOB_POLICY_2026_P09_033"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOM_POLICY_2026_P13_039"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09"
+        }
+      ],
+      "evaluation": {
+        "score": 0.3,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "cbse",
+          "marks"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 8,
+        "abstained": false
+      }
+    },
+    {
+      "id": 13,
+      "category": "SCHOLARSHIPS",
+      "query": "Are scholarships available for students with high Class 12 marks?",
+      "target_programme": "Undergraduate",
+      "answer": "Yes, for undergraduate programmes at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, scholarships are available for students with high Class 12 marks. These include merit scholarships based on 12th-grade scores and a scholarship for a single girl child which also has a 12th-grade score requirement.\n\nHere are the details:\n\n### 1. Merit Scholarship Based on 12th Grade Scores\n\n**a. For BBA-LL.B (Hons) Programme (School of Law):**\n*   **25% Scholarship on Tuition Fee:** For students achieving 90% and above in Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_law.txt, §Table 15.1, Page 9; CHK_SOL_POLICY_2026_P09_033].\n*   **10% Scholarship on Tuition Fee:** For students achieving between 85% and 89.99% (85% <= CBSE <= 89.99%) in Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_law.txt, §Table 15.1, Page 9; CHK_SOL_POLICY_2026_P09_033].\n    *   **Eligibility Criteria:** Aggregate marks of the best 5 subjects in the Class 12 examination are considered. Students applying with Class 12 scores from exams held prior to 2026 are not eligible. The scholarship is not offered for any programme with less than 30 enrolments [Source: source_policy_law.txt, §Table 15.1, Page 9; CHK_SOL_POLICY_2026_P09_033].\n\n**b. For BTech, BCA, and BSc Programmes (School of Engineering & Technology):**\n*   **35% Tuition Fee Waiver:** For students achieving 95% and above in Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_soet.txt, §Table 16.1, Page 14].\n*   **15% Tuition Fee Waiver:** For students achieving between 90% and 94.99% (90% <= CBSE <= 94.99%) in Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_soet.txt, §Table 16.1, Page 14].\n    *   **Eligibility Criteria:**\n        *   For BTech programmes: Marks in Physics, Chemistry, Maths & English (PCME) in Class 12 are considered.\n        *   For BCA and BSc programmes: Aggregate marks of the Best 5 subjects in Class 12 are considered.\n        *   Students applying with 2025 scores or 12th scores from exams held prior to 2026 are not eligible. The scholarship is not offered for any programme with less than 30 enrolments [Source: source_policy_soet.txt, §Table 16.1, Page 14].\n\n### 2. Scholarships for Single Girl Child for Undergraduate Programmes\n\n*   **15% Scholarship on Tuition Fee:** Offered to single female students for undergraduate programmes [Source: source_policy_law.txt, §OTHER ADMISSION SCHOLARSHIPS:, Page 11; source_policy_soet.txt, §General Policy, Page 17; source_policy_som.txt, §General Policy, Page 14].\n    *   **Eligibility Criteria:**\n        *   The applicant must be the sole female child in her family (single female students without any brothers, or\n\n\n📚 **Verified Official Sources:**\n- *source_policy_som.txt*, §General Policy, Page 12 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P12_036`)\n- *source_policy_law.txt*, §Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27), Page 9 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_1_P09`)\n- *source_policy_law.txt*, §OTHER ADMISSION SCHOLARSHIPS:, Page 11 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P11_042`)",
+      "latency_ms": 10385.1,
+      "citations": [
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 12,
+          "chunk_id": "CHK_SOM_POLICY_2026_P12_036"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "OTHER ADMISSION SCHOLARSHIPS:",
+          "page": 11,
+          "chunk_id": "CHK_SOL_POLICY_2026_P11_042"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 9,
+          "chunk_id": "CHK_SOL_POLICY_2026_P09_033"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 16.1: BTech, BCA, BSC Merit Scholarship Slabs on 12th Board Score (Academic Year 2026-27)",
+          "page": 14,
+          "chunk_id": "TAB_SOET_POLICY_2026_T16_1_P14"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 17,
+          "chunk_id": "CHK_SOET_POLICY_2026_P17_047"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOM_POLICY_2026_P14_044"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "class 12"
+        ],
+        "missing_facts": [
+          "slab"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 7,
+        "abstained": false
+      }
+    },
+    {
+      "id": 14,
+      "category": "SCHOLARSHIPS",
+      "query": "Can a student receive a scholarship based on an entrance examination score?",
+      "target_programme": "General",
+      "answer": "Yes, for undergraduate programmes at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, scholarships are available based on National Level Test (NLT) scores, including JEE Main NTA Score and CUET-UG Score.\n\nHere are the details for scholarships based on entrance examination scores:\n\n### National Entrance Test Merit Scholarships for BTech, BCA & BSc Programmes (School of Engineering & Technology)\n\n**1. For BTech Programmes:**\n*   **35% Scholarship on Tuition Fee:** For candidates achieving a JEE Main NTA Score of 90 or above (JEE NTA SCORE ≥ 90). This is subject to the candidate also having secured an aggregate of 75% and above in Physics, Chemistry, Maths & English (PCME) in their Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_soet.txt, §Table 16.2, Page 14; TAB_SOET_POLICY_2026_T16_1_P14].\n*   **15% Scholarship on Tuition Fee:** For candidates achieving a JEE Main NTA Score between 85 and 89.99 (85 ≤ JEE NTA SCORE < 90). This is subject to the candidate also having secured an aggregate of 75% and above in Physics, Chemistry, Maths & English (PCME) in their Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_soet.txt, §Table 16.2, Page 14; TAB_SOET_POLICY_2026_T16_1_P14].\n\n**2. For BCA (All) / BSc (All) Programmes:**\n*   **35% Scholarship on Tuition Fee:** For candidates achieving a CUET-UG Score of 87.5% or higher (CUET-UG SCORE ≥ 87.5%). This is subject to the candidate also having secured an aggregate of 75% and above in the best 5 subjects in their Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_soet.txt, §Table 16.2, Page 14; TAB_SOET_POLICY_2026_T16_1_P14].\n    *   **CUET-UG Score Calculation:** CUET-UG scores should be calculated as a sum of marks achieved in English and programme-wise relevant 3 subjects (excluding General Subject), out of a maximum of 800 Marks [Source: source_policy_soet.txt, §Table 16.2, Page 14].\n*   **15% Scholarship on Tuition Fee:** For candidates achieving a CUET-UG Score between 75% and 87.49% (75% ≤ CUET-UG SCORE < 87.5%). This is subject to the candidate also having secured an aggregate of 75% and above in the best 5 subjects in their Class 12 CBSE or an equivalent recognized board examination [Source: source_policy_soet.txt, §Table 16.2, Page 14; TAB_SOET_POLICY_2026_T16_1_P14].\n\n**General Terms & Conditions for NLT Scholarships:**\n*   Students applying with NLT 2026 scores but with 12th scores of 2025 are also eligible for these scholarships [Source: source_policy_som.txt, §General Policy, Page 12; TAB_SOET_POLICY_2026_T16_1_P14].\n*   Scholarships are not offered for any programme with less than 30 enrolments [Source: source_policy_som.txt, §General Policy, Page 12; TAB_SOET_POLICY_2026_T16_1_P14].\n*   At any point, a student can benefit from only one scholarship plan [Source: source_policy_som.txt, §General Policy, Page 12; TAB_SOET_POLICY_2026_T16_1_P14].\n*   Continuation of the scholarship is subject to obtaining a CGPA of 8.50 and above on a scale of 10, having no backlog, and no case of indiscipline/UMC being recorded against the student. Once discontinued, the scholarship cannot be reinstated [Source: source_policy_som.txt, §General Policy, Page 12; TAB_SOET_POLICY_2026_T16_1_P14].\n*   Scholarships will be reimbursed only after payment of the complete fee during admission for AY 2026-27 and are disbursed once a year during the Fee Concession and Scholarship Distribution ceremony [Source: source_policy_som.txt, §General Policy, Page 12; TAB_SOET_POLICY_2026_T16_1_P14].\n\n\n📚 **Verified Official Sources:**\n- *source_policy_som.txt*, §General Policy, Page 14 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P14_044`)\n- *source_policy_law.txt*, §Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27), Page 9 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_1_P09`)\n- *source_policy_som.txt*, §General Policy, Page 12 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P12_036`)\n- *source_policy_law.txt*, §Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27), Page 11 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T16_1_P11`)",
+      "latency_ms": 7158.5,
+      "citations": [
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOM_POLICY_2026_P14_044"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 12,
+          "chunk_id": "CHK_SOM_POLICY_2026_P12_036"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)",
+          "page": 11,
+          "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 17,
+          "chunk_id": "CHK_SOET_POLICY_2026_P17_047"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 16.1: BTech, BCA, BSC Merit Scholarship Slabs on 12th Board Score (Academic Year 2026-27)",
+          "page": 14,
+          "chunk_id": "TAB_SOET_POLICY_2026_T16_1_P14"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOET_POLICY_2026_P14_040"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "jee"
+        ],
+        "missing_facts": [
+          "percentile"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 7,
+        "abstained": false
+      }
+    },
+    {
+      "id": 15,
+      "category": "SCHOLARSHIPS",
+      "query": "What conditions must a student fulfil to continue receiving a scholarship?",
+      "target_programme": "General",
+      "answer": "To continue receiving a scholarship for undergraduate programmes at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, a student must fulfill the following conditions:\n\n*   **Academic Performance:** Obtain a Cumulative Grade Point Average (CGPA) of 8.50 and above on a scale of 10 [Source: source_policy_som.txt, §General Policy, Page 12; source_policy_som.txt, §General Policy, Page 14; source_policy_soet.txt, §General Policy, Page 17; source_policy_law.txt, §Single Girl Child Terms, Staff/Alumni Financial Assistance, and Non-Retention of Testimonials, Page 12; source_policy_law.txt, §OTHER FINANCIAL ASSISTANCE, Page 12].\n*   **No Backlogs:** Have no academic backlogs [Source: source_policy_som.txt, §General Policy, Page 12; source_policy_som.txt, §General Policy, Page 14; source_policy_soet.txt, §General Policy, Page 17; source_policy_law.txt, §Single Girl Child Terms, Staff/Alumni Financial Assistance, and Non-Retention of Testimonials, Page 12; source_policy_law.txt, §OTHER FINANCIAL ASSISTANCE, Page 12].\n*   **No Indiscipline/UMC Cases:** Have no case of indiscipline or Unfair Means Case (UMC) recorded against the student [Source: source_policy_som.txt, §General Policy, Page 12; source_policy_som.txt, §General Policy, Page 14; source_policy_soet.txt, §General Policy, Page 17; source_policy_law.txt, §Single Girl Child Terms, Staff/Alumni Financial Assistance, and Non-Retention of Testimonials, Page 12; source_policy_law.txt, §OTHER FINANCIAL ASSISTANCE, Page 12].\n\n**Important Note:** Once a scholarship is discontinued under these schemes, it cannot be reinstated [Source: source_policy_som.txt, §General Policy, Page 12; source_policy_som.txt, §General Policy, Page 14; source_policy_soet.txt, §General Policy, Page 17; source_policy_law.txt, §Single Girl Child Terms, Staff/Alumni Financial Assistance, and Non-Retention of Testimonials, Page 12].\n\n\n📚 **Verified Official Sources:**\n- *source_policy_som.txt*, §General Policy, Page 14 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P14_044`)\n- *source_policy_soet.txt*, §General Policy, Page 17 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P17_047`)\n- *source_policy_law.txt*, §OTHER ADMISSION SCHOLARSHIPS:, Page 11 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P11_042`)\n- *source_policy_som.txt*, §General Policy, Page 12 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P12_036`)",
+      "latency_ms": 11010.0,
+      "citations": [
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 14,
+          "chunk_id": "CHK_SOM_POLICY_2026_P14_044"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "General Policy",
+          "page": 17,
+          "chunk_id": "CHK_SOET_POLICY_2026_P17_047"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "OTHER ADMISSION SCHOLARSHIPS:",
+          "page": 11,
+          "chunk_id": "CHK_SOL_POLICY_2026_P11_042"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 12,
+          "chunk_id": "CHK_SOM_POLICY_2026_P12_036"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 16.1: LL.M Postgraduate Admission Scholarship Based on Qualifying Degree Score (Academic Year 2026-27)",
+          "page": 11,
+          "chunk_id": "TAB_SOL_POLICY_2026_T16_1_P11"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Single Girl Child Terms, Staff/Alumni Financial Assistance, and Non-Retention of Testimonials",
+          "page": 12,
+          "chunk_id": "CHK_SOL_POLICY_2026_P12_043"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "OTHER FINANCIAL ASSISTANCE",
+          "page": 12,
+          "chunk_id": "CHK_SOL_POLICY_2026_P12_044"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 13,
+          "chunk_id": "CHK_SOM_POLICY_2026_P13_039"
+        }
+      ],
+      "evaluation": {
+        "score": 1.0,
+        "status": "PASS",
+        "found_facts": [
+          "cgpa",
+          "backlog"
+        ],
+        "missing_facts": [],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 8,
+        "abstained": false
+      }
+    },
+    {
+      "id": 16,
+      "category": "DOCUMENTS",
+      "query": "What documents are required for admission to B.Tech CSE?",
+      "target_programme": "BTech CSE",
+      "answer": "For admission to the Bachelor of Technology in Computer Science & Engineering (BTech-CSE) program at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, the following documents are mandatory for upload:\n\n1.  **Class X marks sheet:** Required as proof of date of birth [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n2.  **Class XII (or equivalent) marksheet** [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n3.  **Passport Size Photo** [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n4.  **Aadhar Card** [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n5.  **ABC ID Card** [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n6.  **JEE Score card 2026/any national-level entrance test score 2026** [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n7.  **Income Certificate** (if applicable) [Source: source_policy_soet.txt, §Table 8.2, Page 10; CHK_SOET_POLICY_2026_P10_024].\n\n**Note:** These documents are part of the mandatory upload checklist for SOET Programmes [Source: source_policy_soet.txt, §Table 8.2, Page 10].\n\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §Table 8.2: Mandatory Document Upload Checklist for SOET Programmes, Page 10 [2026-27] (Chunk: `TAB_SOET_POLICY_2026_T8_2_P10`)\n- *source_policy_soet.txt*, §Table 8.2: (Contd.): Document Upload Checklist for MTech Programmes, Page 11 [2026-27] (Chunk: `TAB_SOET_POLICY_2026_T8_2_P11`)",
+      "latency_ms": 6601.9,
+      "citations": [
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: Mandatory Document Upload Checklist for SOET Programmes",
+          "page": 10,
+          "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P10"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: Mandatory Document Upload Checklist for SOET Programmes",
+          "page": 10,
+          "chunk_id": "CHK_SOET_POLICY_2026_P10_024"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: (Contd.): Document Upload Checklist for MTech Programmes",
+          "page": 11,
+          "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P11"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2 (Contd.): Document Upload Checklist for MTech Programmes",
+          "page": 11,
+          "chunk_id": "CHK_SOET_POLICY_2026_P11_025"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 2.1: SOET 4-Year BTech Programmes, Approved Intake & Eligibility (Academic Year 2026-27)",
+          "page": 3,
+          "chunk_id": "TAB_SOET_POLICY_2026_T2_1_P03"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 16.1: BTech, BCA, BSC Merit Scholarship Slabs on 12th Board Score (Academic Year 2026-27)",
+          "page": 14,
+          "chunk_id": "TAB_SOET_POLICY_2026_T16_1_P14"
+        }
+      ],
+      "evaluation": {
+        "score": 0.533,
+        "status": "PARTIAL",
+        "found_facts": [
+          "marksheet"
+        ],
+        "missing_facts": [
+          "10th",
+          "12th"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 6,
+        "abstained": false
+      }
+    },
+    {
+      "id": 17,
+      "category": "DOCUMENTS",
+      "query": "What documents are required for admission to BBA LL.B (Hons)?",
+      "target_programme": "BBA-LL.B",
+      "answer": "For admission to the Bachelor of Business Administration and Bachelor of Laws (BBA-LL.B (Hons)) 5-Year Integrated Degree programme at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27, applicants must upload self-attested copies of the following documents with their online application:\n\n1.  **Class X marks sheet:** Required as proof of date of birth [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n2.  **Class XII (or equivalent) marksheet** [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n3.  **Passport Size Photo** [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n4.  **Aadhar Card** [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n5.  **ABC ID Card** (Academic Bank of Credits) [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n6.  **Income Certificate** (if applicable) [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n7.  **CLAT Dec 2025 / AILET Dec 2025 / LSAT 2026 / LNAT 2026 / CUET 2026 Admit Card and Score Card** if appeared, or any other eligibility test score [Source: source_policy_law.txt, §Table 8.2, Page 6; CHK_SOL_POLICY_2026_P06_018; TAB_SOL_POLICY_2026_T8_2_P06].\n\nThese documents are required for all courses in the School of Law [Source: source_policy_law.txt, §Table 8.2, Page 6].\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme, Page 6 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P06_018`)\n- *source_policy_law.txt*, §Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme, Page 6 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T8_2_P06`)\n- *source_policy_law.txt*, §Table 8.2 Converted to Natural Language Sentences for RAG and NLP Chunking:, Page 6 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P06_019`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_law.txt*, §Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme, Page 6 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P06_018`)\n- *source_policy_law.txt*, §Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27), Page 9 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T15_1_P09`)",
+      "latency_ms": 5699.6,
+      "citations": [
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme",
+          "page": 6,
+          "chunk_id": "CHK_SOL_POLICY_2026_P06_018"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme",
+          "page": 6,
+          "chunk_id": "TAB_SOL_POLICY_2026_T8_2_P06"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 15.1: BBA-LL.B (Hons) Merit Scholarship Based on 12th Score (Academic Year 2026-27)",
+          "page": 9,
+          "chunk_id": "TAB_SOL_POLICY_2026_T15_1_P09"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 8.2 Converted to Natural Language Sentences for RAG and NLP Chunking:",
+          "page": 6,
+          "chunk_id": "CHK_SOL_POLICY_2026_P06_019"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "IMPORTANT DATES FOR ALL PROGRAMMES",
+          "page": 7,
+          "chunk_id": "CHK_SOL_POLICY_2026_P07_022"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "marksheet"
+        ],
+        "missing_facts": [
+          "scorecard"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 5,
+        "abstained": false
+      }
+    },
+    {
+      "id": 18,
+      "category": "DOCUMENTS",
+      "query": "Is a Class 10 marksheet required during the admission process?",
+      "target_programme": "General",
+      "answer": "Yes, a Class X marksheet is a mandatory document required during the admission process for various programs at The NorthCap University (NCU), Gurugram, for the Academic Year 2026-27. It is typically required as proof of date of birth.\n\nSpecifically, it is required for:\n\n*   **B.Tech and M.Tech Programmes (School of Engineering & Technology - SOET)**: Required for online application to 4-Year BTech programmes (e.g., BTech-CSE) and MTech programmes. [Source: source_policy_soet.txt, §Table 8.2, Page 11; CHK_SOET_POLICY_2026_P11_025]\n*   **Law Programmes (School of Law - SOL)**: Required for online application to BBA-LL.B (Hons), LL.B, and LL.M programmes. [Source: source_policy_law.txt, §Table 8.2, Page 6; TAB_SOL_POLICY_2026_T8_2_P06; CHK_SOL_POLICY_2026_P06_018]\n*   **Management & Liberal Studies Programmes (School of Management & Liberal Studies - SOM&LS)**: Required for both undergraduate (e.g., BBA, BCom (Hons), BA (Hons)) and postgraduate (e.g., M.Com, MA in Psychology) admissions. [Source: source_policy_som.txt, §Table 8.2, Page 8; TAB_SOM_POLICY_2026_T8_2_P08; CHK_SOM_POLICY_2026_P08_020]\n*   **MBA Programmes (School of Business - SOB)**: Required for MBA and MBA-BA programs. [Source: source_policy_sob.txt, §General Policy, Page 15; CHK_SOB_POLICY_2026_P15_055; source_policy_sob.txt, §Table 8.2, Page 6; CHK_SOB_POLICY_2026_P06_017]\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §Table 8.2 (Contd.): Document Upload Checklist for MTech Programmes, Page 11 [2026-27] (Chunk: `TAB_SOET_POLICY_2026_T8_2_P11`)\n- *source_policy_soet.txt*, §Table 8.2 (Contd.): Document Upload Checklist for MTech Programmes, Page 11 [2026-27] (Chunk: `CHK_SOET_POLICY_2026_P11_025`)\n- *source_policy_law.txt*, §Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme, Page 6 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T8_2_P06`)\n- *source_policy_law.txt*, §Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme, Page 6 [2026-27] (Chunk: `CHK_SOL_POLICY_2026_P06_018`)\n- *source_policy_som.txt*, §Table 8.2: Self-Attested Documents to be Submitted with Online Application (Academic Year 2026-27), Page 8 [2026-27] (Chunk: `TAB_SOM_POLICY_2026_T8_2_P08`)\n- *source_policy_som.txt*, §General Policy, Page 8 [2026-27] (Chunk: `CHK_SOM_POLICY_2026_P08_020`)\n- *source_policy_sob.txt*, §General Policy, Page 15 [2026-27] (Chunk: `CHK_SOB_POLICY_2026_P15_055`)\n- *source_policy_sob.txt*, §General Policy, Page 6 [2026-27] (Chunk: `CHK_SOB_POLICY_2026_P06_017`)\n\n\n📚 **Verified Official Sources:**\n- *source_policy_soet.txt*, §Table 8.2: (Contd.): Document Upload Checklist for MTech Programmes, Page 11 [2026-27] (Chunk: `TAB_SOET_POLICY_2026_T8_2_P11`)\n- *source_policy_law.txt*, §Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme, Page 6 [2026-27] (Chunk: `TAB_SOL_POLICY_2026_T8_2_P06`)\n- *source_policy_sob.txt*, §General Policy, Page 15 [2026-27] (Chunk: `CHK_SOB_POLICY_2026_P15_055`)",
+      "latency_ms": 9913.3,
+      "citations": [
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2: (Contd.): Document Upload Checklist for MTech Programmes",
+          "page": 11,
+          "chunk_id": "TAB_SOET_POLICY_2026_T8_2_P11"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme",
+          "page": 6,
+          "chunk_id": "TAB_SOL_POLICY_2026_T8_2_P06"
+        },
+        {
+          "source_file": "source_policy_sob.txt",
+          "section_title": "General Policy",
+          "page": 15,
+          "chunk_id": "CHK_SOB_POLICY_2026_P15_055"
+        },
+        {
+          "source_file": "source_policy_law.txt",
+          "section_title": "Table 8.2: Mandatory Self-Attested Document Checklist by Law Programme",
+          "page": 6,
+          "chunk_id": "CHK_SOL_POLICY_2026_P06_018"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "Table 8.2: Self-Attested Documents to be Submitted with Online Application (Academic Year 2026-27)",
+          "page": 8,
+          "chunk_id": "TAB_SOM_POLICY_2026_T8_2_P08"
+        },
+        {
+          "source_file": "source_policy_soet.txt",
+          "section_title": "Table 8.2 (Contd.): Document Upload Checklist for MTech Programmes",
+          "page": 11,
+          "chunk_id": "CHK_SOET_POLICY_2026_P11_025"
+        },
+        {
+          "source_file": "source_policy_som.txt",
+          "section_title": "General Policy",
+          "page": 8,
+          "chunk_id": "CHK_SOM_POLICY_2026_P08_020"
+        },
+        {
+          "source_file": "source_policy_sob.txt",
+          "section_title": "General Policy",
+          "page": 6,
+          "chunk_id": "CHK_SOB_POLICY_2026_P06_017"
+        }
+      ],
+      "evaluation": {
+        "score": 0.65,
+        "status": "PARTIAL",
+        "found_facts": [
+          "date of birth"
+        ],
+        "missing_facts": [
+          "10th"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": true,
+        "citation_count": 8,
+        "abstained": false
+      }
+    },
+    {
+      "id": 19,
+      "category": "DOCUMENTS",
+      "query": "Are entrance examination scorecards required at the time of admission?",
+      "target_programme": "General",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 9429.3,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "scorecard",
+          "entrance"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    },
+    {
+      "id": 20,
+      "category": "DOCUMENTS",
+      "query": "What documents are required for verification and final admission?",
+      "target_programme": "General",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 9252.7,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "verification",
+          "original"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    },
+    {
+      "id": 21,
+      "category": "MULTI_PART",
+      "query": "For B.Tech CSE, explain the eligibility criteria, accepted entrance examinations, annual fee and required documents.",
+      "target_programme": "BTech CSE",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 10299.9,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "10+2",
+          "3,27,500",
+          "marksheet"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    },
+    {
+      "id": 22,
+      "category": "MULTI_PART",
+      "query": "For BBA LL.B (Hons), explain the minimum qualification, accepted entrance tests, intake and required documents.",
+      "target_programme": "BBA-LL.B",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 9701.7,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "10+2",
+          "clat",
+          "120"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    },
+    {
+      "id": 23,
+      "category": "MULTI_PART",
+      "query": "Explain the scholarship options, eligibility conditions and continuation requirements for undergraduate students.",
+      "target_programme": "Undergraduate",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 9905.4,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "cgpa",
+          "scholarship",
+          "merit"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    },
+    {
+      "id": 24,
+      "category": "MULTI_PART",
+      "query": "If a student has not appeared for CLAT, AILET or another listed examination, what admission route is mentioned for BBA LL.B (Hons)?",
+      "target_programme": "BBA-LL.B",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 10011.6,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "ncu",
+          "merit"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    },
+    {
+      "id": 25,
+      "category": "MULTI_PART",
+      "query": "For LL.M, explain the eligibility, accepted entrance examinations, available specialisations and intake.",
+      "target_programme": "LL.M",
+      "answer": "I could not find sufficient verified information in the available university documents to answer this question reliably.\n\n(Temporary service error: Failed to communicate with Gemini after 3 retries: HTTP Error 429: Too Many Requests)",
+      "latency_ms": 10366.0,
+      "citations": [],
+      "evaluation": {
+        "score": 0.0,
+        "status": "FAIL",
+        "found_facts": [],
+        "missing_facts": [
+          "ll.b",
+          "20"
+        ],
+        "disallowed_found": [],
+        "has_valid_citations": false,
+        "citation_count": 0,
+        "abstained": true
+      }
+    }
+  ]
+}

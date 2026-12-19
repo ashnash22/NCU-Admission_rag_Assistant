@@ -1,0 +1,11 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "embedding_dimension": 1024,
+  "metric": "Cosine",
+  "normalized": true,
+  "batch_size": 16,
+  "max_seq_length": 8192,
+  "device": "cpu",
+  "input_file": "data\\admission_policies\\chunks\\all_chunks_unified.jsonl",
+  "generated_at": "2026-11-19T01:00:46.640372"
+}

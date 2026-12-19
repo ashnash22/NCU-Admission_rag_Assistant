@@ -1,0 +1,32 @@
+{
+  "inspected_at": "2026-11-19T00:10:34.022322",
+  "input_file": "data\\admission_policies\\chunks\\all_chunks_unified.jsonl",
+  "total_approved_chunks": 378,
+  "parent_macro_chunks": 36,
+  "child_granular_chunks": 342,
+  "average_tokens": 368.6,
+  "min_tokens": 19,
+  "max_tokens": 2543,
+  "distribution_by_school": {
+    "School of Law (SOL)": 95,
+    "School of Business (SOB)": 89,
+    "School of Engineering & Technology (SOET)": 101,
+    "School of Management & Liberal Studies (SOM&LS)": 93
+  },
+  "distribution_by_content_type": {
+    "GENERAL_POLICY": 130,
+    "ELIGIBILITY": 26,
+    "ADMISSION_PROCEDURE": 36,
+    "FEES_AND_PAYMENT": 23,
+    "SCHOLARSHIP": 17,
+    "REFUND_AND_WITHDRAWAL": 21,
+    "STATUTORY_UNDERTAKING": 34,
+    "TABLE": 55,
+    "MACRO_PARENT": 36
+  },
+  "distribution_by_strategy": {
+    "policy_aware_atomic": 287,
+    "table_aware_dual_layer": 55,
+    "parent_macro_context": 36
+  }
+}
