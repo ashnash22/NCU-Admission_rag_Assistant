@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="NCU Admission Intelligence Assistant Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B162C"/>
+      <stop offset="55%" stop-color="#112240"/>
+      <stop offset="100%" stop-color="#173058"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B3258" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#132544" stop-opacity="0.92"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#3B82F6" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="420" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1280" height="420" rx="16" fill="url(#grid)"/>
+
+  <!-- Subtle architectural glow -->
+  <circle cx="1060" cy="95" r="220" fill="#2563EB" fill-opacity="0.10"/>
+  <circle cx="190" cy="360" r="180" fill="#0EA5E9" fill-opacity="0.08"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="48" width="96" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Institution / System Pill -->
+  <rect x="64" y="68" width="334" height="28" rx="14" fill="#1E3A6E" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="82" cy="82" r="4.5" fill="#10B981"/>
+  <text x="96" y="86.5" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="0.06em" fill="#CBD5E1">
+    PRODUCTION RAG ARCHITECTURE · AY 2026–27
+  </text>
+
+  <!-- Title & Tagline -->
+  <text x="64" y="148" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.02em" fill="#F8FAFC">
+    NCU Admission Intelligence Assistant
+  </text>
+  <text x="64" y="186" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500" fill="#93C5FD">
+    AI-Powered Admission Information Retrieval Using Retrieval-Augmented Generation
+  </text>
+  <text x="64" y="218" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14.5" fill="#94A3B8">
+    Hybrid BGE-M3 + BM25Okapi RRF search over policy-aware chunks with strict citation verification and abstention.
+  </text>
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(64, 246)" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="84" height="28" rx="6" fill="#172B4D" stroke="#334155"/>
+    <text x="42" y="18.5" text-anchor="middle" fill="#E2E8F0">Python 3.12</text>
+
+    <rect x="94" y="0" width="82" height="28" rx="6" fill="#172B4D" stroke="#334155"/>
+    <text x="135" y="18.5" text-anchor="middle" fill="#38BDF8">BGE-M3</text>
+
+    <rect x="186" y="0" width="76" height="28" rx="6" fill="#172B4D" stroke="#334155"/>
+    <text x="224" y="18.5" text-anchor="middle" fill="#60A5FA">Qdrant</text>
+
+    <rect x="272" y="0" width="102" height="28" rx="6" fill="#172B4D" stroke="#334155"/>
+    <text x="323" y="18.5" text-anchor="middle" fill="#34D399">BM25 + RRF</text>
+
+    <rect x="384" y="0" width="128" height="28" rx="6" fill="#172B4D" stroke="#334155"/>
+    <text x="448" y="18.5" text-anchor="middle" fill="#FBBF24">Gemini · Ollama</text>
+
+    <rect x="522" y="0" width="118" height="28" rx="6" fill="#172B4D" stroke="#334155"/>
+    <text x="581" y="18.5" text-anchor="middle" fill="#C4B5FD">Flask · React</text>
+  </g>
+
+  <!-- Right Architecture Diagram Schematic -->
+  <g transform="translate(835, 58)">
+    <rect x="0" y="0" width="380" height="232" rx="12" fill="url(#cardGrad)" stroke="#3B82F6" stroke-opacity="0.3"/>
+    <text x="20" y="28" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.08em" fill="#60A5FA">
+      RETRIEVAL &amp; GROUNDING PIPELINE
+    </text>
+
+    <!-- Node 1 -->
+    <rect x="20" y="46" width="156" height="44" rx="8" fill="#0F1F3D" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="98" y="65" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F1F5F9">Qdrant Dense</text>
+    <text x="98" y="80" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#94A3B8">1024-d Cosine (w=0.65)</text>
+
+    <!-- Node 2 -->
+    <rect x="204" y="46" width="156" height="44" rx="8" fill="#0F1F3D" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="282" y="65" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#F1F5F9">BM25Okapi Sparse</text>
+    <text x="282" y="80" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#94A3B8">k1=1.5, b=0.75 (w=0.35)</text>
+
+    <!-- Arrows down -->
+    <path d="M 98 90 L 98 106 L 190 106 L 190 116" fill="none" stroke="#64748B" stroke-width="1.5"/>
+    <path d="M 282 90 L 282 106 L 190 106 L 190 116" fill="none" stroke="#64748B" stroke-width="1.5"/>
+
+    <!-- Node 3: RRF -->
+    <rect x="44" y="116" width="292" height="38" rx="8" fill="#1E3A6E" stroke="#60A5FA" stroke-opacity="0.6"/>
+    <text x="190" y="139" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Weighted RRF Fusion (k=60) + Sufficiency Gate</text>
+
+    <path d="M 190 154 L 190 170" fill="none" stroke="#64748B" stroke-width="1.5"/>
+
+    <!-- Node 4: Synthesis + Verification -->
+    <rect x="20" y="170" width="340" height="44" rx="8" fill="#0F1F3D" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="190" y="189" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#FDE68A">Grounded Synthesis &amp; Citation Validation</text>
+    <text x="190" y="204" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#94A3B8">XML Context Isolation · Source Provenance · Abstention</text>
+  </g>
+
+  <!-- Bottom 4 Pillar Bar -->
+  <g transform="translate(64, 314)" font-family="Inter, Segoe UI, system-ui, sans-serif">
+    <rect x="0" y="0" width="272" height="68" rx="8" fill="#10203D" stroke="#1E3A6E"/>
+    <text x="16" y="25" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#38BDF8">01 · DOCUMENT PROCESSING</text>
+    <text x="16" y="48" font-size="13.5" font-weight="600" fill="#E2E8F0">Policy &amp; Dual-Layer Table Chunks</text>
+
+    <rect x="292" y="0" width="272" height="68" rx="8" fill="#10203D" stroke="#1E3A6E"/>
+    <text x="308" y="25" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#34D399">02 · HYBRID RETRIEVAL</text>
+    <text x="308" y="48" font-size="13.5" font-weight="600" fill="#E2E8F0">Qdrant Cosine + BM25 RRF</text>
+
+    <rect x="584" y="0" width="272" height="68" rx="8" fill="#10203D" stroke="#1E3A6E"/>
+    <text x="600" y="25" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#FBBF24">03 · GROUNDED GENERATION</text>
+    <text x="600" y="48" font-size="13.5" font-weight="600" fill="#E2E8F0">Multi-Provider LLM Synthesis</text>
+
+    <rect x="876" y="0" width="275" height="68" rx="8" fill="#10203D" stroke="#1E3A6E"/>
+    <text x="892" y="25" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#A78BFA">04 · VERIFIED RELIABILITY</text>
+    <text x="892" y="48" font-size="13.5" font-weight="600" fill="#E2E8F0">Citations · RBAC · Abstention</text>
+  </g>
+</svg>
